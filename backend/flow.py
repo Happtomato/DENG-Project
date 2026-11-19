@@ -102,23 +102,19 @@ def product_price_pipeline(mode: str = 'daily', input_dir: str = RAW, catalog: s
     Args:
         mode: Operation to run. The scheduled deployment uses daily; discover,
             initial and replay are manual commands.
-        input_dir: Directory for MediaMarkt Raw JSON. SwissHardware uses its own
-            dated Raw directory.
+        input_dir: Directory for MediaMarkt Raw JSON.
         catalog: Persistent MediaMarkt candidate catalog JSON path.
         max_products: Maximum MediaMarkt product attempts per category (default 3).
-            SwissHardware has a separate limit of 200 active offers per day.
         max_requests: Maximum MediaMarkt HTTP requests per run (default 20).
         selection: Optional MediaMarkt URL selection JSON for manual INITIAL.
-        delay: Minimum seconds between product requests, shared by both retailers
-            (default 3; values below 3 are rejected).
+        delay: Minimum seconds between MediaMarkt requests (default 3;
+            values below 3 are rejected).
         categories: MediaMarkt categories to collect: gpu, ram and/or ssd.
-            SwissHardware DAILY uses all active database offers.
         max_pages: MediaMarkt listing pages per category for manual DISCOVER.
             DAILY does not fetch category pages.
         from_catalog: For manual INITIAL only, select MediaMarkt candidates from
             the persistent catalog instead of the selection file.
         product_sku: Optional MediaMarkt SKU for a targeted manual DAILY run.
-            SwissHardware is skipped when this is set.
     """
     # Keep the previous deployment parameters usable while upgrading.
     mode = 'daily' if mode=='live' else mode
@@ -154,7 +150,10 @@ def product_price_pipeline(mode: str = 'daily', input_dir: str = RAW, catalog: s
     report = load(input_dir,records)
 
     digitec_report = import_digitec_files() if mode == 'daily' else None
-    swiss_report = collect_swisshardware(delay=delay) if mode == 'daily' and product_sku is None else None
+    # SwissHardware collection stopped on 28 Oct 2026 after Shopify blocked access.
+    # Preserve the adapter and historical Raw data, but do not request shop pages.
+    # swiss_report = collect_swisshardware(delay=delay) if mode == 'daily' and product_sku is None else None
+    swiss_report = None
 
     if ((digitec_report and digitec_report.get('loaded')) or
             (swiss_report and swiss_report['import'].get('loaded'))):

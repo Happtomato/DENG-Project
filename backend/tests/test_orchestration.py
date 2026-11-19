@@ -106,7 +106,7 @@ class OrchestrationTests(unittest.TestCase):
              patch.object(module,'print'):
             result=module.product_price_pipeline.fn('daily')
             self.assertEqual(result['outcome']['digitec_import']['loaded'],1)
-            swiss.assert_called_once()
+            swiss.assert_not_called()
             digitec.assert_called_once()
             connect.assert_called_once()
             digitec.reset_mock()

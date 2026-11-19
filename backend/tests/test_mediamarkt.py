@@ -69,6 +69,14 @@ class ParsingTests(unittest.TestCase):
         self.assertTrue(p.candidate_brand_allowed({'category':'gpu','title':'Grafikkarte MSI GeForce RTX 5070'},CONFIG))
         self.assertTrue(p.candidate_brand_allowed({'category':'gpu','title':'Neue Grafikkarte RTX 5070'},CONFIG))
         self.assertFalse(p.candidate_brand_allowed({'category':'gpu','title':'Grafikkarte SAPPHIRE Radeon RX 9070'},CONFIG))
+        for category, title in (
+            ('gpu', 'INNO3D GeForce RTX 5060 TWIN X2'),
+            ('ram', 'DELL AC958789 Memory 32 GB DDR5'),
+            ('ram', 'Arbeitsspeicher PATRIOT Viper DDR5'),
+            ('ssd', 'SANDISK Extreme SSD'),
+        ):
+            with self.subTest(title=title):
+                self.assertFalse(p.candidate_brand_allowed({'category':category,'title':title},CONFIG))
 
     def test_ram_kit_capacity_and_units(self):
         r = record(RAM)

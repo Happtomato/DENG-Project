@@ -41,9 +41,9 @@ docker compose run --rm pipeline python -m backend.flow initial --selection /wor
 
 `--max-pages` and `--max-products` apply per category; `--max-requests` applies across categories, robots.txt, and redirects. Defaults are **three product attempts per category**, **20 total HTTP requests**, and at least **three seconds between requests**. Raising `--max-products` alone does not bypass the total request budget.
 
-## SwissHardware: provisional master data and daily prices
+## SwissHardware: historical master data (collection ended)
 
-The retailer confirmed one collection per day after the team described roughly 100 selected product pages, a 03:00 run, at least three seconds between requests, and an end date of **9 December 2026**. The shop's server can still enforce a stricter technical limit; HTTP 429 occurred on 24 and 25 October. Do not interpret it as a withdrawal of consent, and do not repeatedly rerun DAILY to probe it. The exact server limit is unknown; ask the retailer before another live trial.
+The retailer initially confirmed one collection per day after the team described roughly 100 selected product pages, a 03:00 run, at least three seconds between requests, and a planned end date of **9 December 2026**. HTTP 429 occurred on 24 and 25 October. On 28 October, the team reported a Shopify access block that the retailer could not or would not change. **SwissHardware live collection has ended.** The examples below document the previous workflow; do not use the live commands to contact the shop. Offline catalog review and Raw replay remain available.
 
 SwissHardware Sàrl allowed automated access once per day. On 22 October 2026, the team captured all linked GPU, RAM, and SSD category pages: **6 + 4 + 4 pages**. The HTML is under `data/raw/swisshardware/listings/2026-10-22/`. The catalog contains **171 GPU, 111 RAM, and 113 SSD listing candidates**. Listing prices are not database observations. All **395 product pages** have now been captured once with at least three seconds between requests; 130 were already saved and only the 265 missing URLs were requested in the second pass. The detail-page manufacturer and technical checks found **184 currently in-scope offers**: 112 active with verified MPN (41 GPU, 38 RAM, 33 SSD), and 72 inactive without MPN (28 GPU, 32 RAM, 12 SSD). Another 11 offers imported under an earlier, looser RAM rule remain in PostgreSQL but are inactive with an explicit scope reason. All 395 captures are recorded in `raw_import`: 195 as loaded and 200 as rejected. The 200 rejected pages remain in Raw and the catalog with review reasons, without creating unverified product rows. Every imported offer retains its first real price observation and URL.
 
@@ -61,28 +61,22 @@ docker compose run --rm --no-deps pipeline python -m backend.retailers.swisshard
 docker compose run --rm --no-deps pipeline python -m backend.retailers.swisshardware.collector deselect PRODUCT-SLUG
 ```
 
-To refresh the category catalog on a **later** Zurich calendar day, run `discover --live --max-pages 10 --max-requests 20 --delay 3`. Existing listing HTML for that day is reused. Category discovery is manual and does not run at 03:00. It follows only numbered pages in the three approved categories, checks robots.txt and stops on denied or failed responses. INITIAL requests only product URLs that have never been captured on any date. It can be rerun without another product request after the current catalog is captured:
-
-```sh
-docker compose run --rm --no-deps pipeline python -m backend.retailers.swisshardware.product initial --max-products 20 --delay 3
-```
+The former live catalog refresh used `discover --live --max-pages 10 --max-requests 20 --delay 3`; **do not run it now**. Offline discovery reuses saved listing HTML. The former live INITIAL command (`python -m backend.retailers.swisshardware.product initial --max-products 20 --delay 3`) would request missing product URLs and must not be run.
 
 The product collector stores HTML, URL, listing-derived category, and actual capture timestamp in `data/raw/swisshardware/products/YYYY-MM-DD/`. The importer checks canonical URL, seller, CHF price, manufacturer and technical scope, and explicitly labelled manufacturer MPN; the shop's JSON-LD `brand` names the shop and its JSON-LD `mpn` is a variant ID, so neither is used as manufacturer evidence. An explicit `Fabricant` on the page takes precedence; ASUS TUF and Kingston FURY Beast are recognized from their titles when that field is absent. Repeated imports are idempotent. Exact EAN and MPN can link an existing MediaMarkt master without overwriting conflicting technical descriptions. An offer without verified MPN is retained with `is_active=false` and a reason; it receives no later DAILY fetch. The 22 October Raw files can be replayed without HTTP:
 
 ```sh
 docker compose run --rm --no-deps pipeline python -m backend.retailers.swisshardware.product initial --raw-dir data/raw/swisshardware/products/2026-10-22 --max-products 1
-# On a new Zurich calendar day, fetch active PostgreSQL offer URLs and import their observations:
-docker compose run --rm --no-deps pipeline python -m backend.retailers.swisshardware.product daily --max-products 200 --delay 3
 ```
 
-DAILY reads active SwissHardware offers from PostgreSQL; the catalog's `selected` flag records INITIAL review. The current cap of 200 covers all 112 active offers, with a three-second minimum delay, and reports any deferred offers if the active set later exceeds the cap. A stopped or sleeping host misses the 03:00 run. The 23 October next-day run saved 112 SwissHardware captures; 24–25 October runs hit 429 and saved none. Digitec enrichment after permission will require extending its current eight-product importer and exact MPN/EAN matching; unknown identities must not be merged by similar names.
+Historically, SwissHardware DAILY read active offers from PostgreSQL; the catalog's `selected` flag recorded INITIAL review. The 23 October next-day run saved 112 SwissHardware captures; 24–25 October runs hit 429 and saved none. The Prefect SwissHardware DAILY call is now disabled and no further shop requests are planned. Digitec enrichment after permission would require extending its current eight-product importer and exact MPN/EAN matching; unknown identities must not be merged by similar names.
 
 For SwissHardware, `data/raw/swisshardware/products/YYYY-MM-DD/_request_attempts.json` records every attempted product URL before HTTP, including failures. A same-day rerun skips those URLs; 403, 429, server errors, or an interrupted request stop the remaining batch for that Zurich day. The journal's `blocked` and `in_flight` fields explain why a run makes zero new requests. Keep this file with its dated Raw directory; deleting it would remove the once-per-day protection. Successful saved Raw files are still imported even when a later request fails. This journal was introduced after the 24–25 October failures, so it does not retroactively record those attempts.
 
 ## DAILY and Prefect
 
 ```sh
-# Database-based MediaMarkt update plus the selected SwissHardware URLs.
+# Database-based MediaMarkt update; SwissHardware requests are disabled.
 docker compose run --rm pipeline python -m backend.flow daily
 # Optional one-SKU manual check, after agreeing on live access.
 docker compose run --rm pipeline python -m backend.flow daily --categories ssd --sku 2199070 --max-products 1 --max-requests 3 --delay 3
@@ -91,7 +85,7 @@ docker compose run --rm pipeline python -m backend.flow verify
 docker compose exec -T prefect_server env PREFECT_API_URL=http://localhost:4200/api prefect deployment inspect 'DENG Product Price Pipeline/fetch-product-prices-daily' --output json
 ```
 
-The schedule is `0 3 * * *` in `Europe/Zurich`. Compose and `.env.example` default to `PIPELINE_SCHEDULE_ENABLED=false` for a fresh setup, so merely starting the project does not trigger retailer requests. The team's existing local `.env` may still enable the deployment. On 25 October, Prefect showed the single deployment **READY**, with the correct cron/timezone and `paused=true` during an offline verification started with `PIPELINE_SCHEDULE_ENABLED=false`. DAILY runs MediaMarkt collection, the local authorised Digitec inbox import, and active SwissHardware product URLs from PostgreSQL. SwissHardware category discovery remains manual and is never scheduled. Only after agreeing practical request limits, set `PIPELINE_SCHEDULE_ENABLED=true` in `.env`, run `docker compose up -d --no-deps --force-recreate pipeline`, then inspect the deployment. The host must be awake and Docker running at execution time.
+The schedule is `0 3 * * *` in `Europe/Zurich`. Compose and `.env.example` default to `PIPELINE_SCHEDULE_ENABLED=false` for a fresh setup, so merely starting the project does not trigger retailer requests. On 25 October, Prefect showed the single deployment **READY**, with the correct cron/timezone and `paused=true` during an offline verification started with `PIPELINE_SCHEDULE_ENABLED=false`. DAILY runs MediaMarkt collection and the local authorised Digitec inbox import. **SwissHardware collection is disabled in the flow after Shopify blocked access on 28 October; do not run its manual discovery or initial commands.** Keep the schedule paused until live access and hosting have been reviewed. The host must be awake and Docker running at execution time.
 
 Prefect's run form now shows typed default values and a description for every parameter. The deployment uses these current values unless overridden:
 
@@ -100,14 +94,14 @@ Prefect's run form now shows typed default values and a description for every pa
 | `mode` | `daily` | Run the daily workflow. Other modes are manual CLI operations. |
 | `input_dir` | `/workspace/data/raw/mediamarkt` | MediaMarkt Raw JSON directory. |
 | `catalog` | `/workspace/data/catalog/mediamarkt.json` | MediaMarkt candidate catalog. |
-| `max_products` | `3` | MediaMarkt attempts **per category**; SwissHardware separately caps at 200 active offers. |
+| `max_products` | `3` | MediaMarkt attempts **per category**. |
 | `max_requests` | `20` | Maximum MediaMarkt HTTP requests in this run. |
 | `selection` | `/workspace/data/catalog/mediamarkt_initial.json` | Manual MediaMarkt INITIAL URL selection; unused by DAILY. |
-| `delay` | `3.0` seconds | Minimum delay between requests for both retailers. |
-| `categories` | `gpu`, `ram`, `ssd` | MediaMarkt categories; SwissHardware DAILY uses all active DB offers. |
+| `delay` | `3.0` seconds | Minimum delay between MediaMarkt requests. |
+| `categories` | `gpu`, `ram`, `ssd` | MediaMarkt categories. |
 | `max_pages` | `1` | MediaMarkt listing pages for manual DISCOVER; unused by DAILY. |
 | `from_catalog` | `false` | MediaMarkt INITIAL catalog selection; unused by DAILY. |
-| `product_sku` | `null` | No MediaMarkt SKU restriction; a targeted manual SKU run skips SwissHardware. |
+| `product_sku` | `null` | No MediaMarkt SKU restriction. |
 
 The scheduled 21 October run started at 03:50 rather than 03:00 because the Mac slept. It stored five new MediaMarkt observations, reported three disconnected product attempts, and ended `Failed/partial`. The Mac slept again from 03:50:10 to a brief wake at 04:49:38, which accounts for almost all of one apparent hour-long request. The 20-second socket-inactivity timeout does not wake a sleeping computer. See the [run report](../data/catalog/runs/20261021T015016086824Z.json).
 

@@ -268,7 +268,13 @@ def candidate_brand_allowed(row, config):
     # Listing headings may start with a generic product type. Only a recognised
     # manufacturer is evidence for a rejection; an unknown heading remains a candidate.
     heading = re.sub(r'^\s*(?:(?:Grafikkarte|Arbeitsspeicher|Speicher-Kit|SSD|Festplatte)\s+)+', '', title, flags=re.I)
-    known = r'(WESTERN DIGITAL|PATRIOT MEMORY|TEAM GROUP|G[.]?SKILL|MSI|AMD|ASUS|KINGSTON|CORSAIR|SAMSUNG|SAPPHIRE|GIGABYTE|CRUCIAL|ADATA|PNY|GAINWARD|NVIDIA)\b'
+    known = (
+        r'(WESTERN DIGITAL|PATRIOT(?: MEMORY)?|TEAM ?GROUP|G[.]?SKILL|MSI|AMD|'
+        r'ASUS|KINGSTON|CORSAIR|SAMSUNG|SAPPHIRE|GIGABYTE|CRUCIAL|ADATA|PNY|'
+        r'GAINWARD|NVIDIA|ZOTAC|INNO3D|PALIT|BIOSTAR|POWERCOLOR|ASROCK|XFX|'
+        r'HP(?:E)?|LENOVO|ACER|DELL|GOODRAM|TRANSCEND|SILICON POWER|LEXAR|'
+        r'COREPARTS|XPG|HIKSEMI|MICRON|SYNOLOGY|SANDISK)\b'
+    )
     match = re.match(known, heading, re.I)
     if not match:
         return True
