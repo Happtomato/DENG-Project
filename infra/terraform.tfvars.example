@@ -1,0 +1,8 @@
+project_id = "your-gcp-project-id"
+raw_bucket = "your-globally-unique-deng-raw-bucket"
+dataset_id = "deng_prices"
+
+# Build/publish your own image, or use the team image with Artifact Registry access.
+warehouse_dataset = "deng_snapshot_20261130_120000"
+runner_image = "europe-west1-docker.pkg.dev/deng-pc-components/deng-pipeline/runner@sha256:3b753ec5e679fa3d84e8012b231c4c2584e06d190238df4863785ea32f82aa78"
+cloud_schedule_paused = false

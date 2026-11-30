@@ -4,6 +4,7 @@
 	import {
 		ArrowUpRight,
 		BarChart3,
+		BookOpen,
 		Cpu,
 		FlaskConical,
 		Menu,
@@ -24,7 +25,8 @@
 		{ href: '/', label: 'Übersicht', icon: FlaskConical },
 		{ href: '/explore', label: 'Entdecken', icon: Search },
 		{ href: '/analytics', label: 'Analysen', icon: BarChart3 },
-		{ href: '/pipelines', label: 'Pipeline Lab', icon: Cpu }
+		{ href: '/pipelines', label: 'Pipeline Lab', icon: Cpu },
+		{ href: '/report', label: 'Projektbericht', icon: BookOpen }
 	];
 	onMount(() => prefs.init());
 </script>
@@ -45,7 +47,7 @@
 			<span class="brand-mark"><FlaskConical size={20} strokeWidth={2.1} /></span>
 			<span class="brand-copy">{project.name}<small>{project.credit}</small></span>
 		</a>
-		<div class="side-label">{tx('Entdecken', prefs.lang).toUpperCase()} <span>01 / 04</span></div>
+		<div class="side-label">{tx('Entdecken', prefs.lang).toUpperCase()}</div>
 		<nav aria-label={tx('Übersicht', prefs.lang)}>
 			{#each nav as item (item.href)}
 				<a

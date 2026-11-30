@@ -100,7 +100,7 @@
 			>
 		</div>
 		<p class="mini-note">
-			{tx('Basierend auf CHF- und Eindeutigkeitsprüfungen in PostgreSQL.', prefs.lang)}
+			{tx('Basierend auf CHF- und Eindeutigkeitsprüfungen in BigQuery.', prefs.lang)}
 		</p>
 	</section>
 </div>

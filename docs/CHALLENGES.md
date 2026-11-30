@@ -1,3 +1,6 @@
+> Historical local/Midterm material. Current operation is described in
+> [Final architecture](FINAL_CLOUD.md) and [Reviewer setup](REVIEWER_SETUP.md).
+
 # Project challenges and access decisions
 
 This document records the main difficulties encountered by the two-person HSLU Data Engineering team. It separates observed results from unconfirmed causes. Dates refer to 2026; older run counts are historical snapshots, not current database totals. See the [runbook](RUN_COMMANDS.md) for commands and the [midterm audit](MIDTERM_AUDIT.md) for verification evidence.

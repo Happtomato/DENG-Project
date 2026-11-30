@@ -6,3 +6,6 @@ dist
 .env
 .env.*
 npm-debug.log*
+.env*
+!.env.example
+.review-credentials

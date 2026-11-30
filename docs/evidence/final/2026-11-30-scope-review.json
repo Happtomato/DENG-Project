@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-30",
+  "sample_size": 18,
+  "purpose": "Expanded brand scope review; daily selection remains 19 active items",
+  "products": [
+    {
+      "category": "gpu",
+      "sku": "2229293",
+      "brand": "ASUS",
+      "title": "ASUS Dual GeForce RTX 3050 OC Edition 6GB GDDR6 (NVIDIA, Grafikkarte)",
+      "status": "accepted",
+      "mpn": "90YV0K60-M0NA00",
+      "eligible_candidate": true,
+      "review_reason": "Scope and stated manufacturer MPN pass; not promoted to daily selection"
+    },
+    {
+      "category": "gpu",
+      "sku": "2252345",
+      "brand": "ASUS",
+      "title": "ASUS GeForce RTX 3050 LP BRK OC Edition 6GB GDDR6 (NVIDIA, Grafikkarte)",
+      "status": "accepted",
+      "mpn": "90YV0KQ0-M0NA00",
+      "eligible_candidate": true,
+      "review_reason": "Scope and stated manufacturer MPN pass; not promoted to daily selection"
+    },
+    {
+      "category": "gpu",
+      "sku": "2253346",
+      "brand": "ASUS",
+      "title": "ASUS GeForce GT 1030 2GB GDDR5 Low-Profile - Grafikkarte",
+      "status": "review",
+      "mpn": "90YV0AT2-M0NA00",
+      "eligible_candidate": false,
+      "review_reason": "consumer_gpu_family_unknown"
+    },
+    {
+      "category": "gpu",
+      "sku": "2254020",
+      "brand": "ASUS",
+      "title": "ASUS Grafikkarte, GDDR5, PCIe x1 Version 2.0 (NVIDIA, Grafikkarte)",
+      "status": "review",
+      "mpn": "90YV0H20-M0NA00",
+      "eligible_candidate": false,
+      "review_reason": "consumer_gpu_family_unknown"
+    },
+    {
+      "category": "gpu",
+      "sku": "2277231",
+      "brand": "ASUS",
+      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC Edition (NVIDIA, Grafikkarte)",
+      "status": "accepted",
+      "mpn": "90YV0LZ0-M0NA00",
+      "eligible_candidate": true,
+      "review_reason": "Scope and stated manufacturer MPN pass; not promoted to daily selection"
+    },
+    {
+      "category": "gpu",
+      "sku": "2277755",
+      "brand": null,
+      "title": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 (AMD, Grafikkarte)",
+      "status": "candidate",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "No successful detail capture"
+    },
+    {
+      "category": "ram",
+      "sku": "100594182",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT8G48C40U5 8GB DDR5-4800 CL40 (16GBIT) PC Arbeitsspeicher 8 GB DDR5",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ram",
+      "sku": "101374492",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT16G4SFRA32A 16GB DDR4 3200 MT/S 260PIN Arbeitsspeicher-PC 16 GB DDR4",
+      "status": "excluded",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "excluded_hardware_or_condition"
+    },
+    {
+      "category": "ram",
+      "sku": "101731639",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT8G4SFRA32A 8GB DDR4 3200 Arbeitsspeicher 8 GB DDR4",
+      "status": "excluded",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "excluded_hardware_or_condition"
+    },
+    {
+      "category": "ram",
+      "sku": "102199653",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT2K16G56C46U5 Arbeitsspeicher 32 GB DDR5",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ram",
+      "sku": "102840282",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT8G48C40S5 8GB DDR5-4800 CL40 (16GBIT) PC Arbeitsspeicher 8 GB DDR5",
+      "status": "excluded",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "excluded_hardware_or_condition"
+    },
+    {
+      "category": "ram",
+      "sku": "102840339",
+      "brand": "TEAM GROUP",
+      "title": "TEAM GROUP 2x8GB, 1.35V, Vulcan Z series, grey Arbeitsspeicher 16 GB DDR4",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ssd",
+      "sku": "2282678",
+      "brand": "SANDISK",
+      "title": "SANDISK WD_BLACK SN7100 Festplatte, 2 TB SSD M.2 via NVMe, intern",
+      "status": "accepted",
+      "mpn": "WDBELG0020BBK-WRSN",
+      "eligible_candidate": true,
+      "review_reason": "Scope and stated manufacturer MPN pass; not promoted to daily selection"
+    },
+    {
+      "category": "ssd",
+      "sku": "107727761",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT2000T700SSD5 T700 2TB HS, 2 TB, SSD, 0 \", intern",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ssd",
+      "sku": "107727798",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT4000T700SSD5 T700 4TB HS, 4 TB, SSD, 0 \", intern",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ssd",
+      "sku": "147117142",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT1000P310SSD8 P310 2280 1TB, 1 TB, SSD, 0 \", intern",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ssd",
+      "sku": "150115629",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT500P310SSD8 P310 2280 500GB, 500 GB, SSD, 0 \", intern",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    },
+    {
+      "category": "ssd",
+      "sku": "152119936",
+      "brand": "CRUCIAL",
+      "title": "CRUCIAL CT2000P310SSD8 P310 2280 2TB, 2 TB, SSD, 0 \", intern",
+      "status": "accepted",
+      "mpn": null,
+      "eligible_candidate": false,
+      "review_reason": "in_scope"
+    }
+  ]
+}

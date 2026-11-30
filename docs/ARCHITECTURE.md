@@ -1,3 +1,6 @@
+> Historical local/Midterm material. Current operation is described in
+> [Final architecture](FINAL_CLOUD.md) and [Reviewer setup](REVIEWER_SETUP.md).
+
 # Architecture v0.2 — local midterm system
 
 The system retains MediaMarkt and SwissHardware adapters, a small manual Digitec proof of concept, Raw files, PostgreSQL, one Prefect flow, and a read-only SvelteKit frontend. SwissHardware live collection is disabled after its Shopify access block on 28 October 2026; existing records remain in PostgreSQL. Cloud, Terraform, GCS, and BigQuery belong to the final phase.

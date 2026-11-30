@@ -225,7 +225,7 @@ def brand_decision(category, brand, title, config):
     normalized = re.sub(r"[^A-Z0-9]", "", str(brand).upper())
     allowed = {re.sub(r"[^A-Z0-9]", "", name.upper()) for name in config['brands']}
     # ROG is a product line, not the JSON-LD manufacturer (which is ASUS).
-    if category == 'gpu' and normalized == 'ASUS':
+    if category == 'gpu' and normalized == 'ASUS' and 'ASUS' not in allowed:
         if 'ASUSROG' not in allowed or not re.search(r"\bROG\b", str(title), re.I):
             return "excluded", "gpu_boardpartner_filter"
         return "accepted", "in_scope"

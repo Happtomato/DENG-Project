@@ -30,3 +30,18 @@ Six retained listing captures from 15 October cover two pages per category and y
 `select_daily()` uses offer membership, URLs, and the latest successful observation from PostgreSQL. It skips older offers now outside the active scope. The JSON catalog retains discovery candidates and fetch errors but does not define DAILY's product set. HTTP errors never delete offers or prices. A same-day rerun uses the same Raw file; a new day's successful fetch receives its real observation timestamp. REPLAY interprets saved Raw files under the scope recorded with them, preserving historical observations.
 
 Historical counts for known, fetched, validated, and imported products are in [the phase 3.5 report](archive/PHASE3_5.md). For current counts, run `backend.flow catalog` and `backend.flow verify`. Raw files, saved HTML, and fixtures remain available. The former single-product CLI and `inspect.py` were removed when their duplicate fetch/write paths became unnecessary.
+
+## Current tracking and expanded-scope review
+
+The active BigQuery selection contains nineteen MediaMarkt listings. The local
+03:00 source service uploads raw data and a completed manifest to GCS and invokes
+source-free Cloud Run processing. Cloud Scheduler repeats processing at 03:10.
+Direct Cloud Run collection returned HTTP 403 and is outside the active path.
+
+`scope.json` remains the validated production rule set. The separately named
+`scope_candidate.json` includes additional consumer board, RAM and SSD brands
+for review. When ASUS itself is explicitly allowed in the candidate config,
+Dual/TUF boards can pass the brand rule; the original ASUS ROG-only config keeps
+its previous behaviour. Scope/identity validation is still needed before a
+candidate enters the daily tracking table. An initial 18-URL sample and its
+MPN eligibility results are documented under `docs/evidence/final/`.

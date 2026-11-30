@@ -53,6 +53,12 @@ class ParsingTests(unittest.TestCase):
         r['brand']['name'] = 'GIGABYTE'
         self.assertEqual(p.scope_decision(r,'gpu',CONFIG['gpu'])[0], 'excluded')
 
+    def test_expanded_gpu_scope_can_include_asus_outside_rog(self):
+        expanded = copy.deepcopy(CONFIG['gpu'])
+        expanded['brands'] = ['ASUS', 'ASUS ROG', 'MSI']
+        self.assertEqual(p.brand_decision('gpu', 'ASUS', 'ASUS TUF RTX 5070', expanded)[0], 'accepted')
+        self.assertEqual(p.brand_decision('gpu', 'ASUS', 'ASUS TUF RTX 5070', CONFIG['gpu'])[0], 'excluded')
+
     def test_strict_ram_and_ssd_brands(self):
         self.assertEqual(p.brand_decision('ram','G.Skill','G.SKILL kit',CONFIG['ram'])[0], 'accepted')
         self.assertEqual(p.brand_decision('ram','ADATA','ADATA DIMM',CONFIG['ram'])[0], 'excluded')

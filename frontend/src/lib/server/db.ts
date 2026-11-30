@@ -1,41 +1,62 @@
 import { env } from '$env/dynamic/private';
-import pg from 'pg';
+import { BigQuery } from '@google-cloud/bigquery';
 
-let pool: pg.Pool | undefined;
+let client: BigQuery | undefined;
 
-function getPool() {
-	if (!pool) {
-		const connectionString = env.DATABASE_URL;
-		if (!connectionString && !(env.POSTGRES_DB && env.POSTGRES_USER && env.POSTGRES_PASSWORD)) {
-			throw new Error(
-				'Datenbank nicht konfiguriert. DATABASE_URL oder POSTGRES_DB/USER/PASSWORD in frontend/.env.local setzen.'
-			);
-		}
-		pool = new pg.Pool({
-			...(connectionString
-				? { connectionString }
-				: {
-						host: env.POSTGRES_HOST || '127.0.0.1',
-						port: Number(env.POSTGRES_PORT || 5432),
-						database: env.POSTGRES_DB,
-						user: env.POSTGRES_USER,
-						password: env.POSTGRES_PASSWORD
-					}),
-			max: 5,
-			connectionTimeoutMillis: 2500,
-			idleTimeoutMillis: 10000,
-			application_name: 'hardware-pulse'
-		});
+function plain(value: unknown): unknown {
+	if (value === null || value === undefined) return value;
+	if (Array.isArray(value)) return value.map(plain);
+	if (typeof value === 'object') {
+		const item = value as { constructor?: { name?: string }; value?: unknown };
+		if (
+			['BigQueryTimestamp', 'BigQueryDate', 'BigQueryDatetime'].includes(
+				item.constructor?.name || ''
+			)
+		)
+			return item.value;
+		if (item.constructor?.name === 'Big') return Number(String(value));
+		return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, plain(entry)]));
 	}
-	return pool;
+	return value;
 }
 
-export async function query<T extends pg.QueryResultRow>(
+export async function query<T extends Record<string, unknown>>(
 	sql: string,
 	params: unknown[] = []
 ): Promise<T[]> {
-	const result = await getPool().query<T>(sql, params);
-	return result.rows;
+	const project = env.BIGQUERY_PROJECT_ID;
+	const dataset = env.BIGQUERY_DATASET;
+	if (project !== 'deng-pc-components' || !dataset || !/^[A-Za-z_][A-Za-z0-9_]*$/.test(dataset)) {
+		throw new Error('BIGQUERY_PROJECT_ID=deng-pc-components und BIGQUERY_DATASET konfigurieren.');
+	}
+	client ??= new BigQuery({ projectId: project });
+	const parameters = Object.fromEntries(params.map((value, index) => ['p' + (index + 1), value]));
+	const types = Object.fromEntries(
+		params.map((value, index) => [
+			'p' + (index + 1),
+			Array.isArray(value)
+				? ['STRING']
+				: value === null
+					? 'FLOAT64'
+					: typeof value === 'boolean'
+						? 'BOOL'
+						: typeof value === 'number'
+							? Number.isInteger(value)
+								? 'INT64'
+								: 'FLOAT64'
+							: 'STRING'
+		])
+	);
+	const [rows] = await client.query({
+		query: sql.replace(/\$(\d+)/g, '@p$1'),
+		params: parameters,
+		types,
+		defaultDataset: { projectId: project, datasetId: dataset },
+		location: 'EU',
+		parseJSON: true,
+		maximumBytesBilled: env.BIGQUERY_MAX_BYTES_BILLED || '1000000000'
+	});
+	return plain(rows) as T[];
 }
 
 export function serialize<T>(value: T): T {

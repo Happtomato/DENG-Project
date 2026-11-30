@@ -255,8 +255,7 @@ def load_chart_points(conn, offer_id, points, sha, chart_path):
             VALUES (%s,%s,'loaded') ON CONFLICT(sha256) DO NOTHING''', (sha,str(chart_path)))
         for valid_from, price in points:
             previous = conn.execute('''SELECT price_chf FROM retailer_price_change
-                WHERE retailer_product_id=%s AN
-                D valid_from=%s''', (offer_id,valid_from)).fetchone()
+                WHERE retailer_product_id=%s AND valid_from=%s''', (offer_id,valid_from)).fetchone()
             if previous:
                 if previous['price_chf'] != price:
                     raise InvalidRecord('Historical chart conflicts with an imported validFrom')

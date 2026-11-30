@@ -1,13 +1,13 @@
 import type { PageServerLoad } from './$types';
 import { featuredProduct, overview } from '$lib/server/products';
 import { catalogSummary } from '$lib/server/catalog';
-import { prefectStatus } from '$lib/server/prefect';
+import { pipelineStatus } from '$lib/server/pipeline';
 
 export const load: PageServerLoad = async () => {
 	const [db, catalog, prefect, featured] = await Promise.allSettled([
 		overview(),
 		catalogSummary(),
-		prefectStatus(),
+		pipelineStatus(),
 		featuredProduct()
 	]);
 	return {

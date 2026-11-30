@@ -1,0 +1,7 @@
+{
+  "project": "deng-pc-components",
+  "project_number": "897052231351",
+  "bucket": "deng-pc-components-deng-raw",
+  "dataset": "deng_prices",
+  "warehouse_dataset": "deng_snapshot_20261130_120000"
+}

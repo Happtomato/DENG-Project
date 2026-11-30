@@ -1,14 +1,18 @@
-# Documentation guide
+# Documentation map
 
-Start with the [root README](../README.md). The maintained project documents are:
+Current Final operation:
 
-| Document | Use |
+| Document | Purpose |
 | --- | --- |
-| [RUN_COMMANDS.md](RUN_COMMANDS.md) | Setup, safe operation, seed import/export, SQL checks, and shutdown |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture v0.2, data model, orchestration, failures, and decisions |
-| [MIDTERM_AUDIT.md](MIDTERM_AUDIT.md) | Midterm checklist with dated evidence and limitations |
-| [MEDIAMARKT.md](MEDIAMARKT.md) | MediaMarkt parsing and collection rules |
-| [CHALLENGES.md](CHALLENGES.md) | Source access, data quality, reliability issues, and project decisions |
-| [CODE_GUIDE.md](CODE_GUIDE.md) | Short explanation of each active script and named function |
+| [Reviewer setup](REVIEWER_SETUP.md) | Fresh checkout, login, permissions, tests and expected results |
+| [Final architecture](FINAL_CLOUD.md) | Cloud Run, Scheduler, GCS, BigQuery, reruns and limitations |
+| [MediaMarkt adapter](MEDIAMARKT.md) | Product scope, parsing and manual discovery |
+| [Data map](../data/README.md) | Retained Midterm fixtures and archived later captures |
+| [Toppreise API](TOPPREISE_API.md) | Optional aggregator adapter and limitations |
 
-`archive/` contains superseded phase reports and inactive phase-1 SQL. Some reports retain their original German wording as historical records; they are not current setup instructions. `evidence/` contains saved test, SQL, and run evidence. Neither directory is executed by Docker or Prefect. The current data-folder map is in [data/README.md](../data/README.md).
+Historical Midterm material remains available through
+[the Midterm README](midterm/README.md), [Architecture v0.2](ARCHITECTURE.md),
+[the Midterm audit](MIDTERM_AUDIT.md) and [the local runbook](RUN_COMMANDS.md).
+The `archive/` directory contains the earlier architecture and phase reports
+needed to explain the evolution. `evidence/` preserves dated checks. Historical
+source limitations and counts describe the state at their stated dates.

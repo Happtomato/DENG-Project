@@ -119,7 +119,7 @@
 		<div>
 			<p class="section-kicker">02 / LIVE DATA</p>
 			<h2>{tx('Zuletzt beobachtet', prefs.lang)}</h2>
-			<p>{tx('Neueste echte Preismessungen aus PostgreSQL.', prefs.lang)}</p>
+			<p>{tx('Neueste echte Preismessungen aus BigQuery.', prefs.lang)}</p>
 		</div>
 		<a class="text-link" href="/explore"
 			>{tx('Alle Produkte ansehen', prefs.lang)} <ArrowUpRight size={16} /></a

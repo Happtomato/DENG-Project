@@ -1,0 +1,3188 @@
+{
+  "removed_local_captures": 530,
+  "bytes_removed": 571871427,
+  "retained_midterm_through": "2026-10-31",
+  "archive_manifest": "gs://deng-pc-components-deng-raw/migration/20261130_120000/manifest.json",
+  "files": [
+    {
+      "path": "data/raw/mediamarkt/100188595_2026-11-17.json",
+      "sha256": "16920ff302ef04679de0b133118b964a478862b05b6e1f4bf9334368c8ae3bc7",
+      "bytes": 1074152,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/100188595_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/100508613_2026-11-17.json",
+      "sha256": "caa03e1f5bf9f0428fce6abe082b20e06f9d32207f5b3a3dfea9e00b7353bd73",
+      "bytes": 1106050,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/100508613_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/102141931_2026-11-17.json",
+      "sha256": "135b7fba75fd077e782ef94a72638a75926543f381bd415e700a621b0d30008a",
+      "bytes": 1078414,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/102141931_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/102840381_2026-11-17.json",
+      "sha256": "ea61722808dd1e1db59a181e9c99eed7d58c7a65b6e96abe4ef3dcae5e4db333",
+      "bytes": 1086345,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/102840381_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/102840455_2026-11-17.json",
+      "sha256": "9fc8ffc95faeb573d4264ab35089c77da82d7f9e6e9fb9610e18c467fee9b157",
+      "bytes": 1098044,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/102840455_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/104821941_2026-11-17.json",
+      "sha256": "165f2ebbf350c8841b3db9b2b48d6fb55a946392f8dab60954259a3ed603c8db",
+      "bytes": 1080597,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/104821941_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/104822012_2026-11-17.json",
+      "sha256": "6a32599abd022037304ded3b9c9cbb3b543e77053c983007a873624b06fbdc65",
+      "bytes": 1086785,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/104822012_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/106781586_2026-11-17.json",
+      "sha256": "432caec95f36e0b774dc56d13ecbe17d989bc09908e2388fe5377c41480bff67",
+      "bytes": 1076588,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/106781586_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/107383434_2026-11-17.json",
+      "sha256": "a65aedf0a49ebe4dd52773e4586b735e1d7f312a294e3a3fba43a5e266bf4c38",
+      "bytes": 1073171,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/107383434_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/107383439_2026-11-17.json",
+      "sha256": "b578e5c0027980757e4f60d5594a0fc8b8c264518e6c607f5e8ba484231a99f1",
+      "bytes": 1082020,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/107383439_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/107733979_2026-11-17.json",
+      "sha256": "031685575d020e5b866291201d11941edede4783f01264828cdf4e69a0bab8e5",
+      "bytes": 1081117,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/107733979_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/108276196_2026-11-17.json",
+      "sha256": "1abd9b5e45b2e46728eba3668ee94945832ccb9a12fbcde8b7fd5709eef8d540",
+      "bytes": 1063729,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/108276196_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/108503124_2026-11-17.json",
+      "sha256": "0e9422582fe62f01757d4a34f803caa9479ebad9a61c0f78d3a36c36e23ad74b",
+      "bytes": 1079032,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/108503124_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/108503154_2026-11-17.json",
+      "sha256": "fd6506486e96da531fe5c662540d5f94eb8a29b80bbd441dd103f88a89ac58ab",
+      "bytes": 1083563,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/108503154_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/116929156_2026-11-17.json",
+      "sha256": "e2f2b21fd2d93edc05475be018e09d80b9a641400e32f6539b1c514db0708518",
+      "bytes": 1098246,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/116929156_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/120808857_2026-11-17.json",
+      "sha256": "221fd800cd580ce257f51b70aac27f760341ec3c6b562839db8e0d8f53d419bd",
+      "bytes": 1103771,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/120808857_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123032324_2026-11-17.json",
+      "sha256": "ebac853a7b71c03a3f6c5d16fa178ff2eb71e4fc13244551bb558969f4225e36",
+      "bytes": 1075826,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123032324_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123033236_2026-11-17.json",
+      "sha256": "ac1eae10121f850d2c908d1f9db6b3cd154f3fe4d546e3a60040b08422f2f7e8",
+      "bytes": 1071641,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123033236_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123033278_2026-11-17.json",
+      "sha256": "5344434c2c24eeae7928d946053f4264da74a794c69078e8ba832199f9ae8079",
+      "bytes": 1067283,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123033278_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123428898_2026-11-17.json",
+      "sha256": "cf016b07351b29096c50cfbb5a45ebe7b721d359d1e119eac4168afe4623b8e0",
+      "bytes": 1056662,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123428898_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123428919_2026-11-17.json",
+      "sha256": "92e53543a46511d0e8ef24bac8091a8c53fa40f64cd536914efecb5033a01c7c",
+      "bytes": 1070618,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123428919_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123428924_2026-11-17.json",
+      "sha256": "1f10c327f4f3c583db131a12f8209157bbad1766a320b5f64e46e19f1749f48d",
+      "bytes": 1072170,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123428924_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429158_2026-11-17.json",
+      "sha256": "a96a9950d45d8498be60664ad7bf98df02edde5813cea493855ed1589a34d41f",
+      "bytes": 1068997,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429158_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429214_2026-11-17.json",
+      "sha256": "eca2dd40249b68df3e3f2d8f7374fcdd3fb3e2d4af0ec28f69da3fc15fbb1dd1",
+      "bytes": 1087764,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429214_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429215_2026-11-17.json",
+      "sha256": "94243770eb0ec7420549cc75ca21281291592d513e69f7051db7cf90bfaed087",
+      "bytes": 1072386,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429215_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429230_2026-11-17.json",
+      "sha256": "fecca336868f17a3db2df7f6b29a62063fa82cc6b268223a57e3b5be53248c7b",
+      "bytes": 1068454,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429230_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429237_2026-11-17.json",
+      "sha256": "d2d09b371b302ee5bc3d68cc627e48a4226a6c6ec54d6dd871ce12fbec9c103a",
+      "bytes": 1071657,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429237_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429271_2026-11-17.json",
+      "sha256": "b180a1245820ad607948d00c46b1fcced063d19507a5e860765df62ec1fc6606",
+      "bytes": 1082289,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429271_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429326_2026-11-17.json",
+      "sha256": "8197d61e93bdfff511c9a94846f0fad5c66522d5999637988bbd6ec14c07eed1",
+      "bytes": 1072644,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429326_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429348_2026-11-17.json",
+      "sha256": "58260df0a74af4a6b5ea6b0430989856bfe3488e4db43e31fde7f841edf5e764",
+      "bytes": 1078746,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429348_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123429387_2026-11-17.json",
+      "sha256": "6a7c7b73c9aab0de625d455bb1e5f5541f344c7d1b23d97cbc971252447fed52",
+      "bytes": 1054656,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123429387_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123432414_2026-11-17.json",
+      "sha256": "d790dae00f39bf401c2a28e2ee3bb80c7afa10688421751a71abfbe522999b3b",
+      "bytes": 1072949,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123432414_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123432544_2026-11-17.json",
+      "sha256": "36a65152062a8fa98173287618f4a262bdad933218a2991eb8223981060156d8",
+      "bytes": 1067473,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123432544_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123432778_2026-11-17.json",
+      "sha256": "2a2c75f2b731aa44f2dda371f3714e41c7526f61bb77ddde7efae09d72ebbcb9",
+      "bytes": 1080796,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123432778_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123432973_2026-11-17.json",
+      "sha256": "08511bffdb8b7186c13e4fb27e0aa95bb17f9cfd8e8a7fa5be607f67418e1ed3",
+      "bytes": 1058075,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123432973_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123432978_2026-11-17.json",
+      "sha256": "2a5e09a8328e21a6e470704dce575a740136dd4060e12b0941f3f151c15f6d5c",
+      "bytes": 1084377,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123432978_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433052_2026-11-17.json",
+      "sha256": "7ad1e4bf4294769e75bbab20b8c52f40bb1b71b78577b071d29e083214efb7d2",
+      "bytes": 1072709,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433052_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433081_2026-11-17.json",
+      "sha256": "5002342258c7a8b173680302f5b77ed13ea275b38ace32f2d2192ecf9e8d0c3a",
+      "bytes": 1075516,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433081_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433083_2026-11-17.json",
+      "sha256": "f9b58f711dd55060d503e208ca2a5eaa39cb0e87c511a397ff55245517c64078",
+      "bytes": 1062203,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433083_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433088_2026-11-17.json",
+      "sha256": "357a9c845459aa822a478be6e7acd83bafaf588dd1ae81cbd9ba2b01ce22f65a",
+      "bytes": 1077519,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433088_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433235_2026-11-17.json",
+      "sha256": "f55ec9fe37c7595ce949da8edb73fca13a7003ef85e31f9d2a0cd866dc12ba78",
+      "bytes": 1077185,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433235_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433303_2026-11-17.json",
+      "sha256": "1542f194802dc82d3d7b21115a0442d71889832c78c2ea0bac53e19881e72522",
+      "bytes": 1082060,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433303_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123433313_2026-11-17.json",
+      "sha256": "375f0e3c5914284d15318c6344b0d0f4e1adb474003d1a052d0c0a11038cf9b7",
+      "bytes": 1076358,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123433313_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123435187_2026-11-17.json",
+      "sha256": "0dd08304ff82896d336d97d2eba62bd6414b20dea4da8bbd0df9fe6964b0f7d6",
+      "bytes": 1075276,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123435187_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123435350_2026-11-17.json",
+      "sha256": "f69937c7f3f770339f25f11fb9095b275f233db8873086bec7293021a348b498",
+      "bytes": 1067309,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123435350_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123435520_2026-11-17.json",
+      "sha256": "95e9211b260b1c30039b63cdc6b6d9d36dd768fd14e5225d732a8e21f6d2b224",
+      "bytes": 1066102,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123435520_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123435956_2026-11-17.json",
+      "sha256": "99dfb4ad231b8ffd035f54f51c36554d2fef8868293d08a14dd3c55c2289180a",
+      "bytes": 1064013,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123435956_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/123471939_2026-11-17.json",
+      "sha256": "6c4f1e660f76ace4f4c4b44bf3af179039dfaf4cbea1559bcebb9408ac00dab6",
+      "bytes": 1100464,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/123471939_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125237186_2026-11-17.json",
+      "sha256": "ee80325934bcf0cea97ff6d4bc81c37903e70623776d871f21119f3b893f100a",
+      "bytes": 1077935,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125237186_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125237347_2026-11-17.json",
+      "sha256": "ac8f06ce17c7c227713a9123dfbf8e7356fb38db2b62945411312bd13d5a2feb",
+      "bytes": 1079414,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125237347_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125238000_2026-11-17.json",
+      "sha256": "48b4e0ab0b29da2069278f00f55eb3c778bde1ed5c5cd58eb89f58b431e5298c",
+      "bytes": 1144531,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125238000_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125245836_2026-11-17.json",
+      "sha256": "c62bb9ca946a68a9cd032ec9ace0b1ac5bc96300be88c8ebca81714eac49fbd3",
+      "bytes": 1074727,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125245836_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125245917_2026-11-17.json",
+      "sha256": "586ffbca8016673748fa4cf2e48cbcb7070630d59d697d7bc63500bd738f2ce5",
+      "bytes": 1110269,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125245917_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/125245943_2026-11-17.json",
+      "sha256": "4a274980515df55092ad1cc428dd9ab2a6cc09dcac7d0082030060db96f0c5a3",
+      "bytes": 1091770,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/125245943_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128222919_2026-11-17.json",
+      "sha256": "a6f8afddb91890101196bd428bb1b7f891dc6edd9e2c2ba71a93a986bc691265",
+      "bytes": 1077143,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128222919_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128222920_2026-11-17.json",
+      "sha256": "d6396b2d8191e86a3fc07f56a2e7f9e680833c622da62bea9ce3861cafa6eb45",
+      "bytes": 1069272,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128222920_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128223397_2026-11-17.json",
+      "sha256": "aeff993a371eba0f49cf02b62e3ca5bfae79b675a09727a626679dd50be99d78",
+      "bytes": 1082769,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128223397_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128223670_2026-11-17.json",
+      "sha256": "3007ee35aba76ce2e3995e6a2911da2ca8a12c4c25b42135fda9832ab5c8c889",
+      "bytes": 1061591,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128223670_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224100_2026-11-17.json",
+      "sha256": "49e96536593447675f8d854514eb30450909775ab8ead31965f3ea329c9f2869",
+      "bytes": 1104114,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224100_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224327_2026-11-17.json",
+      "sha256": "de0bf6468f1e0ad673f2e3c1994ee1a26130c4ef7199304f9b245779a0a482c3",
+      "bytes": 1087371,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224327_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224488_2026-11-17.json",
+      "sha256": "e09b3099d52edd23b54d2e88572e4dd8e338b714fec60a6bd93a49f2649a1889",
+      "bytes": 1067783,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224488_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224490_2026-11-17.json",
+      "sha256": "ebdffc2b681e3a04141591a1413960aa6c33a00083830e5f046f34cb0e68c463",
+      "bytes": 1079340,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224490_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224520_2026-11-17.json",
+      "sha256": "e05e5ab1dfa0d7f075c28418df69452225615b5702117c5b5c500319c7058f0d",
+      "bytes": 1067291,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224520_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224615_2026-11-17.json",
+      "sha256": "adfd27f44d1bcbeb43ec6d9ea7b28c1efb65b2c4ac6078993fe361567198be6f",
+      "bytes": 1078238,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224615_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224733_2026-11-17.json",
+      "sha256": "663e97a7062d98e053d09791f3ae1679b08498a25de9ab5b3ef45629033fde2b",
+      "bytes": 1068593,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224733_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128224807_2026-11-17.json",
+      "sha256": "7cf968f6e40e575df0bade206d15b565b0dc496428e0473d2ca5ce61924229e3",
+      "bytes": 1079430,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128224807_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/128225102_2026-11-17.json",
+      "sha256": "d5e3f0a97f523ab2080a8bbfda801990acf9889d33e919e34bfdd8d7ec2902c7",
+      "bytes": 1066810,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/128225102_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/130009864_2026-11-17.json",
+      "sha256": "d56764da73697576f41d58ee76d0d894962053f22873cb0efb222b5f1fd533b9",
+      "bytes": 1075662,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/130009864_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/130149961_2026-11-17.json",
+      "sha256": "d64f244c593786b6afbabc4f0783c146f5077c606e46bf4e97c67b4d244a4176",
+      "bytes": 1079186,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/130149961_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/131730929_2026-11-17.json",
+      "sha256": "cf8f46932462f842e03a30067229affc8053914fb20f35e42cdb06bf3332fb94",
+      "bytes": 1077530,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/131730929_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/131740193_2026-11-17.json",
+      "sha256": "9a709e9156e7122cbfc3586070ed0fecbea7dfb2ff27f6cd9d6e88b85669e1c2",
+      "bytes": 1065922,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/131740193_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/131740208_2026-11-17.json",
+      "sha256": "a4a38b0a678e9b0f9a65a9af6c824c0190dfceb855646ee56350bc744eac9b01",
+      "bytes": 1073864,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/131740208_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/132774150_2026-11-17.json",
+      "sha256": "f0075e1058d3b17e18cbcb3a0a2176418c8e59d882956744d23fa6525ba53e56",
+      "bytes": 1081878,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/132774150_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/132774192_2026-11-17.json",
+      "sha256": "7aa2d031e437fc202dc1a1184717897b04abbeff6c63bfa9d89e5652743c2193",
+      "bytes": 1105711,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/132774192_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/132774193_2026-11-17.json",
+      "sha256": "f985e8ac8bbb1486821a60f00cd2ecbd772ecc435715b0bcab50ab61609463c1",
+      "bytes": 1080492,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/132774193_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133485935_2026-11-17.json",
+      "sha256": "4a7b49588a3fbe41b55d202d64a5d6e5bb44965b4b41ad17da7496c9feb98a90",
+      "bytes": 1069095,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133485935_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133485959_2026-11-17.json",
+      "sha256": "ca7a497feb7c07ae9a08a75ac6e1784b7a7f1b919a6f2fe9d5833106090be7cb",
+      "bytes": 1060777,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133485959_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486027_2026-11-17.json",
+      "sha256": "38b2881170d561aa83a8d2ef17658c7438b9861915c420afc2a0c72dc04da48a",
+      "bytes": 1052098,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486027_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486058_2026-11-17.json",
+      "sha256": "e2f1aa9793877b59ea777d8ca099e2d3ae6fbaa74715c45327bb01870c96fa8a",
+      "bytes": 1072725,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486058_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486061_2026-11-17.json",
+      "sha256": "5aa7bdaf78f04831c46e3bee122dc17caeac2ba3e63baddf1f8f590d730ee818",
+      "bytes": 1066173,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486061_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486066_2026-11-17.json",
+      "sha256": "81973a7acad6bd6689e8493355aeafef664866a210be12a0482dc0304e594de8",
+      "bytes": 1058987,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486066_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486071_2026-11-17.json",
+      "sha256": "cf7a7a9d0155b16bdc031567a260536f3fa7c392ca4134e3b4623e17359be004",
+      "bytes": 1063539,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486071_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486206_2026-11-17.json",
+      "sha256": "35d83d5aefa3d4e6c5122fa18feb9dcc84bd489ae45f31d7ef30f5ff5669ec53",
+      "bytes": 1064446,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486206_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486218_2026-11-17.json",
+      "sha256": "d9a16e22345dcce9d41fd26dc751029d4e3215c995a5442f1ff4eadb8188bcf3",
+      "bytes": 1055963,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486218_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133486238_2026-11-17.json",
+      "sha256": "9348b16a27ce4c6584ebce4896761697ae7ddcd5952748ee180098785fdf91aa",
+      "bytes": 1067501,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133486238_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/133841935_2026-11-17.json",
+      "sha256": "18710ce347f58ff3fdf05fe73690f7b425ad2f521f5c2fa86b56da567dadf9af",
+      "bytes": 1077129,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/133841935_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134371087_2026-11-17.json",
+      "sha256": "d62d8b400642e34c0e65ab2075f4f29dfee58f7468749dca9bf5eec3ad11bf3e",
+      "bytes": 1073084,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134371087_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134371093_2026-11-17.json",
+      "sha256": "c6864dd5b76cf38914436527d86420ba940ed47d4a6978710c660c395070076a",
+      "bytes": 1077533,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134371093_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134371099_2026-11-17.json",
+      "sha256": "3a5db7baa7e683b9626519b510f86c3688acf41b8624b3321728bcf2ce2f1f10",
+      "bytes": 1079787,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134371099_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134685641_2026-11-17.json",
+      "sha256": "16eff96d4cedb2838eb810efbbbd2ae1adb22f71289b984c6d731d618d489ade",
+      "bytes": 1054592,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134685641_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134685691_2026-11-17.json",
+      "sha256": "caeaf789165187c654615632f83e476b35916c687cdd2cb2039fb1894335cef3",
+      "bytes": 1070043,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134685691_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134685697_2026-11-17.json",
+      "sha256": "77abcf44f15266f01641409d337248a11f4f3c99eecd1efc25745d05d02a8a8a",
+      "bytes": 1079884,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134685697_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134685728_2026-11-17.json",
+      "sha256": "e51565ff37770e06a0e7e11a377046179a23bc2eda776a59a3b0b0924e77ecc2",
+      "bytes": 1070548,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134685728_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134685773_2026-11-17.json",
+      "sha256": "1d23fcbea10fd9ee3779bd81cf91d90844272bf2a08df4f5ee64673ef8f10311",
+      "bytes": 1078606,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134685773_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134686246_2026-11-17.json",
+      "sha256": "dc9351eecba7c3f1deb6bcb0e3b4c8c7251f677d8e5fb0fa2b7aa10efea10acb",
+      "bytes": 1077377,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134686246_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134686251_2026-11-17.json",
+      "sha256": "8d3bc9aff67987388b7792f056297e02abef99e618fe5b81b54a45e4a6c1e4be",
+      "bytes": 1065253,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134686251_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/134686639_2026-11-17.json",
+      "sha256": "e1ad6a40f39b81606cc9fa4c8258ee13ee54b8e4749ce8da8c879e9b61c0afbb",
+      "bytes": 1072698,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/134686639_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/135938753_2026-11-17.json",
+      "sha256": "e649f1f7ba3204ad72ddb467bab402b1fe3ac5746c85d7be8ff708843e321cb1",
+      "bytes": 1097104,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/135938753_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/135941094_2026-11-17.json",
+      "sha256": "9dbedadb3312fea106c211a13478678fb8788dcaae0c4c07d0265a651dfd4818",
+      "bytes": 1095972,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/135941094_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/136549243_2026-11-17.json",
+      "sha256": "f069f964c31785ac6743ba9f1465c737a717b8cc6af966c03eb6a81c83687d70",
+      "bytes": 1086866,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/136549243_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/136716310_2026-11-17.json",
+      "sha256": "9b5312a7ae4496587e522d575c30d5561a8498332210866b280324dbb1de5cdb",
+      "bytes": 1084256,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/136716310_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/140407642_2026-11-17.json",
+      "sha256": "e9d3377d7c79b3199e77d66b2cf6e40c8cacf7b45d897fd34553759f9a7f698e",
+      "bytes": 1075990,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/140407642_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/140653098_2026-11-17.json",
+      "sha256": "7c49bc704e921f422e9029e4120f3decb245e5c1a18c528878821a7f1369f01d",
+      "bytes": 1070473,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/140653098_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/140919012_2026-11-17.json",
+      "sha256": "7e0f68d7c3e74c4ce5d5ac82794ba98e009b9003508cc5322c45c252286504e8",
+      "bytes": 1059327,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/140919012_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/141467975_2026-11-17.json",
+      "sha256": "c50e5b32cfe8f0aa6b593e3b33e0fb6c1ac4e01b7ba7884c2814c2b48bef65ad",
+      "bytes": 1083819,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/141467975_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142041063_2026-11-17.json",
+      "sha256": "9b829d8e050749d1ae37042d87713d0024e263c2eb91266a654087fced2f69f8",
+      "bytes": 1086101,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142041063_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142253719_2026-11-17.json",
+      "sha256": "9f9be65555153cb0738a3b041eea87b7db0b5852be3de3c29db008b7092c2171",
+      "bytes": 1076031,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142253719_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142385944_2026-11-17.json",
+      "sha256": "5faab0efd69e774e05309f792cf606f9afc071c13762599e80dd3f15fbfb5547",
+      "bytes": 1082303,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142385944_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142385947_2026-11-17.json",
+      "sha256": "7923ce0ea5a0d17a3768cc62512d9f09b4d62ba68ccf5ecba48472e3f675f3a8",
+      "bytes": 1095712,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142385947_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142385956_2026-11-17.json",
+      "sha256": "1cf6ec9f18edb55486a6e22acf4b3fc1e7dade76692253eaf879d8a9d717693c",
+      "bytes": 1073658,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142385956_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142403404_2026-11-17.json",
+      "sha256": "9b6bb11a7c6b27585b47f15982ce298846c88380947491574ebd6f6e4b684dc3",
+      "bytes": 1080858,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142403404_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/142980729_2026-11-17.json",
+      "sha256": "839cb6f9071857b2f8d0806996feb624bd8f4a4c12f15425137a2df7d7817a59",
+      "bytes": 1075758,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/142980729_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/143628429_2026-11-17.json",
+      "sha256": "8f0e3a78f99de9bab102b2c79f6c8dcf17e45d78a5ca5b24be874fdc2e998ae8",
+      "bytes": 1080086,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/143628429_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/144203419_2026-11-17.json",
+      "sha256": "4c2fb5c39d6508b43d22ae261875c272ade07fb7138801a131da0ba3040c1acc",
+      "bytes": 1079596,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/144203419_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/144955407_2026-11-17.json",
+      "sha256": "7d8a3905e922f5b49b9268e170c8f5dabd2076ad17573aca43361ea2226b23bf",
+      "bytes": 1104030,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/144955407_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/144955415_2026-11-17.json",
+      "sha256": "2f25769fc9c7151069507dbe5299e1c93185acbb0705419f31ac70d551fbf049",
+      "bytes": 1090361,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/144955415_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/144955445_2026-11-17.json",
+      "sha256": "50be52bb15924b19de1d52951e7d81ec7a75f23a3aefaf55a560acf9dfea7271",
+      "bytes": 1090121,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/144955445_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/145497222_2026-11-17.json",
+      "sha256": "280cd1480939c64dffaa22fec442cd0798a2627b47149be0cbf88e3cbf381ac8",
+      "bytes": 1085267,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/145497222_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147179395_2026-11-17.json",
+      "sha256": "5eb4f9e263f236912f433e1ea48857267aaa333fa40eae520d51bcb226cfba87",
+      "bytes": 1077228,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147179395_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147179444_2026-11-17.json",
+      "sha256": "300ceb1f5760f63b9056b5125857b4ea20f214e8fe4e8dd7a2e7741d78bde415",
+      "bytes": 1105635,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147179444_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147179485_2026-11-17.json",
+      "sha256": "5195baf8cba8ea7d3af57bc3c84527f367f2ffe2ab73ce1a51dd129907016ee1",
+      "bytes": 1107252,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147179485_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720050_2026-11-17.json",
+      "sha256": "a01b66d362720198800ef16307a2fae5ce6e91e2475c04ad9a076fb89c1adeef",
+      "bytes": 1079963,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720050_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720052_2026-11-17.json",
+      "sha256": "c288bcf3533149531f26b31d850b9f45789da7b9497fa6fc688bfcc240835dc3",
+      "bytes": 1076571,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720052_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720053_2026-11-17.json",
+      "sha256": "9b6595d9178be2cbff741b4cc58a2cb94f76485718d240ec2a15f3b8ca9fc2c9",
+      "bytes": 1084677,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720053_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720076_2026-11-17.json",
+      "sha256": "4f7daad54f9295fb65720b4fd34452484fcd5486bc68079036f70aedfba9ceb3",
+      "bytes": 1078320,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720076_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720102_2026-11-17.json",
+      "sha256": "72f28835bd6ee266c38fd4a85215a5081281ab07dd25f0eabc5098d88f50b5dd",
+      "bytes": 1075740,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720102_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/147720103_2026-11-17.json",
+      "sha256": "c16256594abeeb8b520601b01599d9cde467b12c0db621f4aa08a4de8125f155",
+      "bytes": 1074142,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/147720103_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/148870738_2026-11-17.json",
+      "sha256": "f91800a903f7c3fce30426051edbe48a665c14180aa606c9c84809a62dabcdb4",
+      "bytes": 1075547,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/148870738_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/148870760_2026-11-17.json",
+      "sha256": "12d46d8624fd8663e82aee2468b20bca65ad619e77535e7378f4dfd608416106",
+      "bytes": 1075233,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/148870760_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/148870778_2026-11-17.json",
+      "sha256": "916eefe9eb40b89a06310c651c24fc81060532229eb658bc9bdd6576b8d8519c",
+      "bytes": 1075468,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/148870778_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/148968620_2026-11-17.json",
+      "sha256": "a10dc763a8324a6053b1b2191d586b1a7f196f1b88e59f1208c7ad93032fa922",
+      "bytes": 1082347,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/148968620_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/149521316_2026-11-17.json",
+      "sha256": "f0518b74a4a6da53782439a4c6262997ef4fd5f4a313534a68a696d296012966",
+      "bytes": 1080119,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/149521316_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/149529171_2026-11-17.json",
+      "sha256": "bdceb6163fef2f553da23daf921892f20051b9f9f83257f08df45f9147a01d0f",
+      "bytes": 1107557,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/149529171_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/149529334_2026-11-17.json",
+      "sha256": "7d830536a9e54ba5c11e258da42384bbf6b50b69899a77434e0821c3cf9b4e01",
+      "bytes": 1092219,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/149529334_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/149593282_2026-11-17.json",
+      "sha256": "6aeb5c87f1bc92c1e58ebe780ffe2281918f40a5f088efa7bb062036b5330ddb",
+      "bytes": 1083242,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/149593282_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/149732464_2026-11-17.json",
+      "sha256": "da60454f02320e8c283b59f9eb0782b0b1eb248254dd2ddb8d883e808738acc6",
+      "bytes": 1221899,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/149732464_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150211705_2026-11-17.json",
+      "sha256": "cdd76f6f529d39820514b207234aa905c3d6143d73a54cf21f96a95bbe9b84ee",
+      "bytes": 1103959,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150211705_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150308797_2026-11-17.json",
+      "sha256": "d55a5476faef2e81b349bb24b7e1f5d0e5f1f1c49975a6aad5b5326ab6077883",
+      "bytes": 1090520,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150308797_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150569810_2026-11-17.json",
+      "sha256": "86e8d6e7d23d6cf761215cddfa0e5121ef9139ab36b5dd2f0622de044383c406",
+      "bytes": 1076123,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150569810_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150682341_2026-11-17.json",
+      "sha256": "7c52716c175c6cc2c23bd1ad389f21a3615e040ba0816c2967cefb401ddd092a",
+      "bytes": 1075179,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150682341_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150682555_2026-11-17.json",
+      "sha256": "024c21cfe54695f6871f8bfacbf8ddb9dbe94f8bb775a09d9469365972237daf",
+      "bytes": 1079586,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150682555_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150683070_2026-11-17.json",
+      "sha256": "f4213f7de222460ff2ace1340ede686b76070b7b94d7c9fbbf3ce940e9cf6f71",
+      "bytes": 1094273,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150683070_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150683202_2026-11-17.json",
+      "sha256": "2082b831162a2750f4ba5121914f6a20583c43793b3cccf9a5f20ca3e09ab17b",
+      "bytes": 1077543,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150683202_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150683232_2026-11-17.json",
+      "sha256": "9dff53b0805459ae9b4998bd5d3e6fb177032f9e9f4ab43bf5f5a890aa359901",
+      "bytes": 1076898,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150683232_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150683253_2026-11-17.json",
+      "sha256": "a7689ac1acb3afd4b49db6889ebf2821d56c9fbc922880ecf2450461fe82cf54",
+      "bytes": 1075663,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150683253_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150683626_2026-11-17.json",
+      "sha256": "358bfd8f6e7fa2d3f09f677698e8af484c602fe86cfa93dba5787f69b25060fd",
+      "bytes": 1089982,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150683626_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150946500_2026-11-17.json",
+      "sha256": "2ea73df5c54e8941a10b3cd7b8d7a36f465da39948638478a632a2fd3de9fb78",
+      "bytes": 1075230,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150946500_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/150946501_2026-11-17.json",
+      "sha256": "3c5256abe5dbddb9b558efec3af290a087904dd5aede4c14b85f9c42fef2d2c4",
+      "bytes": 1077262,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/150946501_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151096925_2026-11-17.json",
+      "sha256": "8da7e7d06a6bd690cdcdc4d438a20f1ea217e06ea95786208894db3af900b1f1",
+      "bytes": 1109862,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151096925_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151196275_2026-11-17.json",
+      "sha256": "8f49072c961597cfa001cc63dc83f2172853898903570bcb60d45ce9bec76896",
+      "bytes": 1059912,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151196275_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151198849_2026-11-17.json",
+      "sha256": "64686b1c950b1851feb869d97f1ca789e6b6e4a5bc8fd81ef1b2dc2ec8f9378c",
+      "bytes": 1082734,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151198849_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151198859_2026-11-17.json",
+      "sha256": "6fe1082bdbaabebd4281eb336107d3e512b6ba9a08dfcd8820e7965e2e87e5f1",
+      "bytes": 1075853,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151198859_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151198872_2026-11-17.json",
+      "sha256": "db851780554aa6404c3f90155c85842d3d408b3336174ee54e7c6d6a4b87b95e",
+      "bytes": 1072067,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151198872_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151217045_2026-11-17.json",
+      "sha256": "7d88e9ac37e86dfd2b81ee6896e62b71fc3584c137b78b4341422d3966c9ebd0",
+      "bytes": 1070768,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151217045_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151221732_2026-11-17.json",
+      "sha256": "a71817a99f5e191d1d555e73bb5f5a14931381029595fbcf0c7f0af6847e65bf",
+      "bytes": 1144448,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151221732_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151404929_2026-11-17.json",
+      "sha256": "15e248870757422c77ec9e88447e93091c3f34972a5d89b81e98edddd7699068",
+      "bytes": 1122278,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151404929_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151776774_2026-11-17.json",
+      "sha256": "75b84ecf4dad0a36b3fa4bd84e45ec399ed2690310ed323e0a7044989e0c4337",
+      "bytes": 1069033,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151776774_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/151776778_2026-11-17.json",
+      "sha256": "0e45de034f3d4c2fe3eeee8ae937d342e1d1dc0b46562ad95dd4a01f5cb9d457",
+      "bytes": 1069954,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/151776778_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/152517163_2026-11-17.json",
+      "sha256": "a44810fd7e059bbe7ac56202afa98179784ee03ff143b4976c9cbd06bfe198a4",
+      "bytes": 1076419,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/152517163_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/152517315_2026-11-17.json",
+      "sha256": "fd81328a4d197dda8243a03ebc425537d6de2b2cf945fff80652f9c0be2405d4",
+      "bytes": 1074918,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/152517315_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/152517317_2026-11-17.json",
+      "sha256": "0c756198e6023b1e95f6182b5bedca2d7e6981b7ae55bab40a4e4fc781878c02",
+      "bytes": 1060994,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/152517317_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/152517334_2026-11-17.json",
+      "sha256": "f4b71ba439e6c0b02060af8c4a00cd4354e3b1016216699e4cee52361634ab78",
+      "bytes": 1065703,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/152517334_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/152517353_2026-11-17.json",
+      "sha256": "26adcda7e078bbb2ff4e5154632398788a805f3e49de90a7d94a0073a12b6fd9",
+      "bytes": 1076624,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/152517353_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153388016_2026-11-17.json",
+      "sha256": "31d0a2688ac9846ab107ca9063cdc6764075694ed7f8ab217d8ca3faf6f70963",
+      "bytes": 1078694,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153388016_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153570895_2026-11-17.json",
+      "sha256": "4ee4eb1c3f37f22ed539b4753eca1e8b52a0db4c895d8971243ee1e923dcf044",
+      "bytes": 1084243,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153570895_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153570932_2026-11-17.json",
+      "sha256": "838f688abe780577aeac6b5c1d4f71d88a6d621b300600063da4276a228d4e0d",
+      "bytes": 1087136,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153570932_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153571154_2026-11-17.json",
+      "sha256": "277b58fc9bf72e6654a83ae0b9a2fe0c25647ad4687ece91a747c9ec3a970e09",
+      "bytes": 1089020,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153571154_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153573845_2026-11-17.json",
+      "sha256": "0bc3899fc15ec382aa20d41db7a6979c20cbc14c1a09f8bcb35b173cf8d1faac",
+      "bytes": 1066238,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153573845_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/153573999_2026-11-17.json",
+      "sha256": "71855ddf12fb29a8443f64199ec4e454c2b7865c215a7bc2c9660619159a4f4b",
+      "bytes": 1078974,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/153573999_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155196843_2026-11-17.json",
+      "sha256": "27f3777b4a29c7fd4a09bfe385daaa6785471204ef38d07a5b1b2b72040db86d",
+      "bytes": 1063117,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155196843_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155567766_2026-11-17.json",
+      "sha256": "456e7cfb8cd95f0649c56467564e7e52ab8cccd430b99e392c56d3e9c51a85cd",
+      "bytes": 1065867,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155567766_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155816009_2026-11-17.json",
+      "sha256": "2cc8e922cdee17be3f818c223c2bd9c38519236a65cdbd2dc5c74024931a164c",
+      "bytes": 1055993,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155816009_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155816079_2026-11-17.json",
+      "sha256": "b7f88dda12603c307758ec146efe642f862b2ec456b631700fc8f109240571f4",
+      "bytes": 1056789,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155816079_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155816142_2026-11-17.json",
+      "sha256": "b33c360ab9f5adde16f197762cf9079b27ebead84e60db7903978543e781cf5e",
+      "bytes": 1109940,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155816142_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155816180_2026-11-17.json",
+      "sha256": "eab83bb106e7feff4fe66964a77b0fdc727f0f781324b1e41c5e09c4bc1f9b4d",
+      "bytes": 1103473,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155816180_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155818406_2026-11-17.json",
+      "sha256": "b0ce5e4c6672654f047efa1e5cc877043e26105baecb9b03680b50a1843c09c7",
+      "bytes": 1059709,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155818406_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155820933_2026-11-17.json",
+      "sha256": "61e1bd0b14709d186167609a17fdb3f83784480ca12227cdaf7fea0a3ab1efd1",
+      "bytes": 1098229,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155820933_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155821575_2026-11-17.json",
+      "sha256": "e4d96fb4ded1cd92f841313170f75b4e434521fb94dddad35909a5740e6a1bc9",
+      "bytes": 1115126,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155821575_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/155822461_2026-11-17.json",
+      "sha256": "eedc222a44fa54e2dda30f7271f5ded28b559e99aebb7b954f594ea9c26a8627",
+      "bytes": 1119049,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/155822461_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/156848730_2026-11-17.json",
+      "sha256": "8b51da0c7afd517c740652db3e6c9fcb712d90c339d941c85679094001bce84b",
+      "bytes": 1071527,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/156848730_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/157460048_2026-11-17.json",
+      "sha256": "8ba6114cebb61eb58a220322dd44c3b4b5371da29695ef884ae1f4c745d6e48c",
+      "bytes": 1102324,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/157460048_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/159443406_2026-11-17.json",
+      "sha256": "6fe0371c032e1cc279ea3448f9c67b2724be06d3cc18880c533dc616669a1281",
+      "bytes": 1093353,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/159443406_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/159508232_2026-11-17.json",
+      "sha256": "9fd161edc5b3b09358106a67efbf7cbf1f42790c982987f5378933d9ed1c26d6",
+      "bytes": 1073598,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/159508232_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/160295516_2026-11-17.json",
+      "sha256": "f75abb17ad09c224f2bacaf85f93f922e2004fe9c8d39eb2c0b332f959b753f1",
+      "bytes": 1067961,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/160295516_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/160775592_2026-11-17.json",
+      "sha256": "cf80e385b7d272266114b8961087554566818111eac23a739b4fd565783c8aa8",
+      "bytes": 1159489,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/160775592_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/160785738_2026-11-17.json",
+      "sha256": "5d5798a73a709fad647cd7e1d173e074fc7ddbb775f8595effc331ebdca751b1",
+      "bytes": 1071154,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/160785738_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/160864228_2026-11-17.json",
+      "sha256": "8f36cd6a5958826602167f9b7e04394fe4c23152ccbcf2ad99cf518f781d6e03",
+      "bytes": 1100826,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/160864228_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/162648433_2026-11-17.json",
+      "sha256": "496ef5bbcb4e192f29c8d4e69a76756d191f9628e60a29e456c1d90a4d14b3f7",
+      "bytes": 1067516,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/162648433_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/164784960_2026-11-17.json",
+      "sha256": "4ed7cb3279ec2182494d03ce36c2dee24439c878a100bc5437fcfe63b5cbe4b0",
+      "bytes": 1065735,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/164784960_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/164784972_2026-11-17.json",
+      "sha256": "9d3ea902dfbcbbc0e65e75beb80ab8baa949cf2d88fae8b576dac10de2755fcb",
+      "bytes": 1084155,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/164784972_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/164784987_2026-11-17.json",
+      "sha256": "15330f0d13d8dc4dcf806f1cef76851d11467c20b79a1274a88d351b28a49f5f",
+      "bytes": 1071797,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/164784987_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/165001501_2026-11-17.json",
+      "sha256": "4c4b89662f6877570a59759272ee44c43e903dadef42072ba412b463fa1a223a",
+      "bytes": 1080305,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/165001501_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/165090646_2026-11-17.json",
+      "sha256": "fa7daa2c0b0b5060e67ca03e1c60878b9113f084e787b88d4bfa9e76f8d4eb76",
+      "bytes": 1058223,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/165090646_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/165191686_2026-11-17.json",
+      "sha256": "a6eb0631aad3472fe6995e1ca227bf176621b626af5a426918fd040a76f53306",
+      "bytes": 1081169,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/165191686_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/166854283_2026-11-17.json",
+      "sha256": "ea68d2bb59a81c2e2c6358e53378701cd0a5c618f72f1bfd229c541a5b0ca804",
+      "bytes": 1094348,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/166854283_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/167374781_2026-11-17.json",
+      "sha256": "ff0bf966d6632ec926ec5543974f914184f397c9115c3619d5f38ef828defb3a",
+      "bytes": 1067477,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/167374781_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/167374890_2026-11-17.json",
+      "sha256": "368966a0c702700c51b2d05916cc3c845b228ac8c0298a79faa4e9047de52b06",
+      "bytes": 1070468,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/167374890_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/167409875_2026-11-17.json",
+      "sha256": "779ab231bbdf4530b4318809934246101ba666e976d3afd1ce6c1b7ef1b15482",
+      "bytes": 1063530,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/167409875_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/167492010_2026-11-17.json",
+      "sha256": "778004a3a9b64d8a82d83996a333e77f370fa22b5cf6b85cc6b97c216d556844",
+      "bytes": 1074310,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/167492010_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/167945074_2026-11-17.json",
+      "sha256": "5a10a188269164c2b4b6193322a6a81b50bb891796f38200d9f5f787c1e84c09",
+      "bytes": 1068378,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/167945074_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/168181889_2026-11-17.json",
+      "sha256": "aad4bd7100a7f6a4f238c93b9f4859401b7166fa5523b81dac29bb81a464bb82",
+      "bytes": 1051262,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/168181889_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/170044938_2026-11-17.json",
+      "sha256": "e28c2b1c9fcefd9ef64f09c13530f4b6e36ad4054d215e874d3d4abf6fe70b78",
+      "bytes": 1097608,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/170044938_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/170321449_2026-11-17.json",
+      "sha256": "9c90102d1585929f560639162e886fa3620d1ac16a234067ddb0365200bb02f4",
+      "bytes": 1070205,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/170321449_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/171209142_2026-11-17.json",
+      "sha256": "92fe6e49507c1656d99e9ea95cc2bd988ab2a7ecb212a19aedeb236edd47bf72",
+      "bytes": 1076428,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/171209142_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/172197712_2026-11-17.json",
+      "sha256": "192115e56b2b8563bf5e90ffc48f92af8b354c80fd6e1f7fef7803e1f8e11f55",
+      "bytes": 1076399,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/172197712_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/172284364_2026-11-17.json",
+      "sha256": "ce09dd811660820666f321a6b613e845bed2b9ddf8e598b693cb1df8bb31fc59",
+      "bytes": 1078548,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/172284364_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/172773609_2026-11-17.json",
+      "sha256": "ee7fdaccf673f2c6b0a8bf8c4b977f711a47315c3a0b87b0e4fd76dc40787c66",
+      "bytes": 1089359,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/172773609_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/173113087_2026-11-17.json",
+      "sha256": "d08e68a44f6850cab4f289a5f14a3a1a22057ea87b3229f93f94493d3d8f6c63",
+      "bytes": 1102661,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/173113087_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/173896560_2026-11-17.json",
+      "sha256": "6608208a90ded57168dba0c5420615cdb8dda770f76b1520f975bbd17f9ca811",
+      "bytes": 1088532,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/173896560_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/180875400_2026-11-17.json",
+      "sha256": "0260bf16c9a1ebc453633deba5e9cea4911acb5cec33689cf250ffc90f37f555",
+      "bytes": 1059878,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/180875400_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/183103785_2026-11-17.json",
+      "sha256": "a9b28d4d7150003d6da26345d03fab396fbf06199a003532a62a698f73966420",
+      "bytes": 1086439,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/183103785_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/183134054_2026-11-17.json",
+      "sha256": "a62520b1282eb2223cddbf59fa03380f351d7dd519d4a9a5a9a0e3412c0d61a1",
+      "bytes": 1091170,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/183134054_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/183790267_2026-11-17.json",
+      "sha256": "7ae5c5d3ba79a9166e2d3cde9a9cf5218bda2e136287adb830f328929e2824b2",
+      "bytes": 1077866,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/183790267_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/184334579_2026-11-17.json",
+      "sha256": "5b8b15e8db92bdca40e33f296d9b3ec8bbca4d0fb20d93b10a22b16aa995a812",
+      "bytes": 1058029,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/184334579_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/184334580_2026-11-17.json",
+      "sha256": "7772d6b4cb2850435ad119d00c660572d56d68e73c41af26fa9451f861d802bb",
+      "bytes": 1053045,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/184334580_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/184399184_2026-11-17.json",
+      "sha256": "e0e5401dbeafa0e8149bb9dd902af04eddfbb78e09bc512898c1c03c482ab4ec",
+      "bytes": 1064298,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/184399184_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/184403302_2026-11-17.json",
+      "sha256": "662f229d482d7f1a56c32c7041ed3048fa53312bb23188bca789abb088f855d7",
+      "bytes": 1075252,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/184403302_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/187279352_2026-11-17.json",
+      "sha256": "d550746897fa222f68b47730b68a05973cb225ba98f7b00cc26488566d124520",
+      "bytes": 1053631,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/187279352_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/187737514_2026-11-17.json",
+      "sha256": "79136f1571cf6a806ff7a64cbd9578e8a13c8c90d1fea6b7d2a422e069484a15",
+      "bytes": 1088452,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/187737514_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2217496_2026-11-17.json",
+      "sha256": "5192b611a769006979610be48056b55ab6377128061a5e6bcf92f5a87fb09ac4",
+      "bytes": 1154064,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2217496_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2274590_2026-11-17.json",
+      "sha256": "92d9d9aaf9e6a14cf6b235d56c97a3c7913f1e6a9ce16491236bbee01cd64cf8",
+      "bytes": 1195499,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2274590_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2274591_2026-11-17.json",
+      "sha256": "609a3afd36818d215b5927ee05f68d0808dc68d6962ceb0199e557e01238236a",
+      "bytes": 1189193,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2274591_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2274592_2026-11-17.json",
+      "sha256": "70615bf4f2902967d623d7064de16623ff49edc95c92a703a19727629f1ae6fd",
+      "bytes": 1192820,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2274592_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2277051_2026-11-17.json",
+      "sha256": "bb2c348e003ec47c63674ce2fec2afcbb439d95a04b091941dff92f3a4beff6b",
+      "bytes": 1133441,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2277051_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2277146_2026-11-17.json",
+      "sha256": "ad7d3ce9617f0ba0d88ae1e47fc646c23b4a49901060413f011f5ddd207f44ad",
+      "bytes": 1215572,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2277146_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2277148_2026-11-17.json",
+      "sha256": "ab92c88a5f58548ed63aae6bd74aff914bc571d2ab0f5ccbe5697c44ff1c32f7",
+      "bytes": 1189867,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2277148_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2277150_2026-11-17.json",
+      "sha256": "d204139d3f768d7393886719f122887a0e3f149becb201f43bc7d5b889bea4f6",
+      "bytes": 1208639,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2277150_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2279528_2026-11-17.json",
+      "sha256": "bb1f0350153437ab628d635b6146791d13e3ead75e3dae71cbb9383352d7b493",
+      "bytes": 1121222,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2279528_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2282278_2026-11-17.json",
+      "sha256": "1239bd6181028cb7968e2aa73cb9ce416a58f40166589f3f9b210244c816a3c5",
+      "bytes": 1172850,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2282278_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2282680_2026-11-17.json",
+      "sha256": "6724048fc6860f8d6cc708105226d96dec9da293916707c8197a896428d18170",
+      "bytes": 1172321,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2282680_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/2290495_2026-11-17.json",
+      "sha256": "17113bace7049c5d6e80b301fb1a4c52e9e9145d1e15615cb7725d41f723482d",
+      "bytes": 1128432,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/2290495_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/79075831_2026-11-17.json",
+      "sha256": "d88db62e6c3645997f31fff1a110ea43fec53381419e8e2ec71a0dabf8b828c8",
+      "bytes": 1118067,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/79075831_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/85340893_2026-11-17.json",
+      "sha256": "4d4bd054af4583d61f4f95a928cd1ec154525cebdebd007de750e50a1e7dcdf8",
+      "bytes": 1100985,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/85340893_2026-11-17.json"
+    },
+    {
+      "path": "data/raw/mediamarkt/94002232_2026-11-17.json",
+      "sha256": "b79cb9178183535dfcff14da4176a4f29acebc1fd21b568515b75087cda40b9b",
+      "bytes": 1186074,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/raw/mediamarkt/94002232_2026-11-17.json"
+    },
+    {
+      "path": "data/debug/mediamarkt/100188595_20261117T113454683065Z.html",
+      "sha256": "3a98e16c6bb5b696d95b47028fcd9e88e20bbbe809a10ea9b109389cc78bfbd3",
+      "bytes": 986293,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/100188595_20261117T113454683065Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/100508613_20261117T113502631134Z.html",
+      "sha256": "3139a6a6de1fbc21bd8bb7eaa8569d9c4da8443709599742b1c3a10536734d4e",
+      "bytes": 1009097,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/100508613_20261117T113502631134Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/102141931_20261117T113510739129Z.html",
+      "sha256": "112807841a44627c1834e1fe325da3f147a32d0541be470f6bad9055a1b1a5c9",
+      "bytes": 989275,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/102141931_20261117T113510739129Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/102840381_20261117T110354843337Z.html",
+      "sha256": "03a3a505b19601223d96e0422411fac776ef5dd427ed94706c6e71ed2719f4fd",
+      "bytes": 995838,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/102840381_20261117T110354843337Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/102840455_20261117T110403006992Z.html",
+      "sha256": "2e992ab54ceb31a8146477521c7b4a9ef857714ea668efbfff7181b9848b0be0",
+      "bytes": 1005840,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/102840455_20261117T110403006992Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/104821941_20261117T110410988196Z.html",
+      "sha256": "4d127a1e699524c21ae6d38d394dd96b4f1b93c608c6dba703fa8954c05e4aa3",
+      "bytes": 992815,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/104821941_20261117T110410988196Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/104822012_20261117T110419479284Z.html",
+      "sha256": "f8e6ce75dde576f73122f0129786c4cda5c9a9ad649096ead0e3db176d9eda7c",
+      "bytes": 995113,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/104822012_20261117T110419479284Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/106781586_20261117T110259086871Z.html",
+      "sha256": "06d7f810174760e729ae2ca35d413fd90317bb6dab5d64976ba486d3839339c6",
+      "bytes": 987894,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/106781586_20261117T110259086871Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/107383434_20261117T110306920572Z.html",
+      "sha256": "e78301750f381856a04d2de6283a5b9dd5a34c506539dc24e7271621428f7cdf",
+      "bytes": 984917,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/107383434_20261117T110306920572Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/107383439_20261117T110315249873Z.html",
+      "sha256": "13a9185794d3df3156cdb08d47e25217f018918c5ca19f8ca4a22dbd8448c46d",
+      "bytes": 990950,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/107383439_20261117T110315249873Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/107733979_20261117T113519343754Z.html",
+      "sha256": "26057a5cd4f82bf36d8adca1208bd1a274f323293595c6b7b5687d6c31463b15",
+      "bytes": 992286,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/107733979_20261117T113519343754Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/108276196_20261117T113526477984Z.html",
+      "sha256": "bd3281c92a7c23ce3b086759b587812f7d65f64b872bb2de92531fa5c529b45b",
+      "bytes": 979257,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/108276196_20261117T113526477984Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/108503124_20261117T113534942242Z.html",
+      "sha256": "84a72529a00612a515f81b38bbd5a09e058ff8d48b7868c4dc1b011941c8f755",
+      "bytes": 990275,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/108503124_20261117T113534942242Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/108503154_20261117T113542550203Z.html",
+      "sha256": "f6cebe19ba9fdfbc7ad6c89d26e7afb993a6f02f06bc87275ec3460e5f36c6a6",
+      "bytes": 993683,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/108503154_20261117T113542550203Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/116929156_20261117T113552766698Z.html",
+      "sha256": "d41f74a1a4dfa552d30a17758fb9edecc2502d612147c148572b901fa87008fe",
+      "bytes": 1002462,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/116929156_20261117T113552766698Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/120808857_20261117T113558550301Z.html",
+      "sha256": "bdf866659a4173f6e2a2dd793fda5e3d943c04e774cdd03f3b95281e73817b92",
+      "bytes": 1010175,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/120808857_20261117T113558550301Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123032324_20261117T113606476469Z.html",
+      "sha256": "7e4d5a57a713498667b18cd863ab2d6738914cd029507616acd5cb58adf443d5",
+      "bytes": 985741,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123032324_20261117T113606476469Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123033236_20261117T113614482948Z.html",
+      "sha256": "21e924b391fdc1382570517d49419ba89edd1b1a05adacf02986a3b34c84e7c1",
+      "bytes": 984045,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123033236_20261117T113614482948Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123033278_20261117T113624008038Z.html",
+      "sha256": "284db68bddfa4a5dfed5435bc4c01f975d48cd684e8c7f15dc07899ed54ba917",
+      "bytes": 981830,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123033278_20261117T113624008038Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123428898_20261117T113630701621Z.html",
+      "sha256": "f55dc6234629bfa8e72dd4b1a55670ab2ddc803fc2ee914bffbc3768c046e1c7",
+      "bytes": 974414,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123428898_20261117T113630701621Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123428919_20261117T113638631042Z.html",
+      "sha256": "90c6741be09bd2427e389ebf3dcd525d7177699e552552bc52fb5429812866bc",
+      "bytes": 984234,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123428919_20261117T113638631042Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123428924_20261117T113647065383Z.html",
+      "sha256": "a8fc5f46421465fd6dd94f9bb7b2566a954df8744a26b6d0a3b123115fc21158",
+      "bytes": 985286,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123428924_20261117T113647065383Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429158_20261117T113654928757Z.html",
+      "sha256": "a86de2abf4b6c5c4d0d7b11a765cbe697ba144df8612021b7c5b1f08c899801c",
+      "bytes": 982775,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429158_20261117T113654928757Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429214_20261117T113702591025Z.html",
+      "sha256": "5827e4e520745e0119b3706c15bd0840b6457c83747b391f07a59943e2f7351b",
+      "bytes": 996784,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429214_20261117T113702591025Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429215_20261117T113710764413Z.html",
+      "sha256": "c1e2d1509959616d5db04cd2ce28a9a0228d8272e80f693b941c8abdb7b70d36",
+      "bytes": 986895,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429215_20261117T113710764413Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429230_20261117T113718623931Z.html",
+      "sha256": "c8aa21c0bc4fc07337f13d201613dc64245cfe7fe08da5ff1f31cda2ffdef52f",
+      "bytes": 982885,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429230_20261117T113718623931Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429237_20261117T113726533634Z.html",
+      "sha256": "627eb2297836175a1ab83f2aac6c0a70f9559b2e02ef6de3c2311d64156c94f3",
+      "bytes": 984914,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429237_20261117T113726533634Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429271_20261117T113735316760Z.html",
+      "sha256": "65ff85939708c456d0d59205986f04bfa17412f6ed6ba0ccfd8676e8f49735f5",
+      "bytes": 992219,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429271_20261117T113735316760Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429326_20261117T113743502424Z.html",
+      "sha256": "d39c9466add75ed4cd4c8c97ed2a2382cb0df2ef537ebca709dd3a915bede3b7",
+      "bytes": 986230,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429326_20261117T113743502424Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429348_20261117T113750549894Z.html",
+      "sha256": "fc6d2c08d5e7e0cb796dd74cee4e730f6f0d89a68221aeca9abaffb4c0cb54d7",
+      "bytes": 990748,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429348_20261117T113750549894Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123429387_20261117T113758562188Z.html",
+      "sha256": "0c7c2479ce6ceac6311f3f24829bff01dcf9bffb289712a8ead65a0c5b626958",
+      "bytes": 971207,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123429387_20261117T113758562188Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123432414_20261117T113807655137Z.html",
+      "sha256": "5eedc7d294735d6d173d098345e95f8dcc99e7aa50c0b4938ef57f531746b76d",
+      "bytes": 983999,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123432414_20261117T113807655137Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123432544_20261117T113815920839Z.html",
+      "sha256": "a3df9dbede24302384c48ece667f11b7e41441d6a4f9105254a36bbba0a3253a",
+      "bytes": 981216,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123432544_20261117T113815920839Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123432778_20261117T113822659107Z.html",
+      "sha256": "f3eaaf2df8779e71fd6396dc7d0705c667927160b49dc3845218d3fcf6d3097d",
+      "bytes": 991146,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123432778_20261117T113822659107Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123432973_20261117T113830666910Z.html",
+      "sha256": "98c8cf19ee2e806005e494d7979c110c49e7fa01a549ca7c952742a05164fcd0",
+      "bytes": 975128,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123432973_20261117T113830666910Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123432978_20261117T113838711877Z.html",
+      "sha256": "b69f309bb636fb830dc5d559c363753480e9c259f120d24deb406aa6d6d01fb8",
+      "bytes": 994435,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123432978_20261117T113838711877Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433052_20261117T113846674669Z.html",
+      "sha256": "9859b871a53e5e3287dfa122c5cc47a769c58b0abe21524d2990e24a6ad09c2e",
+      "bytes": 986803,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433052_20261117T113846674669Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433081_20261117T113854731815Z.html",
+      "sha256": "cb8124f8f9a31efaed6a8e157db9711f75855979d071bd07e5d9d78757de0f86",
+      "bytes": 988625,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433081_20261117T113854731815Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433083_20261117T113903018399Z.html",
+      "sha256": "0f59304c668b3f46a143d85f8272c1dbb0b711dc8fd828c3cf5ce2968afa1a6a",
+      "bytes": 977436,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433083_20261117T113903018399Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433088_20261117T113910607309Z.html",
+      "sha256": "961ab1e6ea3794fc3f8045c43d958e36f0f6393464e64858aae53c940a1ee5da",
+      "bytes": 988153,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433088_20261117T113910607309Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433235_20261117T113919180533Z.html",
+      "sha256": "2810400937d9ceae5da73cbb5d02b8117f8f1ca297a6915925b13f84b32cd214",
+      "bytes": 989781,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433235_20261117T113919180533Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433303_20261117T113926658617Z.html",
+      "sha256": "a3dad97d3ef090e4632ed1e1c4141d371eeee4c939f017b12714f34d19eafec7",
+      "bytes": 993049,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433303_20261117T113926658617Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123433313_20261117T113934946541Z.html",
+      "sha256": "a6b9100268b6f3f7177c618a6a4f1206edfc1138289c3fe8046f8ad0dcc4a461",
+      "bytes": 989986,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123433313_20261117T113934946541Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123435187_20261117T113942708355Z.html",
+      "sha256": "86ba1bcc4636f8d93ab9d769c7bc2cf467d601805ad5d955fb8adad11cf8c262",
+      "bytes": 988267,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123435187_20261117T113942708355Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123435350_20261117T113950936420Z.html",
+      "sha256": "1cf2e9798694668243a68821940ebd6e8f755f8aec90bbf781d1d8d324bc36e3",
+      "bytes": 980733,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123435350_20261117T113950936420Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123435520_20261117T113958748493Z.html",
+      "sha256": "370dd8a878fe68ba468097c32343e64b57ac0da485729ccb7c58dcb35b42ba9b",
+      "bytes": 980546,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123435520_20261117T113958748493Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123435956_20261117T114007387493Z.html",
+      "sha256": "4fcd57efa632e33401ef6d74a36df4ef8841a19e9c423cdc08c1e3b5a3248019",
+      "bytes": 978605,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123435956_20261117T114007387493Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/123471939_20261117T114014588889Z.html",
+      "sha256": "67bbd6d91eb60418f06dc86cca63736cfc7f0fb2b4d4ad1a8f7883cca05392ac",
+      "bytes": 1006835,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/123471939_20261117T114014588889Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125237186_20261117T114022737581Z.html",
+      "sha256": "98957ea0c73c45bc8ec92cb42448833cf05619e3067308cb4db3128e1a8b1827",
+      "bytes": 990167,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125237186_20261117T114022737581Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125237347_20261117T114030609884Z.html",
+      "sha256": "83c11e46841f5905e31c3c22770cc2b6944c98f16ec1392d56e7b996dd7c4d01",
+      "bytes": 989820,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125237347_20261117T114030609884Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125238000_20261117T114039627094Z.html",
+      "sha256": "0c46e673fa3bc5237ce609cd252ad9a1b88b126c850042d215504b2f0b1179dd",
+      "bytes": 1049439,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125238000_20261117T114039627094Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125245836_20261117T114046645464Z.html",
+      "sha256": "e009ed82e7f85f6b41a8943aadc4900fbe176f708e3984e94c92573a01cdd6c4",
+      "bytes": 987296,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125245836_20261117T114046645464Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125245917_20261117T114054110516Z.html",
+      "sha256": "357cf4ec0c5bf84f39fb9540ddeed2cef7646b39282397174f56aec248bb4ca1",
+      "bytes": 1015701,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125245917_20261117T114054110516Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/125245943_20261117T114103192175Z.html",
+      "sha256": "bec66963d89cdff9df45cb7081caff45f61df1c69a18c15c38e324b2e1407461",
+      "bytes": 1001272,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/125245943_20261117T114103192175Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128222919_20261117T114110935474Z.html",
+      "sha256": "ffb08ab16f034b79c1d6073a5cc19d5dec027974701ca7c6146eab2885263853",
+      "bytes": 989869,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128222919_20261117T114110935474Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128222920_20261117T114118924754Z.html",
+      "sha256": "c853404aa9d5772bda87f5dd2c833935f26b200f92a5c7433035d4f9176071d9",
+      "bytes": 984149,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128222920_20261117T114118924754Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128223397_20261117T114127973354Z.html",
+      "sha256": "abeb4a22190177c7a36ec8c0cfaf8a627ea37716210b06ab2714f72957cdc707",
+      "bytes": 993695,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128223397_20261117T114127973354Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128223670_20261117T114135068067Z.html",
+      "sha256": "040f85ed34cca1be217e7ae4bbd19dbd4f72ee2bcf025a25da72dc255a25bdd6",
+      "bytes": 978113,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128223670_20261117T114135068067Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224100_20261117T114142887237Z.html",
+      "sha256": "94e015ff04246d23e889dbbc11efd56bf38344f2977d7b8ee2f24e429ad30e24",
+      "bytes": 1011459,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224100_20261117T114142887237Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224327_20261117T114150959930Z.html",
+      "sha256": "7cb9c034339258e37ee04f9297457c8123c8b61b0ed5d8854113b887cef8b17e",
+      "bytes": 997926,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224327_20261117T114150959930Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224488_20261117T114158722497Z.html",
+      "sha256": "223919c12b1a2236fad441c6b583c563bb9dd987acf67d98f8866cf9c11701cf",
+      "bytes": 981208,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224488_20261117T114158722497Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224490_20261117T114207346907Z.html",
+      "sha256": "bb8f47955fedc06367dcbbbef517cc033ec96144f2593c3e65a2ad1e9e1a9cf4",
+      "bytes": 991269,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224490_20261117T114207346907Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224520_20261117T114215397854Z.html",
+      "sha256": "277b16df32f11ff812222dff1330991da23361f24a22efe6ae822b369fd2005a",
+      "bytes": 980131,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224520_20261117T114215397854Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224615_20261117T114223581706Z.html",
+      "sha256": "743157fd42864b0e939b237240c8ea4328130a443e5e68350b97b6c2c510bac0",
+      "bytes": 991901,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224615_20261117T114223581706Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224733_20261117T114231218287Z.html",
+      "sha256": "33ebd551d56958916ba2657c67553c0a01117ca934be34d4a8a7d35f51fcbba5",
+      "bytes": 982325,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224733_20261117T114231218287Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128224807_20261117T114239344372Z.html",
+      "sha256": "fc02168af53f2a79830b7cf017a02c944071fe906e674753ed4ed11cfd82af76",
+      "bytes": 990362,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128224807_20261117T114239344372Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/128225102_20261117T114247208043Z.html",
+      "sha256": "92e376ec7439f56fc7398dec38a0fc1e635f1a7f5f9174e54c55bf4a38f90fd4",
+      "bytes": 980411,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/128225102_20261117T114247208043Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/130009864_20261117T114254909466Z.html",
+      "sha256": "5399f1d5fe59ccfbbafa6130e4dbee88af4f7ce52d09a7ec67ad33fc5b4a727a",
+      "bytes": 987679,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/130009864_20261117T114254909466Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/130149961_20261117T114303367515Z.html",
+      "sha256": "1a7b84478711ef068e276916c6b5b138ebc8015bbf2d81c102e4be75d7eef7ee",
+      "bytes": 990594,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/130149961_20261117T114303367515Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/131730929_20261117T114310691928Z.html",
+      "sha256": "1c39ac2f0b335e107ece5115c5a152cb39f07be81088f346d9eef8ddbe61a486",
+      "bytes": 987377,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/131730929_20261117T114310691928Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/131740193_20261117T114318868483Z.html",
+      "sha256": "4a783ad2819ce26690ed065d7ff6fa169314f40c49e4c03037ee265c9633a98f",
+      "bytes": 980444,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/131740193_20261117T114318868483Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/131740208_20261117T114326806765Z.html",
+      "sha256": "a3e35481e0f7f6ef746bac243b3201a61517b8b82474c414df0e3a5a1966ac11",
+      "bytes": 985397,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/131740208_20261117T114326806765Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/132774150_20261117T114336045517Z.html",
+      "sha256": "694566746a1a7ed7589d19bccdb14d7acf41bb93d4691011d54a23d950e59d01",
+      "bytes": 992489,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/132774150_20261117T114336045517Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/132774192_20261117T114342803181Z.html",
+      "sha256": "a5c9c84dd3bec3168100fbb56bb5d96d8f85d0bb91ecf846e6e5ed286492e878",
+      "bytes": 1009219,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/132774192_20261117T114342803181Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/132774193_20261117T114350802646Z.html",
+      "sha256": "279135b028daf70ed28593251c0c56cadf1af534a611e9a3e3eb0dd2c4d8c4e3",
+      "bytes": 991941,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/132774193_20261117T114350802646Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133485935_20261117T114359609211Z.html",
+      "sha256": "e93498841e1b2d212d549bc3e6390d7e805096cfb9ec02a40a12c012210ab9de",
+      "bytes": 982743,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133485935_20261117T114359609211Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133485959_20261117T114408103966Z.html",
+      "sha256": "1eeb34664e43a3246f771e857ab27bb08749c981a54b16633b4d3fac978e78f8",
+      "bytes": 977378,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133485959_20261117T114408103966Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486027_20261117T114415183592Z.html",
+      "sha256": "8c7f735854dfda9bcbf7455f44a2d8021a24113e214c1356ea6f7233bf74cbf2",
+      "bytes": 971000,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486027_20261117T114415183592Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486058_20261117T114422853592Z.html",
+      "sha256": "5b1515d6690205972da508526287d8b990a8e346dd210dd016d90fff52718f04",
+      "bytes": 987073,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486058_20261117T114422853592Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486061_20261117T114431111977Z.html",
+      "sha256": "05105ede679b00693a569fdb55b6c3c71d13cab385a8ed0029a60ca6b7d9efcb",
+      "bytes": 980926,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486061_20261117T114431111977Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486066_20261117T114438982220Z.html",
+      "sha256": "d6114f0c15f153116bcd6222dc1763133c326197de0e978f4e6ed5a921b8e181",
+      "bytes": 976256,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486066_20261117T114438982220Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486071_20261117T114447242652Z.html",
+      "sha256": "6ef14b49bce7a22d08b01ec336864d45af3a6491c6a70e573ba10d560ec40367",
+      "bytes": 977753,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486071_20261117T114447242652Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486206_20261117T114454708420Z.html",
+      "sha256": "011009108e84a242576fe8a866b3af8ce7032ffc9dcde0662790f2084ade0b3c",
+      "bytes": 979233,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486206_20261117T114454708420Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486218_20261117T114503022546Z.html",
+      "sha256": "3d67241bfabb5b8e6d4e47fa02f73925d2c46e4112509cad9299a622d07291e3",
+      "bytes": 973963,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486218_20261117T114503022546Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133486238_20261117T114511218401Z.html",
+      "sha256": "6f83611a73b2efdacf0a3712dca1a4376bdfef6afbd04a1bebc1d79550083510",
+      "bytes": 980787,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133486238_20261117T114511218401Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/133841935_20261117T114518893527Z.html",
+      "sha256": "ec8e4f68a76dfaf95eb334db4d61826dc2a72e97ac7349bdba0c9345ffc03535",
+      "bytes": 989181,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/133841935_20261117T114518893527Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134371087_20261117T114527052971Z.html",
+      "sha256": "aa956d2ad56feacc233937391774ca2d4aa6d66dc5caf4ee040715e94dba64da",
+      "bytes": 986713,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134371087_20261117T114527052971Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134371093_20261117T114535779169Z.html",
+      "sha256": "17bc0f59fece58a093784d97fae2aa0ce9f9e3195d35b4e8c5ec118dfebcc39c",
+      "bytes": 989369,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134371093_20261117T114535779169Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134371099_20261117T114542892526Z.html",
+      "sha256": "30414b61b98abbdb4d78bcc90c10faf9db3e59e8a3fdd7e3bac9ffc51d9a17ab",
+      "bytes": 991302,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134371099_20261117T114542892526Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134685641_20261117T114551344790Z.html",
+      "sha256": "73e6d63d7012daf74772e662d65248ebc6276a463cab2cd22e251c699b72e9bd",
+      "bytes": 971838,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134685641_20261117T114551344790Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134685691_20261117T114559313715Z.html",
+      "sha256": "0b78e0e9d1a52db66d8ba2b50527405811dee8aebc75325ffc7477e5246e4f77",
+      "bytes": 981858,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134685691_20261117T114559313715Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134685697_20261117T114607774329Z.html",
+      "sha256": "74d56df773627b4fc79ce7b9b7a74511a30c3da7d65762329ba462caef570e9f",
+      "bytes": 990531,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134685697_20261117T114607774329Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134685728_20261117T114614919519Z.html",
+      "sha256": "149c3f1a7954a7fe276a105c6f90fd963b5ad12a0c2852c21d78fee753567ebc",
+      "bytes": 982328,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134685728_20261117T114614919519Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134685773_20261117T114623229544Z.html",
+      "sha256": "ddba5b1aebf224169f67858b60fd181729737dd2ec26b0f5307ae8c12b9fb30b",
+      "bytes": 990026,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134685773_20261117T114623229544Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134686246_20261117T114631357752Z.html",
+      "sha256": "96f8114855e8b505fe0c0ecaa70d231857cc751140acb6610d98427f633595e4",
+      "bytes": 989866,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134686246_20261117T114631357752Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134686251_20261117T114639212065Z.html",
+      "sha256": "8cb61f4f15e92a2d9bee566371c46c316c694e867adfa636ea3bb3c01e7c5429",
+      "bytes": 979315,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134686251_20261117T114639212065Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/134686639_20261117T114646890109Z.html",
+      "sha256": "512b3927277824dea92c8e244031df8ef2e4302a2434df0bc8d88ef5e4f91f2f",
+      "bytes": 985474,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/134686639_20261117T114646890109Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/135938753_20261117T114654985710Z.html",
+      "sha256": "98769d3603db89e4786d0d7788332ae0334da11f13ff656d4d7bdfa76836bcfb",
+      "bytes": 1002167,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/135938753_20261117T114654985710Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/135941094_20261117T114703123805Z.html",
+      "sha256": "4f463ddc5fea786e3cb6cbafe750d5fdf52478970fe2afe35d38e75b08e2f5cd",
+      "bytes": 1001264,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/135941094_20261117T114703123805Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/136549243_20261117T114711535352Z.html",
+      "sha256": "d1dc7bcc0ebc041d7b1381b276a4e95fa05ce47f77bc50338391745cddc23dcd",
+      "bytes": 995820,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/136549243_20261117T114711535352Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/136716310_20261117T112959043625Z.html",
+      "sha256": "b4d849aa921611891cf0fdebab85d2ca73bb8148816c3cf726b8c7b417400f18",
+      "bytes": 993017,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/136716310_20261117T112959043625Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/140407642_20261117T114718968347Z.html",
+      "sha256": "790d39ee33d90625dda8444b12aa83b4a96d295013f13282242c6deb4c8e6094",
+      "bytes": 988413,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/140407642_20261117T114718968347Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/140653098_20261117T114727315490Z.html",
+      "sha256": "8355a9e42f9e1deb94fd6880426a38ca771b48f9ab124d187520abe3ac78aa3c",
+      "bytes": 983062,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/140653098_20261117T114727315490Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/140919012_20261117T114735601742Z.html",
+      "sha256": "a3f897b4ec46e8f09c2a44604cc0af4c6acec82aee15f113ab5e1a7aaa5b2c75",
+      "bytes": 975510,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/140919012_20261117T114735601742Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/141467975_20261117T114743075657Z.html",
+      "sha256": "9573c2047502bd6b8c8d61519a330cf4b62f40f3d01e1148c4d1da61019e1b39",
+      "bytes": 994380,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/141467975_20261117T114743075657Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142041063_20261117T114750958482Z.html",
+      "sha256": "226c6502082f4df3b46f75ba42d10de91140fc25aa4aa95f6fdcf43a2c5a6a82",
+      "bytes": 995366,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142041063_20261117T114750958482Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142253719_20261117T114800926174Z.html",
+      "sha256": "08fc494f1c2d67d25938c47256b2062c504336b45b526ce5c2ef2ea79acd118a",
+      "bytes": 987160,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142253719_20261117T114800926174Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142385944_20261117T114808989854Z.html",
+      "sha256": "131f3cfe2449da04d20019d8dd889cb4b7de55d59fff20b5cb6524a0fa8c5a7b",
+      "bytes": 992770,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142385944_20261117T114808989854Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142385947_20261117T114815326796Z.html",
+      "sha256": "70cd8e6759db3bbfa211c0d5d96270b5b7f887f920d055bc82357d23af65777a",
+      "bytes": 1004389,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142385947_20261117T114815326796Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142385956_20261117T114822862986Z.html",
+      "sha256": "3e545ecf59c14216691f5716c806d8c671a935842ccdfe299c7cfb4b5b5104e5",
+      "bytes": 986351,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142385956_20261117T114822862986Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142403404_20261117T114831411218Z.html",
+      "sha256": "1493a62ed5e055310b05d11372234707c7d104d2ed24e6a50d7472677190fdf9",
+      "bytes": 991988,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142403404_20261117T114831411218Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/142980729_20261117T114839982231Z.html",
+      "sha256": "3d899dd64a76bf140a86f6bebb37860d67d3a4b99cd36c164c6fbabed95e3735",
+      "bytes": 988097,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/142980729_20261117T114839982231Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/143628429_20261117T114847368010Z.html",
+      "sha256": "46cfe81ec0bc6e201b21e10f508777a851a6e0dac068858cf3ae97ed473a137c",
+      "bytes": 991357,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/143628429_20261117T114847368010Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/144203419_20261117T114855020140Z.html",
+      "sha256": "22664235e1bc2a889a2c5cc4e763241eb9ca8544086535ebadf6d264162efbeb",
+      "bytes": 991204,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/144203419_20261117T114855020140Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/144955407_20261117T113344409038Z.html",
+      "sha256": "46142ae5bcf2a69c480291229aa2b3ec6d8bfca8a6471353ae1939383f7bc687",
+      "bytes": 1009567,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/144955407_20261117T113344409038Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/144955415_20261117T113350799300Z.html",
+      "sha256": "c85651b77ecdd1751e4ce1c95789e688be2379c08e67b4d293ab83fd828a62c9",
+      "bytes": 1001186,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/144955415_20261117T113350799300Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/144955445_20261117T114902985971Z.html",
+      "sha256": "67fe4a63017c55a6203d8010d2c89469583f9ab94d1c37dc8093ac2b4a68937c",
+      "bytes": 1001023,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/144955445_20261117T114902985971Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/145497222_20261117T113006935552Z.html",
+      "sha256": "c40f7a2d69e21c3f7b7d60967d0e0dc2c6651bbf3f737619edb1b191203538d7",
+      "bytes": 992957,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/145497222_20261117T113006935552Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147179395_20261117T114912167829Z.html",
+      "sha256": "63a9133ce9c85ccea51c967a94bf462862d0152f53693b9cc835530cbcc1401a",
+      "bytes": 988678,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147179395_20261117T114912167829Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147179444_20261117T113016393747Z.html",
+      "sha256": "a9995fb88e07ac525c317a16e671404e357998d3852fd057071104ca5e35a773",
+      "bytes": 1008857,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147179444_20261117T113016393747Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147179485_20261117T114919080914Z.html",
+      "sha256": "a22cdad3fd82aa76582100a636f7305d86431ed3e74c70c4768ce570d237d751",
+      "bytes": 1011275,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147179485_20261117T114919080914Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720050_20261117T114927976858Z.html",
+      "sha256": "cb971e49d7047748d1aa6c87ba38a8274e9738732fb25d99dd102e36f456d39f",
+      "bytes": 991229,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720050_20261117T114927976858Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720052_20261117T114935021298Z.html",
+      "sha256": "ed0a5597cf7e7cb115d047fb97d8adffc11db7e09d842e49a2282496295e6715",
+      "bytes": 988998,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720052_20261117T114935021298Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720053_20261117T114943021259Z.html",
+      "sha256": "e6ad2efcf5d465f83fd20443940921010c3820bee99d44dcab58e4316c661878",
+      "bytes": 994188,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720053_20261117T114943021259Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720076_20261117T114951127724Z.html",
+      "sha256": "af5583bec62c229c40c0a73f4cf9530bb6fece85d65f65e2ff12a3f2a5054bd6",
+      "bytes": 989764,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720076_20261117T114951127724Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720102_20261117T114959708976Z.html",
+      "sha256": "c81b6d85844c0b447e4e5dc05660b7d11c5a1e31dae17971f32a421fc6e9f395",
+      "bytes": 988171,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720102_20261117T114959708976Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/147720103_20261117T115007161373Z.html",
+      "sha256": "7534ebf8c95045a6dd60a40b9ca365b2818ce382eb9d36c6973742379cc4450f",
+      "bytes": 986730,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/147720103_20261117T115007161373Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/148870738_20261117T115015362590Z.html",
+      "sha256": "923c11ae0dcea1f6bb0aa37cf27068717c34fb0c607679d3786703469f327d27",
+      "bytes": 988027,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/148870738_20261117T115015362590Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/148870760_20261117T115023251077Z.html",
+      "sha256": "7c5acc75adcc831ddf875206dba4436aea239a06f3abfd7b4f8b1a6fdc36e8de",
+      "bytes": 987786,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/148870760_20261117T115023251077Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/148870778_20261117T115031351744Z.html",
+      "sha256": "84202e7c68bcc519c4f2a5ceefb2743212fcac84ad5e8f2b56f261ca070d89f9",
+      "bytes": 987906,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/148870778_20261117T115031351744Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/148968620_20261117T115038990723Z.html",
+      "sha256": "a9994c4c6ef64e5d3d522b685bd8bbf61386831f2bd0f6e02f3e9684419fa4f3",
+      "bytes": 993425,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/148968620_20261117T115038990723Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/149521316_20261117T115048016218Z.html",
+      "sha256": "7b8e2a93052e20dfbe9fb899883b85f58943c790d3df9f32b5c79e1e1c9f22bb",
+      "bytes": 991447,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/149521316_20261117T115048016218Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/149529171_20261117T113022532548Z.html",
+      "sha256": "74633c1f4ed23093408f0900f493d19b25e902552267e4095909e1822fd35135",
+      "bytes": 1010777,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/149529171_20261117T113022532548Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/149529334_20261117T113031918210Z.html",
+      "sha256": "bfab34e947739a48acaf25f73dd14e007ab7c62bff8a41ed47aa2670ee6cc884",
+      "bytes": 999759,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/149529334_20261117T113031918210Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/149593282_20261117T115055326573Z.html",
+      "sha256": "2087b726be4ca1e6fb6caa7a9f72ace6b5d22edb152ff2065d6de63c44fb8237",
+      "bytes": 993691,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/149593282_20261117T115055326573Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/149732464_20261117T113038501500Z.html",
+      "sha256": "6d02ebc00fce5049ef29bffa8bfc732f660315b1745f90e0c12e4fdc535b09fa",
+      "bytes": 1099142,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/149732464_20261117T113038501500Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150211705_20261117T113046605913Z.html",
+      "sha256": "7049eba4fbe33528ab17d090096408bc95024fe7481573550f5e7534c472ff76",
+      "bytes": 1007940,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150211705_20261117T113046605913Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150308797_20261117T115103239951Z.html",
+      "sha256": "d8523d2619efe10edb0936c2b9eb61b6efb7934c5df06581748013c0f137b001",
+      "bytes": 997984,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150308797_20261117T115103239951Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150569810_20261117T115111152545Z.html",
+      "sha256": "f728e2d6f6d6cbfec2ef7ba82f48a81cbb7adfe5db69531a63d21204bc71c0ff",
+      "bytes": 988564,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150569810_20261117T115111152545Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150682341_20261117T115119107809Z.html",
+      "sha256": "0e2e3947c8d54a21f15b9523e32d84e2ddde696aa9d47d09af089052af7acb84",
+      "bytes": 987731,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150682341_20261117T115119107809Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150682555_20261117T115127293659Z.html",
+      "sha256": "22e043c41413d21588aa3009a196ae759e416567f01c3055cc11869d6a326054",
+      "bytes": 991290,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150682555_20261117T115127293659Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150683070_20261117T115135218841Z.html",
+      "sha256": "dda6cdfa45d956a7585ce925f293deb3a5fb48deb0695ced48b03da4f8c3a128",
+      "bytes": 1000108,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150683070_20261117T115135218841Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150683202_20261117T115143579082Z.html",
+      "sha256": "9053927fc1f426eb4ac70b3a83d79cd1ff1667b4b802a13786c38cfd5144e83f",
+      "bytes": 990081,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150683202_20261117T115143579082Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150683232_20261117T115151075643Z.html",
+      "sha256": "84ddf80db6f319cdc636434b89473218df3ca46d197b57118f6ed64363123a44",
+      "bytes": 989394,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150683232_20261117T115151075643Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150683253_20261117T115159120693Z.html",
+      "sha256": "b8ce8920ea99cbf246ffdf10f81f1a2c65e892fc02dbea5bc4a05224885a7e59",
+      "bytes": 988274,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150683253_20261117T115159120693Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150683626_20261117T115207174797Z.html",
+      "sha256": "89b2206b8dfa696894ecc9646a589e63cc8a54ae0f05fc6ab0888e3047f77501",
+      "bytes": 997594,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150683626_20261117T115207174797Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150946500_20261117T115215202197Z.html",
+      "sha256": "f275575cac11ccf20a8a85b25ef7b35b04498a9d419dce6f64e6e3ac08ac2173",
+      "bytes": 987786,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150946500_20261117T115215202197Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/150946501_20261117T115223293478Z.html",
+      "sha256": "735f546a8a8613b98123fe7a9f389e5c93b5071ee5ec043f9b9f951d185e8232",
+      "bytes": 989647,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/150946501_20261117T115223293478Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151096925_20261117T113054265775Z.html",
+      "sha256": "95f1a27734659302e620d1b4b5a6b9772c10e9b1ae04348604fb6dd80517b5e5",
+      "bytes": 1012688,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151096925_20261117T113054265775Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151196275_20261117T115231481827Z.html",
+      "sha256": "9d601ef1a9e93e3070ce546f11fe610fcd05d35ef13f657e736aa320d7edb046",
+      "bytes": 976227,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151196275_20261117T115231481827Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151198849_20261117T115239266871Z.html",
+      "sha256": "816af7f17908abebececc2d8ad67f646b5f0abcd3fd8a78d8512a63224dbfee3",
+      "bytes": 992830,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151198849_20261117T115239266871Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151198859_20261117T115247056728Z.html",
+      "sha256": "a37477680a0b26e21230b5a652ead8c62b70668d2e780b6207c3f31002c3fcde",
+      "bytes": 988308,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151198859_20261117T115247056728Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151198872_20261117T115254992574Z.html",
+      "sha256": "69d7847f4fedba0f51ce9cf685c989710b1d6547b8f68fb5fcdb424ec1a40230",
+      "bytes": 985107,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151198872_20261117T115254992574Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151217045_20261117T115304008284Z.html",
+      "sha256": "bb1844227d3f525394cf4d49d7f7550712e66f906911a352bae7d585ed9a1b17",
+      "bytes": 982803,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151217045_20261117T115304008284Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151221732_20261117T113102705933Z.html",
+      "sha256": "d3432ed5ccbb7babbdf2e27543f5db239abd7cd5793ed3d3856ceeae8e4ccae0",
+      "bytes": 1035210,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151221732_20261117T113102705933Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151404929_20261117T113109736305Z.html",
+      "sha256": "6125da239708486e561c8dce21c71caa5bebf731f318af2659757b61e9cf918b",
+      "bytes": 1018853,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151404929_20261117T113109736305Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151776774_20261117T115311277935Z.html",
+      "sha256": "a67353cbc670da17b1c11771f810f180a4382c0803b2535898efed962dec3bd3",
+      "bytes": 982307,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151776774_20261117T115311277935Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/151776778_20261117T115319192531Z.html",
+      "sha256": "128e67b42325cae1a30ed6614c574ff6d4252127a172650871c542a8bdb55882",
+      "bytes": 983042,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/151776778_20261117T115319192531Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/152517163_20261117T115327444888Z.html",
+      "sha256": "90a396db16a04969354e6c71b067cc7de04118f72a5288f0ebba7d041d8d0f22",
+      "bytes": 987030,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/152517163_20261117T115327444888Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/152517315_20261117T115336359654Z.html",
+      "sha256": "953c45ed1dae9ba7719a240750da20fa318e17f8718d298245d8f1f0d3ade53a",
+      "bytes": 986195,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/152517315_20261117T115336359654Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/152517317_20261117T115343402522Z.html",
+      "sha256": "ac34434b89c72025be873a73a34bab066919dd3bb6e772f201884edbccda83c9",
+      "bytes": 977180,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/152517317_20261117T115343402522Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/152517334_20261117T115351185905Z.html",
+      "sha256": "584e8e3dce428bb04e03586ed30f957ffec98b2c3bc31dfe93c2acc1a8159a58",
+      "bytes": 980936,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/152517334_20261117T115351185905Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/152517353_20261117T113446544342Z.html",
+      "sha256": "eccc60c4bf31d996a27ec6af7330d5ba9fe56af6a38485d635a09c009a393225",
+      "bytes": 987254,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/152517353_20261117T113446544342Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153388016_20261117T115359051441Z.html",
+      "sha256": "249fe18268d89a0e91fe8b0de99eca12c410cf957dbbc3c6475084731d3a11ae",
+      "bytes": 990084,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153388016_20261117T115359051441Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153570895_20261117T115407355452Z.html",
+      "sha256": "5e0f5d274fa3d7dbfa3d7d3893b2ea874adada6f198c761fb887b1ccea2afacb",
+      "bytes": 996506,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153570895_20261117T115407355452Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153570932_20261117T113358854186Z.html",
+      "sha256": "52222c3f5b8a8d338bb73467b8cbc427f16e3236422e6d9a3b60e10bd32c21bd",
+      "bytes": 995867,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153570932_20261117T113358854186Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153571154_20261117T115415844939Z.html",
+      "sha256": "d7ad29e27fd606ffffc52f9e59e4188aaad9ff584b95a20e23cdb1088e298365",
+      "bytes": 998369,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153571154_20261117T115415844939Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153573845_20261117T115423165495Z.html",
+      "sha256": "8a1ef5aac1c89ebcaa3c3c130606d5a2d20660fff88836fafedc348d9a33f031",
+      "bytes": 980527,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153573845_20261117T115423165495Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/153573999_20261117T115431098047Z.html",
+      "sha256": "0a7ded802fe86c731329530e5045f21fa72e82fa9a8dd40662f814522e492059",
+      "bytes": 990357,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/153573999_20261117T115431098047Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155196843_20261117T115439565094Z.html",
+      "sha256": "9d2bb7ab930090fc83c91331c2c5a0eff8c20ee27804b7594f351d6a7c082238",
+      "bytes": 979027,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155196843_20261117T115439565094Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155567766_20261117T115447232395Z.html",
+      "sha256": "01fa1352a4861d5362743bf75b4e48dd3f7db23ac872d2670fb0b680ed2cc00f",
+      "bytes": 979639,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155567766_20261117T115447232395Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155816009_20261117T115455216701Z.html",
+      "sha256": "6bddb28b58e9b574f6daef27203f91c9c46d1e1a0088571c39d31e48052cd1c9",
+      "bytes": 973177,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155816009_20261117T115455216701Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155816079_20261117T115503394692Z.html",
+      "sha256": "33af0cc15b149f9b10d0c978ad8fa107be9f7985a0b3f6ded3ccafedf501447c",
+      "bytes": 973540,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155816079_20261117T115503394692Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155816142_20261117T113118378727Z.html",
+      "sha256": "dcefbf9bc688586674e0975334a45544a0e99ca19d064760371ca4ac37b6a314",
+      "bytes": 1012450,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155816142_20261117T113118378727Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155816180_20261117T113126680093Z.html",
+      "sha256": "bc7d2c154c1fb0e12a78320a9817dd969a1d75aa4938ae056c14ab684af229cc",
+      "bytes": 1005440,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155816180_20261117T113126680093Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155818406_20261117T115514417543Z.html",
+      "sha256": "2ee05bae6e73b05b9e723a638ed3b642a42ae5120c56c32109be45708944ce04",
+      "bytes": 976465,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155818406_20261117T115514417543Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155820933_20261117T113134487266Z.html",
+      "sha256": "b674d95ee7ad0103dd3ba4ad247ba15af2377550c9f5214ac9f9269e60fa9336",
+      "bytes": 1003294,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155820933_20261117T113134487266Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155821575_20261117T113142255134Z.html",
+      "sha256": "ef489595086d345ac8d6aeb21e2dbf7f3aa66b230f9ba4d8063e88ade3aa2987",
+      "bytes": 1015763,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155821575_20261117T113142255134Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/155822461_20261117T113150591517Z.html",
+      "sha256": "61eae293aa4a36fb229e75691037ff0820bb346dbcc0e9845d0a1cadbc3cbf64",
+      "bytes": 1018596,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/155822461_20261117T113150591517Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/156848730_20261117T110338929924Z.html",
+      "sha256": "125b3c01a2d0c8a6be325188f410a774092fb839aaebf801e7c00cb351643105",
+      "bytes": 985648,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/156848730_20261117T110338929924Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/157460048_20261117T113158647528Z.html",
+      "sha256": "202b4e9672979a93b4fd687b29879f13acb2c1cfeb4dd9411cfa5b78e6789ac4",
+      "bytes": 1006181,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/157460048_20261117T113158647528Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/159443406_20261117T113207221768Z.html",
+      "sha256": "1cc36e37659b8bdb132c7f9b5323e8f285c29783a129cb8a85050d0f1de320a0",
+      "bytes": 1000291,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/159443406_20261117T113207221768Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/159508232_20261117T113214725907Z.html",
+      "sha256": "6161317d27ef988bb8ca5a4658bf796f0e4f09e3976d4da2049193b511bcf7c2",
+      "bytes": 986642,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/159508232_20261117T113214725907Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/160295516_20261117T113222760694Z.html",
+      "sha256": "8434d739cc8380bba94ef0fcb64eb85f3282eac5f64b303873b18dbe3dd0befd",
+      "bytes": 981158,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/160295516_20261117T113222760694Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/160775592_20261117T113231341450Z.html",
+      "sha256": "a2852fe98f12c0d734427ee36f3515d8606be58dcf708efcc3c7799f71d74bac",
+      "bytes": 1057361,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/160775592_20261117T113231341450Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/160785738_20261117T115519286581Z.html",
+      "sha256": "a3d855802d30de1fe42cc08469fdeb337b8a3aa355c3fde3f317ec6b9c7fb805",
+      "bytes": 983942,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/160785738_20261117T115519286581Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/160864228_20261117T113238419215Z.html",
+      "sha256": "88b8dd29f8036b78d18c263c396b57f8a7ade282cf49647f627f9dc41b2f0238",
+      "bytes": 1004003,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/160864228_20261117T113238419215Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/162648433_20261117T115527480395Z.html",
+      "sha256": "b2225e2977937ce78b17d6ebf5d8fa58e8f6ee5417a306524fd7cd66fd807a19",
+      "bytes": 983247,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/162648433_20261117T115527480395Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/164784960_20261117T110434932931Z.html",
+      "sha256": "84a8a3c24ce918bc2bec88618b2aaa881eef7adb6fbde5f056cb2fe3232221a3",
+      "bytes": 977482,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/164784960_20261117T110434932931Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/164784972_20261117T115535137747Z.html",
+      "sha256": "94df9255f7a40e943c46d22d0c1b520b23af5af3878825cadeb14005eaca8221",
+      "bytes": 994045,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/164784972_20261117T115535137747Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/164784987_20261117T115544078735Z.html",
+      "sha256": "0238c0886a05f354cf77f9a510fef0a48e61220c607cabe8d9bc5dc436e7201d",
+      "bytes": 986601,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/164784987_20261117T115544078735Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/165001501_20261117T110250846989Z.html",
+      "sha256": "7df0ba968178f833c6b7f5534d6d41db86723115ec63a415ec69f3d0debf5a97",
+      "bytes": 991812,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/165001501_20261117T110250846989Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/165090646_20261117T115551947580Z.html",
+      "sha256": "00bfcce735a1030c8518977c256466f597e025347fbd82192dccd0412f2ced80",
+      "bytes": 973877,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/165090646_20261117T115551947580Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/165191686_20261117T115559314069Z.html",
+      "sha256": "e6aebcad503aa6bbf1eccbb8ce9aba7a2c8793d769589622b52d8bf25e5bd781",
+      "bytes": 992234,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/165191686_20261117T115559314069Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/166854283_20261117T115607594502Z.html",
+      "sha256": "dfb7427276c7b788d63279c33762513dc06a05263a1f567c40fe8763f7cf2e9f",
+      "bytes": 1003019,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/166854283_20261117T115607594502Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/167374781_20261117T113326324530Z.html",
+      "sha256": "72f1273dbb9623d0bedd5583b1217dfaa0e8d5c9ebea5a47512d3a30f0daf226",
+      "bytes": 983549,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/167374781_20261117T113326324530Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/167374890_20261117T115615464490Z.html",
+      "sha256": "2a5fced3737ba7b9fa9b9a9e7c25f820d5780ec5971ffacc842bba09d8db25c7",
+      "bytes": 985386,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/167374890_20261117T115615464490Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/167409875_20261117T115623339161Z.html",
+      "sha256": "31a5b87f7872a297615704b48f39be267f8e0552055810f7885f1c7cdcc725e1",
+      "bytes": 978238,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/167409875_20261117T115623339161Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/167492010_20261117T110346947800Z.html",
+      "sha256": "a8d3327cbf41ae77aecf4cbd0533916ab11a491bb1bc2486c59e228d5bdb825f",
+      "bytes": 988466,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/167492010_20261117T110346947800Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/167945074_20261117T115631499166Z.html",
+      "sha256": "0e0863d63963eaba81f687ac774603fd28e0a8c27089da3541592314f0421255",
+      "bytes": 982161,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/167945074_20261117T115631499166Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/168181889_20261117T115644529070Z.html",
+      "sha256": "927ffcfff933f19a33a375fb292bd78a48e4045bd5d0d3b9ab38af17b26f7f04",
+      "bytes": 969724,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/168181889_20261117T115644529070Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/170044938_20261117T113246400182Z.html",
+      "sha256": "1ef1a23816eb8b3ec4b47f75eba6befb774a342dbdd109ab5d6601626e171300",
+      "bytes": 1002823,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/170044938_20261117T113246400182Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/170321449_20261117T115647908455Z.html",
+      "sha256": "0f19c9c12f3755dbf3d1e976c0f9bc27c9076a5ba039ccfd10db5bae715bb7af",
+      "bytes": 983388,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/170321449_20261117T115647908455Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/171209142_20261117T110323289135Z.html",
+      "sha256": "4d87f7545a6cb207532d3f74f940eaaee38a422f7bdf538f1bceab3f146259d0",
+      "bytes": 986093,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/171209142_20261117T110323289135Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/172197712_20261117T115655666862Z.html",
+      "sha256": "e80331dfd2df0e3d471a95ba424bbda04cbff0b797a0a3e073e840ee400b7802",
+      "bytes": 987879,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/172197712_20261117T115655666862Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/172284364_20261117T115703594961Z.html",
+      "sha256": "64f29e14b73d427c17f3b003ed328145e5af6e778b246416ce47fc2fdfbc1723",
+      "bytes": 988866,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/172284364_20261117T115703594961Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/172773609_20261117T115712195855Z.html",
+      "sha256": "1c7e3081646df89d2b70b76841866b0058a68ed5a497b373c573941c2b8de8eb",
+      "bytes": 996930,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/172773609_20261117T115712195855Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/173113087_20261117T113406484113Z.html",
+      "sha256": "189c490d1bc54a69ad66ca9b0f9d81ca61b1ac587e3f2a1763a27f3b6f14fe98",
+      "bytes": 1008067,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/173113087_20261117T113406484113Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/173896560_20261117T113414506582Z.html",
+      "sha256": "0095dc9ebe16bd90c3daaacf2338b8df5c3c33e7365a611f1ae84e6f87395128",
+      "bytes": 997641,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/173896560_20261117T113414506582Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/180875400_20261117T110451119753Z.html",
+      "sha256": "7ff478816cc37798c105b9ef6ca16dc78a79d54567f343dd370bc718967cbe33",
+      "bytes": 974837,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/180875400_20261117T110451119753Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/183103785_20261117T110331161903Z.html",
+      "sha256": "043e8ccf860eee64c60a6c75a5a9d1c8dd5a50ab206d1715c8df6ad2d6701686",
+      "bytes": 995876,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/183103785_20261117T110331161903Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/183134054_20261117T113254733797Z.html",
+      "sha256": "109f0034380d3b2b1da7c7413c073414b72097de66ad4bd7b4a0e403bd401f5d",
+      "bytes": 999700,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/183134054_20261117T113254733797Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/183790267_20261117T113334480461Z.html",
+      "sha256": "0eb37afaf19d8d6d5bdf935ac94a168becf2e9aee75ac3fe03bc2875408a223c",
+      "bytes": 985856,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/183790267_20261117T113334480461Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/184334579_20261117T113424544176Z.html",
+      "sha256": "1c3e34afc234526ecc144f7c00080a32674ed578df43c776919932ed20bf5153",
+      "bytes": 972542,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/184334579_20261117T113424544176Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/184334580_20261117T113431384861Z.html",
+      "sha256": "cdcd9949ad5e4a6f7b518dd6d6140e43e80a3858368392e7ab4a720a5627f2cc",
+      "bytes": 970964,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/184334580_20261117T113431384861Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/184399184_20261117T110443315406Z.html",
+      "sha256": "ccc52a58bcc4ecd8f88c6f9924f6354141261a9d4ddbe0a11a500c1e9720a44b",
+      "bytes": 980348,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/184399184_20261117T110443315406Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/184403302_20261117T110426885424Z.html",
+      "sha256": "8adbef2bcb42d5196c92b6ccdcdbcc9f5fcb3370f2670b489a99eaa5b047d28e",
+      "bytes": 988789,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/184403302_20261117T110426885424Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/187279352_20261117T113438565512Z.html",
+      "sha256": "8e8680c9a1bc13ae08dec2de3bf5066f01df8f369dbf3dceedb1d18cf43377d7",
+      "bytes": 972295,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/187279352_20261117T113438565512Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/187737514_20261117T113318885106Z.html",
+      "sha256": "c657c3a0ffd18e55bb639a941539fb779131ae61047267d09f3463acaec01dbd",
+      "bytes": 999359,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/187737514_20261117T113318885106Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2217496_20261117T110458895971Z.html",
+      "sha256": "c6200fb94a34c9403d35a047e5a4d875a20ec9a63a76f3f6ee374e9a5fc74144",
+      "bytes": 1051849,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2217496_20261117T110458895971Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2274590_20261117T115720244215Z.html",
+      "sha256": "9012fd304bccb1ec44323f1848913238ce7a07c1b0e1bb5310c4de62c27b5191",
+      "bytes": 1096802,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2274590_20261117T115720244215Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2274591_20261117T110507706241Z.html",
+      "sha256": "a12af2fa682966e2ef416f181e93f51db4b8b91ca9bde13d35d5e751644f3ca1",
+      "bytes": 1091148,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2274591_20261117T110507706241Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2274592_20261117T110516886221Z.html",
+      "sha256": "21f569a6540cb841689e8bd63c87b5b3a0b7056a88d4fb99775ad93543dae12d",
+      "bytes": 1094576,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2274592_20261117T110516886221Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2277051_20261117T110523771876Z.html",
+      "sha256": "1ce38371a034d8754257b5c77f20770d73185a95e0faaa27a0cafae171518a01",
+      "bytes": 1041765,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2277051_20261117T110523771876Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2277146_20261117T115735913046Z.html",
+      "sha256": "198f981025276dcdbf3873ee14166c05dba7921ed4c1a125a744975584f9f38e",
+      "bytes": 1115398,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2277146_20261117T115735913046Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2277148_20261117T110531112051Z.html",
+      "sha256": "c93318f0ee9275fd0622e1f32a53e6fa506365e948bd06fdca37be4b5aa57f71",
+      "bytes": 1092102,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2277148_20261117T110531112051Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2277150_20261117T115727575104Z.html",
+      "sha256": "c650e8b1b29e94e4c47ac5dfaab2a54951b5d95f8e89d97750491bf40bebff6e",
+      "bytes": 1109867,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2277150_20261117T115727575104Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2279528_20261117T110539476068Z.html",
+      "sha256": "cb827d9954f5066acd7a9b24482f06a8643a8b2786746f7b4587e9295711377f",
+      "bytes": 1025866,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2279528_20261117T110539476068Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2282278_20261117T110555099080Z.html",
+      "sha256": "629d6ac0b2d5b4f1301a7f990b4e29bff75fcf51a8c190c80461c4642a9d5840",
+      "bytes": 1079757,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2282278_20261117T110555099080Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2282680_20261117T110546958998Z.html",
+      "sha256": "964a9fd7d9918f723a10ebfe738d93ba6f9d9b8c0c1a1288cf03b5cf431784a2",
+      "bytes": 1077927,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2282680_20261117T110546958998Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/2290495_20261117T115744264868Z.html",
+      "sha256": "baf267b0eb50b943d26c749435e2e29797e30b0dfec7bc4b2a60c58e112d4688",
+      "bytes": 1039036,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/2290495_20261117T115744264868Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/79075831_20261117T113302596304Z.html",
+      "sha256": "81c7a856ae72189f08fd368574b1d4c10ff8ab5cb536fa3ea9fdc274714708a9",
+      "bytes": 1018008,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/79075831_20261117T113302596304Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/85340893_20261117T113310352221Z.html",
+      "sha256": "54528a061105dd6e939489a70741b7aae6c9006e2c089f24fbd05a9c0d2c530b",
+      "bytes": 1004883,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/85340893_20261117T113310352221Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/94002232_20261117T115751885363Z.html",
+      "sha256": "9b3db4bc354ab115853a75e4c796d2b27c317be72066c8edc1a57fcb3735a2d8",
+      "bytes": 1073904,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/94002232_20261117T115751885363Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_10_20261117T105536758059Z.html",
+      "sha256": "c067473cbcbd23fb5b77b0d8e896f8dd0d22ed093101f803216a41d3c30cc901",
+      "bytes": 1456432,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_10_20261117T105536758059Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_11_20261117T105544028248Z.html",
+      "sha256": "672030fe79a43c55abd825049f113b3527d4218b3715084d6687bcaeab3709dd",
+      "bytes": 1451034,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_11_20261117T105544028248Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_12_20261117T105552870514Z.html",
+      "sha256": "8668d016d7e7c0b206cc5839992d240e9032258be358c5cf2aa4f34529177374",
+      "bytes": 1454983,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_12_20261117T105552870514Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_13_20261117T105559694575Z.html",
+      "sha256": "91f6c1820fe09876a6e59b06befc8b9b3a552f893fdb5fa34e437f2b76ddfca5",
+      "bytes": 1457531,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_13_20261117T105559694575Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_14_20261117T105608096215Z.html",
+      "sha256": "d87afcaebe49a4d5196bdb7335dc526cf551bf94c1b3cddee06fc9801aa3630b",
+      "bytes": 1454376,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_14_20261117T105608096215Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_15_20261117T105615962516Z.html",
+      "sha256": "206323bc4c99ed947bc46781c33caffa51819bf186da57d4a9dc3926f61ffcb0",
+      "bytes": 1454685,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_15_20261117T105615962516Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_16_20261117T105625251934Z.html",
+      "sha256": "d59763381714b26b8da5bd87109ffea86d2b1f572676b1f23881607652af397b",
+      "bytes": 1456026,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_16_20261117T105625251934Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_17_20261117T105631968545Z.html",
+      "sha256": "b0f5c558ad72e44b6f0db27b64b2916ace7e5b68575704e0d26a6b5ff4ded248",
+      "bytes": 1459746,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_17_20261117T105631968545Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_18_20261117T105640176642Z.html",
+      "sha256": "56d2f3348cdf6ba7fc4e9ee304c87948900e9cd94af3cc96f25cb85a1a2ebaf0",
+      "bytes": 1459171,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_18_20261117T105640176642Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_19_20261117T105647759464Z.html",
+      "sha256": "2f2b0cbf156190cc38ff3b64d75d6f614b68b2c5ae46e4a515d570b8a0a8ca09",
+      "bytes": 1457837,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_19_20261117T105647759464Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_1_20261117T105423603820Z.html",
+      "sha256": "3bbe0970f0c203d2cb21ea12b5bfa160e41137af79229dccc386d90abf37324b",
+      "bytes": 1459132,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_1_20261117T105423603820Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_20_20261117T105656291232Z.html",
+      "sha256": "06716c5eddd61ba255031a407d67262503f33b496975e94e8bfdb74b93fc5444",
+      "bytes": 1457179,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_20_20261117T105656291232Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_21_20261117T105703612077Z.html",
+      "sha256": "4cff8811254a645174e349600b0831a5854d1b8d3d076b6d465f9f0fde243595",
+      "bytes": 1458676,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_21_20261117T105703612077Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_22_20261117T105712078778Z.html",
+      "sha256": "91eb53c0ac30d44c4ddb7cc29b39b6691eebb640d83eef9b4f399aa5311fdb22",
+      "bytes": 1456891,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_22_20261117T105712078778Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_23_20261117T105719874332Z.html",
+      "sha256": "488a22f734aa036fa93867794e5baaf351e71ad4ef92d067d2990503cd2b0c6e",
+      "bytes": 1456594,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_23_20261117T105719874332Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_24_20261117T105730289000Z.html",
+      "sha256": "a9dd754ba5243e3c50b2ed6fab388dcf9d8be802f470c9f2bc1605c62425d520",
+      "bytes": 1461768,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_24_20261117T105730289000Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_25_20261117T105736111546Z.html",
+      "sha256": "783a35f4a988de554f145874842168724dcfa592f7a1ac78cb73c4055944effb",
+      "bytes": 1433216,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_25_20261117T105736111546Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_2_20261117T105432128333Z.html",
+      "sha256": "82ba32b06b9ba270a51bfec52d000e7af7500b254cbd99e284a9616f7c8fc60b",
+      "bytes": 1461512,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_2_20261117T105432128333Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_3_20261117T105325654087Z.html",
+      "sha256": "ce83c602a642e2a5626c20c17b0b92c10cbb7d2ae3659f727ee7a782eb278684",
+      "bytes": 1448144,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_3_20261117T105325654087Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_3_20261117T105439871699Z.html",
+      "sha256": "71b86d99f1a17a52f2f9df294edaf96303e3e410dae9e3dfdf0e426865ae0180",
+      "bytes": 1448144,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_3_20261117T105439871699Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_4_20261117T105447690914Z.html",
+      "sha256": "16249aba47c5f5dc73c6ef463ea90879cb4f664d6a1b821cb7c84a8936d01238",
+      "bytes": 1452899,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_4_20261117T105447690914Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_5_20261117T105455949251Z.html",
+      "sha256": "e2c9954d2bda035570b31f044c3de41b7ed5dcb50f79953f0e93f7ee85885f24",
+      "bytes": 1453951,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_5_20261117T105455949251Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_6_20261117T105504181831Z.html",
+      "sha256": "4e34680ece7ba8d5acf5969b1b18605bf2562d9cc4f79b35ca216a7adcabd416",
+      "bytes": 1455816,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_6_20261117T105504181831Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_7_20261117T105511800154Z.html",
+      "sha256": "a7cf210f875c78341a36a7f6e294b5d9f7d04611559f306a4f4972bcb273a23f",
+      "bytes": 1453454,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_7_20261117T105511800154Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_8_20261117T105519640836Z.html",
+      "sha256": "71e03111987da51fcccc1e0ae1f3d08ec9262cda3a7c13f7f7c94e8a7fc1e877",
+      "bytes": 1450730,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_8_20261117T105519640836Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_gpu_9_20261117T105527806518Z.html",
+      "sha256": "db08ede43a4e157b24316474662d8a4b59d7591571cb649c41b2fbe45e6da0d8",
+      "bytes": 1453803,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_gpu_9_20261117T105527806518Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_10_20261117T105856160210Z.html",
+      "sha256": "281e1e2396a267d5f9140480a02a8b2441b381e2d1852d9461b3206683fca99f",
+      "bytes": 1314240,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_10_20261117T105856160210Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_11_20261117T105903949335Z.html",
+      "sha256": "9f609f5c70bf8aadc17fc3578cc131ea3203cdb99a2c241ed0b105a6fadc900a",
+      "bytes": 1314774,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_11_20261117T105903949335Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_12_20261117T105911659735Z.html",
+      "sha256": "950494ef1cd2ac773d026457efaa2f56e9df042b67c0f8569a923464bc9582b2",
+      "bytes": 1314036,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_12_20261117T105911659735Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_13_20261117T105919539188Z.html",
+      "sha256": "87a1a28ca8258d6b533fe9f444ee2d8909dae79cfd9491f72b64e49e32059b59",
+      "bytes": 1312688,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_13_20261117T105919539188Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_14_20261117T105928829362Z.html",
+      "sha256": "3d09eba743ab27cd8bc91de8bea6a7f5bc6fe113fba99795dc1f3a5e0b7c4782",
+      "bytes": 1314463,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_14_20261117T105928829362Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_15_20261117T105935608500Z.html",
+      "sha256": "346d44224041233d35821de54282fe0d954f79977df29c952efda33e7e341ce3",
+      "bytes": 1315540,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_15_20261117T105935608500Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_16_20261117T105943978347Z.html",
+      "sha256": "3d56489861ec52a7d88a61af500c6a62172d7795bdbc8b6de329e33ce8c7f3e6",
+      "bytes": 1310253,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_16_20261117T105943978347Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_17_20261117T105952183416Z.html",
+      "sha256": "b4b534b5897b71ad317419b2f59ce74d361d80a5dee6a06fcc7de107c7fe1d1a",
+      "bytes": 1313968,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_17_20261117T105952183416Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_18_20261117T110000082466Z.html",
+      "sha256": "fd02c927434850155359e6a70d0d158226c19a74ebc6fca5073963723e94f7ee",
+      "bytes": 1314632,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_18_20261117T110000082466Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_19_20261117T110009629157Z.html",
+      "sha256": "0ef63597b173267aaf676e4395e3e04504496ab9fc04e983a36ac646e8bcecad",
+      "bytes": 1315014,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_19_20261117T110009629157Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_1_20261117T105744078193Z.html",
+      "sha256": "b21463badf32dfbb28c7397f7aa15ddcc90e0b3f45eb7f866620299d4087009e",
+      "bytes": 1315864,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_1_20261117T105744078193Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_20_20261117T110015685494Z.html",
+      "sha256": "8cdb574e03bee2de4247404e53e5b9d80340d2f9b148b1f78538b34d74464351",
+      "bytes": 1314452,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_20_20261117T110015685494Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_21_20261117T110024007877Z.html",
+      "sha256": "a3c8ec408ed2854e465a6223ae6b0c1d4ffe8174e518e1f1a36e22ce4f698df4",
+      "bytes": 1314684,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_21_20261117T110024007877Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_22_20261117T110032042966Z.html",
+      "sha256": "0e47004d702ee69d4d069c6578ac1cf101d234d914c3cb2d4bdc339f437a4762",
+      "bytes": 1314053,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_22_20261117T110032042966Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_23_20261117T110039974286Z.html",
+      "sha256": "5dc923d37eee003f6e0989af61c82871c9a7e28207c7048e5960cbd8cbd94126",
+      "bytes": 1314105,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_23_20261117T110039974286Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_24_20261117T110048065322Z.html",
+      "sha256": "e9645bc130a798f117cd2ebddfdc4cb9ffe20fd7146bd4bb0e443656d840c753",
+      "bytes": 1316974,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_24_20261117T110048065322Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_25_20261117T110056139660Z.html",
+      "sha256": "4378c23eca906b0b3f66741465087449e0806556c80f4a7f8a1ea9d2f480a76d",
+      "bytes": 1313870,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_25_20261117T110056139660Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_26_20261117T110104269835Z.html",
+      "sha256": "e4a7dd42598daf54e9db98c60ad17deec92793a6858dd2068c9d1ba3203b0b99",
+      "bytes": 1314769,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_26_20261117T110104269835Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_27_20261117T110112343891Z.html",
+      "sha256": "fc7045a1457da1bfff8e6be0bccc39d90153214921e9d6c03f5da81a15f5c64a",
+      "bytes": 1316159,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_27_20261117T110112343891Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_28_20261117T110120102027Z.html",
+      "sha256": "df64f1e7236ce786e969eba0d76027c40558fe8a86fe7907c43f30954bb20178",
+      "bytes": 1314310,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_28_20261117T110120102027Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_29_20261117T110127973407Z.html",
+      "sha256": "fed0c865b6155b08ae937a026e93b0d039d1ede5a6f187234094d60080792565",
+      "bytes": 1312760,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_29_20261117T110127973407Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_2_20261117T105751916382Z.html",
+      "sha256": "117f6018d6cd4568bd37fe393f204fb18bf309d945e3e9535293f715c0720e72",
+      "bytes": 1315699,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_2_20261117T105751916382Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_30_20261117T110135892395Z.html",
+      "sha256": "5da1dbcd372e68c17f890255fca1087878d3d258fd1fd6adefa4ac5adde87a59",
+      "bytes": 1316514,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_30_20261117T110135892395Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_3_20261117T105800051064Z.html",
+      "sha256": "4da3adc1b954b7eba7e43f93aa8e900da488941e2703b8d15c7bc72f8ee2363b",
+      "bytes": 1309190,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_3_20261117T105800051064Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_4_20261117T105333221346Z.html",
+      "sha256": "50195c6e75f085a7a6883ec7b47557dd24a6ff5efecddbc786e2ca479ce79dba",
+      "bytes": 1315030,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_4_20261117T105333221346Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_4_20261117T105808009654Z.html",
+      "sha256": "83f6400f9304e381d39401c0935c6013d9c97e087aaa5be4593ff8ffe2dbe5d1",
+      "bytes": 1315030,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_4_20261117T105808009654Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_5_20261117T105815695170Z.html",
+      "sha256": "398d0c34af09483e47f70fb9a56340061cc465d3c3626af3ed6f8981d497e7ee",
+      "bytes": 1315398,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_5_20261117T105815695170Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_6_20261117T105823929342Z.html",
+      "sha256": "3858b12ff3967418ae20edb6c60f5d3a16b1a0b73cc975fd0e41320e247d5b72",
+      "bytes": 1314281,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_6_20261117T105823929342Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_7_20261117T105831943292Z.html",
+      "sha256": "adb2f95d10c45105aad54f0053377e2f93fff9257049737a959411e9fde1f8db",
+      "bytes": 1314158,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_7_20261117T105831943292Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_8_20261117T105839841468Z.html",
+      "sha256": "7425ad4f864d9590499788aa89e725c680bfb0ac037972c456563e7711b0d2b6",
+      "bytes": 1311794,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_8_20261117T105839841468Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ram_9_20261117T105847622403Z.html",
+      "sha256": "cc17c759650729b6c9a2eb87f9de0b92e16b151e19f8e583a4e2129e7fcf99f5",
+      "bytes": 1313951,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ram_9_20261117T105847622403Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ssd_1_20261117T110143977951Z.html",
+      "sha256": "b48d81ab9fbe2f4413ba5c3a515d97f5213d2bdd924975bb987e1eb9903b728f",
+      "bytes": 1315624,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ssd_1_20261117T110143977951Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ssd_2_20261117T110152361071Z.html",
+      "sha256": "ae6b70ad8782ab81235507a75dfdc6c212263c690f7f6f996b4f3ece2ee5e6a9",
+      "bytes": 1305931,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ssd_2_20261117T110152361071Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ssd_3_20261117T105343096259Z.html",
+      "sha256": "dfab5922246357af763a6aa5426690897185eed5070fdf3380d36aeae1419d79",
+      "bytes": 1317459,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ssd_3_20261117T105343096259Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ssd_3_20261117T110200212979Z.html",
+      "sha256": "d2252691171e815b53faac870e8a7590f6c9372627fc66d69f133542e6f2eabd",
+      "bytes": 1317459,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ssd_3_20261117T110200212979Z.html"
+    },
+    {
+      "path": "data/debug/mediamarkt/listing_ssd_4_20261117T110208319191Z.html",
+      "sha256": "9d33f8c16d9bd165ca37a5d8c9463222725388614355f6dcecb49869905d6cc6",
+      "bytes": 1054059,
+      "uri": "gs://deng-pc-components-deng-raw/migration/20261130_120000/files/data/debug/mediamarkt/listing_ssd_4_20261117T110208319191Z.html"
+    }
+  ]
+}

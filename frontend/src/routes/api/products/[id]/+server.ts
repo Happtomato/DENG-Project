@@ -6,7 +6,11 @@ export async function GET({ params }) {
 	try {
 		const product = await getProduct(params.id);
 		return product ? json(product) : json({ error: 'Produkt nicht gefunden' }, { status: 404 });
-	} catch {
+	} catch (error) {
+		console.error(
+			'BigQuery product query failed',
+			error instanceof Error ? error.message : 'Unknown error'
+		);
 		return json({ error: 'Datenbank momentan nicht erreichbar' }, { status: 503 });
 	}
 }

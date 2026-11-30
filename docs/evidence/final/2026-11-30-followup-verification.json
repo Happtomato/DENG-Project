@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "project": "deng-pc-components",
+  "active_selection": {
+    "gpu": 2,
+    "ram": 1,
+    "ssd": 16
+  },
+  "retired_urls": 4,
+  "default_frontend_order": "active daily selection first",
+  "backend_tests": 105,
+  "frontend_tests": 18,
+  "cloud_regression_tests": 4,
+  "invalid_prices": 0,
+  "duplicate_observations": 0,
+  "observations": 454,
+  "removed_archived_files": 530,
+  "removed_archived_bytes": 571871427,
+  "midterm_material_retained": true,
+  "cloud_source_probe": "HTTP 403; no source bypass attempted",
+  "source_execution": "local 03:00 Europe/Zurich",
+  "transformation_execution": "Cloud Run invoked after upload; Scheduler 03:10 fallback",
+  "hybrid_workflow_test": "completed using existing same-day GCS captures",
+  "scope_sample_urls": 18,
+  "new_candidates_with_stated_mpn": {
+    "gpu": 3,
+    "ssd": 1
+  },
+  "scope_candidates_promoted_to_daily": 0,
+  "automatic_future_cycle": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "project": "deng-pc-components",
+  "service_account": "deng-reviewer-hs26@deng-pc-components.iam.gserviceaccount.com",
+  "access_expires_utc": "2026-12-31T23:00:00Z",
+  "purpose": "Temporary read-only cloud identity for the local reviewer frontend",
+  "website_authentication": "removed",
+  "credential_location": "work/reviewer-cloud.json (ignored by Git, mode 0600)",
+  "personal_credentials_shared": false,
+  "warehouse_read_verified": true,
+  "archive_read_verified": true,
+  "production_update_where_false": "denied as expected",
+  "frontend_anonymous_http_status": 200,
+  "cloud_status_endpoint_verified": true
+}

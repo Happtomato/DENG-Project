@@ -1,6 +1,26 @@
 import type { Language } from './preferences.svelte';
 
 const en: Record<string, string> = {
+	Projektbericht: 'Project report',
+	'Warum PC Price Lab?': 'Why PC Price Lab?',
+	'Ein Projekt im Modul Data Engineering an der Hochschule Luzern, Herbstsemester 2026.':
+		'A project for the Data Engineering module at Lucerne University of Applied Sciences and Arts, autumn semester 2026.',
+	'Unser Ziel': 'Our goal',
+	'Im HSLU-Modul Data Engineering entwickeln wir eine automatisierte, nachvollziehbare Datenpipeline. Unser Anwendungsfall ist die Preisentwicklung von GPUs, Desktop-RAM und internen NVMe-SSDs in Schweizer Shops.':
+		'For the HSLU Data Engineering module, we are building an automated, traceable data pipeline. Our use case is the price history of GPUs, desktop RAM and internal NVMe SSDs in Swiss shops.',
+	'Was wir gebaut haben': 'What we built',
+	'MediaMarkt-Produktseiten werden automatisch abgerufen und als Rohdaten in Google Cloud Storage gespeichert. Cloud Run prüft und transformiert die Daten für BigQuery. Dieses Frontend zeigt Produkte, Preisverläufe und Datenqualität. Terraform beschreibt die Cloud-Infrastruktur.':
+		'MediaMarkt product pages are collected automatically and saved as raw data in Google Cloud Storage. Cloud Run validates and transforms the data for BigQuery. This frontend shows products, price histories and data quality. Terraform defines the cloud infrastructure.',
+	'Was schwierig war': 'What was challenging',
+	'Der Datenzugriff war die grösste Hürde: SwissHardware meldete zeitweise Sperren, und Digitec blockierte den automatisierten Test trotz schriftlicher Erlaubnis. Auch direkte MediaMarkt-Abrufe aus Cloud Run erhielten HTTP 403. Deshalb läuft die Erfassung lokal im Docker-Container, die Verarbeitung in der Cloud.':
+		'Source access was the biggest hurdle: SwissHardware experienced access blocks, and Digitec blocked the automated test despite written permission. Direct MediaMarkt requests from Cloud Run also returned HTTP 403. Collection therefore runs in a local Docker container, with processing in the cloud.',
+	'Produkte richtig zuordnen': 'Matching products correctly',
+	'Fehlende Hersteller-MPNs, uneinheitliche Angaben und widersprüchliche Kapazitäten erschweren die Zuordnung. Für das tägliche Tracking verwenden wir bestätigte Hersteller-MPNs. Frühere Messungen und historische Preiswechsel bleiben getrennt; Datenlücken werden sichtbar gelassen.':
+		'Missing manufacturer part numbers, inconsistent descriptions and conflicting capacities make matching difficult. Daily tracking uses confirmed manufacturer part numbers. Our observations and historical price changes remain separate, and gaps stay visible.',
+	'Was wir gelernt haben': 'What we learned',
+	'Verlässliche Daten brauchen mehr als einen funktionierenden Scraper: Herkunft, Qualitätsprüfungen und wiederholbare Läufe sind entscheidend. Die aktuelle Auswahl ist eine kleine Projektstichprobe. Als Nächstes wollen wir mehr eindeutig identifizierte Produkte je Kategorie aufnehmen und weitere erlaubte Quellen ergänzen.':
+		'Reliable data needs more than a working scraper: provenance, quality checks and repeatable runs matter. The current selection is a small project sample. Next, we want to include more clearly identified products per category and add further permitted sources.',
+
 	Übersicht: 'Overview',
 	Entdecken: 'Explore',
 	Analysen: 'Analytics',
@@ -24,8 +44,11 @@ const en: Record<string, string> = {
 	'Preisverlauf im Fokus': 'Featured price history',
 	'Die Preisgeschichte wächst mit jeder echten Beobachtung.':
 		'The price history grows with every real observation.',
+	'MediaMarkt-Erfassung lokal um 03:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 03:10 Uhr.':
+		'MediaMarkt collection runs locally at 03:00. Cloud processing follows, with an additional schedule at 03:10.',
+	'Täglich erfasst zuerst': 'Daily tracked first',
 	'Zuletzt beobachtet': 'Recently observed',
-	'Neueste echte Preismessungen aus PostgreSQL.': 'Latest real price observations from PostgreSQL.',
+	'Neueste echte Preismessungen aus BigQuery.': 'Latest real price observations from BigQuery.',
 	'Komponenten entdecken': 'Explore components',
 	'Vom Grafikchip bis zur schnellen SSD.': 'From graphics cards to fast SSDs.',
 	Grafikkarten: 'Graphics cards',
@@ -185,8 +208,8 @@ const en: Record<string, string> = {
 	Validierung: 'Validation',
 	'Ungültige Preise': 'Invalid prices',
 	'Doppelte Beobachtungszeitpunkte': 'Duplicate observation timestamps',
-	'Basierend auf CHF- und Eindeutigkeitsprüfungen in PostgreSQL.':
-		'Based on CHF and uniqueness checks in PostgreSQL.',
+	'Basierend auf CHF- und Eindeutigkeitsprüfungen in BigQuery.':
+		'Based on CHF and uniqueness checks in BigQuery.',
 	'Letzte Messungen': 'Recent observations',
 	'Aktuelle Stichprobe, keine vollständige Marktübersicht.':
 		'Current sample, not a complete market overview.',
@@ -195,9 +218,9 @@ const en: Record<string, string> = {
 	'Aussagekräftige Preisverläufe entstehen erst durch weitere echte Tagesbeobachtungen.':
 		'Meaningful price histories require more real daily observations.',
 	'Alles im Fluss.': 'Everything is flowing.',
-	'Prefect-Status, Datenqualität und Kandidatenkatalog an einem Ort.':
-		'Prefect status, data quality and candidate catalog in one place.',
-	'Prefect öffnen': 'Open Prefect',
+	'Cloud Run-Status, Datenqualität und Kandidatenkatalog an einem Ort.':
+		'Cloud Run status, data quality and candidate catalog in one place.',
+	'Cloud Run öffnen': 'Open Cloud Run',
 	Aktualisieren: 'Refresh',
 	Erreichbar: 'Reachable',
 	'Nicht erreichbar': 'Unavailable',
@@ -209,7 +232,7 @@ const en: Record<string, string> = {
 	Aktionen: 'Actions',
 	'Nur sichere, tatsächlich unterstützte Aktionen sind ausführbar.':
 		'Only supported, safe actions can be run.',
-	'PostgreSQL-Bestand und Qualitätsregeln prüfen.': 'Check PostgreSQL data and quality rules.',
+	'BigQuery-Bestand und Qualitätsregeln prüfen.': 'Check BigQuery data and quality rules.',
 	'Prüfe …': 'Checking …',
 	'Jetzt prüfen': 'Check now',
 	'Nicht verfügbar': 'Unavailable',
@@ -230,12 +253,12 @@ const en: Record<string, string> = {
 	Status: 'Status',
 	Start: 'Start',
 	Dauer: 'Duration',
-	'Run in Prefect öffnen': 'Open run in Prefect',
-	'Keine Prefect-Runs verfügbar.': 'No Prefect runs available.',
+	'Run in Cloud Run öffnen': 'Open run in Cloud Run',
+	'Keine Cloud Run-Runs verfügbar.': 'No Cloud Run runs available.',
 	Kandidatenkatalog: 'Candidate catalog',
 	'MediaMarkt-Kandidaten': 'MediaMarkt candidates',
-	'Kandidatenstatus aus mediamarkt.json; importierte Produkte stehen separat in PostgreSQL.':
-		'Candidate status from mediamarkt.json; imported products are stored separately in PostgreSQL.',
+	'Kandidatenstatus aus BigQuery; importierte Produkte stehen separat in BigQuery.':
+		'Candidate status from BigQuery; imported products are stored separately in BigQuery.',
 	'Katalog nicht lesbar:': 'Catalog unavailable:',
 	'Titel fehlt': 'Title missing',
 	Grund: 'Reason',
@@ -252,7 +275,7 @@ const en: Record<string, string> = {
 		'Transparent figures from the current dataset, without invented market trends.',
 	'Letzte Preismessungen': 'Latest price measurements',
 	'Quality gates': 'Quality checks',
-	'Prefect server': 'Prefect server',
+	'Cloud Run server': 'Cloud Run server',
 	'Daily schedule · 03:00': 'Daily schedule · 03:00',
 	Deployment: 'Deployment',
 	Schedule: 'Schedule',
@@ -260,8 +283,8 @@ const en: Record<string, string> = {
 	'Flow run': 'Flow run',
 	Runs: 'Runs',
 	'SKU / Titel': 'SKU / Title',
-	'Manuelle Prefect-Starts sind derzeit deaktiviert: Für die Workflow-Modi ist kein sicherer manueller Runner konfiguriert.':
-		'Manual Prefect starts are disabled: no safe manual runner is configured for these workflow modes.',
+	'Manuelle Cloud Run-Starts sind derzeit deaktiviert: Für die Workflow-Modi ist kein sicherer manueller Runner konfiguriert.':
+		'Manual Cloud Run starts are disabled: no safe manual runner is configured for these workflow modes.',
 	'CLI-Befehle bleiben in der Projektdokumentation verfügbar; der DAILY-Schedule wird hier nicht verändert.':
 		'CLI commands remain available in the project documentation; the DAILY schedule is not changed here.',
 	'Technische Merkmale werden angezeigt, sobald sie erfasst sind.':

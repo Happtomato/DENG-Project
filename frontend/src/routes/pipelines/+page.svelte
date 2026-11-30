@@ -24,7 +24,7 @@
 	let verification = $state<Record<string, unknown> | null>(null);
 	let verifyError = $state('');
 	const deployment = $derived(
-		data.prefect.deployments.find((d) => d.name === 'fetch-product-prices-daily')
+		data.prefect.deployments.find((d) => d.name === 'deng-mediamarkt-daily')
 	);
 	onMount(() => {
 		const timer = setInterval(() => invalidateAll(), 15000);
@@ -52,11 +52,17 @@
 	<div>
 		<p class="eyebrow">{tx('PROJEKT / PIPELINE', prefs.lang)}</p>
 		<h1>Pipeline Lab.</h1>
-		<p>{tx('Prefect-Status, Datenqualität und Kandidatenkatalog an einem Ort.', prefs.lang)}</p>
+		<p>{tx('Cloud Run-Status, Datenqualität und Kandidatenkatalog an einem Ort.', prefs.lang)}</p>
+		<p class="source-note">
+			{tx(
+				'MediaMarkt-Erfassung lokal um 03:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 03:10 Uhr.',
+				prefs.lang
+			)}
+		</p>
 	</div>
 	<div class="heading-actions">
 		<a class="btn ghost" href={data.prefect.uiUrl} target="_blank" rel="noreferrer"
-			>{tx('Prefect öffnen', prefs.lang)} <ExternalLink size={14} /></a
+			>{tx('Cloud Run öffnen', prefs.lang)} <ExternalLink size={14} /></a
 		><button class="btn" onclick={() => invalidateAll()}
 			><RefreshCw size={14} /> {tx('Aktualisieren', prefs.lang)}</button
 		>
@@ -66,7 +72,7 @@
 	<div class="panel summary-card">
 		<span class="summary-icon"><Workflow size={18} /></span>
 		<div>
-			<small>{tx('PREFECT SERVER', prefs.lang)}</small><strong
+			<small>{tx('CLOUD RUN', prefs.lang)}</small><strong
 				>{tx(data.prefect.available ? 'Erreichbar' : 'Nicht erreichbar', prefs.lang)}</strong
 			>
 		</div>
@@ -77,7 +83,7 @@
 	<div class="panel summary-card">
 		<span class="summary-icon purple"><Pause size={18} /></span>
 		<div>
-			<small>{tx('DAILY SCHEDULE · 03:00', prefs.lang)}</small><strong
+			<small>{tx('CLOUD TRANSFORMATION · 03:10', prefs.lang)}</small><strong
 				>{deployment?.schedules?.[0]?.schedule?.timezone || 'Europe/Zurich'}</strong
 			>
 		</div>
@@ -104,7 +110,7 @@
 		<span class="hint">{tx('Rohkatalog', prefs.lang)}</span>
 	</div>
 </div>
-{#if data.prefect.error}<div class="alert">Prefect API: {data.prefect.error}</div>{/if}
+{#if data.prefect.error}<div class="alert">Cloud Run API: {data.prefect.error}</div>{/if}
 <div class="operations-grid">
 	<section class="panel">
 		<div class="panel-head">
@@ -120,7 +126,7 @@
 				<span class="action-symbol"><CheckCircle2 size={17} /></span>
 				<div>
 					<strong>VERIFY</strong><small
-						>{tx('PostgreSQL-Bestand und Qualitätsregeln prüfen.', prefs.lang)}</small
+						>{tx('BigQuery-Bestand und Qualitätsregeln prüfen.', prefs.lang)}</small
 					>
 				</div>
 				<button class="btn primary" disabled={verifying} onclick={verifyNow}
@@ -151,7 +157,7 @@
 			</div>{/if}{#if verifyError}<div class="alert">{verifyError}</div>{/if}
 		<p class="control-note">
 			{tx(
-				'Manuelle Prefect-Starts sind derzeit deaktiviert: Für die Workflow-Modi ist kein sicherer manueller Runner konfiguriert.',
+				'Manuelle Cloud Run-Starts sind derzeit deaktiviert: Für die Workflow-Modi ist kein sicherer manueller Runner konfiguriert.',
 				prefs.lang
 			)}
 			{tx('Das vorhandene Deployment meldet', prefs.lang)}
@@ -231,11 +237,11 @@
 								href={data.prefect.uiUrl + '/runs/flow-run/' + run.id}
 								target="_blank"
 								rel="noreferrer"
-								aria-label={tx('Run in Prefect öffnen', prefs.lang)}><ArrowUpRight size={15} /></a
+								aria-label={tx('Run in Cloud Run öffnen', prefs.lang)}><ArrowUpRight size={15} /></a
 							></td
 						></tr
 					>{:else}<tr
-						><td colspan="6" class="empty">{tx('Keine Prefect-Runs verfügbar.', prefs.lang)}</td
+						><td colspan="6" class="empty">{tx('Keine Cloud Run-Runs verfügbar.', prefs.lang)}</td
 						></tr
 					>{/each}</tbody
 			>
@@ -249,7 +255,7 @@
 			<h2>{tx('MediaMarkt-Kandidaten', prefs.lang)}</h2>
 			<p>
 				{tx(
-					'Kandidatenstatus aus mediamarkt.json; importierte Produkte stehen separat in PostgreSQL.',
+					'Kandidatenstatus aus BigQuery; importierte Produkte stehen separat in BigQuery.',
 					prefs.lang
 				)}
 			</p>

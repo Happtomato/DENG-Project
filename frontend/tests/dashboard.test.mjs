@@ -7,6 +7,7 @@ import {
 	priceSeries,
 	unavailableIntervals
 } from '../src/lib/series.ts';
+import { toppreiseSeries } from '../src/lib/toppreise.ts';
 import { dateTime, money } from '../src/lib/format.ts';
 import {
 	availabilityLabel,
@@ -177,6 +178,9 @@ test('product detail preserves offer-specific history and handles missing IDs', 
 	const detail = await get('/api/products/' + id);
 	assert.equal(detail.response.status, 200);
 	assert.equal(detail.body.product.product_id, id);
+	assert.ok('snapshot' in detail.body.toppreise);
+	assert.ok('attempt' in detail.body.toppreise);
+	assert.ok(Array.isArray(detail.body.toppreise.history));
 	assert.ok(detail.body.offers.length >= 1);
 	assert.ok(
 		detail.body.history.every((row) =>
@@ -219,7 +223,7 @@ test('manually mapped Digitec histories are discoverable without false daily pri
 	assert.match(homepage, /historische Händlerangaben/);
 });
 
-test('read-only verification reports valid PostgreSQL observations', async () => {
+test('read-only verification reports valid BigQuery observations', async () => {
 	const result = await get('/api/verify');
 	assert.equal(result.response.status, 200);
 	assert.equal(result.body.ok, true);
@@ -228,7 +232,7 @@ test('read-only verification reports valid PostgreSQL observations', async () =>
 	assert.ok(result.body.observations > 0);
 });
 
-test('capacity charts use PostgreSQL prices and hardware capacities', async () => {
+test('capacity charts use BigQuery prices and hardware capacities', async () => {
 	const response = await fetch(origin + '/analytics');
 	assert.equal(response.status, 200);
 	const html = await response.text();
@@ -270,20 +274,70 @@ test('historical analytics show sourced examples and annualized price-change rat
 	assert.doesNotMatch(html, /Historische Analyse momentan nicht verfügbar/);
 });
 
-test('pipeline page reports Prefect state and no live start controls', async () => {
-	const response = await fetch(origin + '/pipelines');
-	assert.equal(response.status, 200);
-	const html = await response.text();
-	assert.match(html, /fetch-product-prices-daily/);
-	const deployments = await fetch('http://127.0.0.1:4200/api/deployments/filter', {
-		method: 'POST',
-		headers: { 'content-type': 'application/json' },
-		body: JSON.stringify({ limit: 20 })
-	}).then((result) => result.json());
-	const daily = deployments.find((item) => item.name === 'fetch-product-prices-daily');
-	assert.ok(daily);
-	const expected =
-		daily.paused || !daily.schedules.some((schedule) => schedule.active) ? 'Pausiert' : 'Aktiv';
-	assert.ok(html.includes(expected));
-	assert.match(html, /Nicht verfügbar/);
+test(
+	'pipeline page reports Cloud Run state and no live start controls',
+	{ skip: process.env.REVIEW_WITH_CLOUD_STATUS !== 'true' },
+	async () => {
+		const response = await fetch(origin + '/pipelines');
+		assert.equal(response.status, 200);
+		const html = await response.text();
+		assert.match(html, /deng-mediamarkt-daily/);
+		const status = await get('/api/pipeline');
+		assert.equal(status.response.status, 200);
+		const daily = status.body.deployments.find((item) => item.name === 'deng-mediamarkt-daily');
+		assert.ok(daily);
+		const expected =
+			daily.paused || !daily.schedules.some((schedule) => schedule.active) ? 'Pausiert' : 'Aktiv';
+		assert.ok(html.includes(expected));
+		assert.match(html, /Nicht verfügbar/);
+	}
+);
+
+test('Toppreise chart keeps separate series and missing historical points', () => {
+	const points = [
+		{ series_index: 1, observed_at: '2026-11-02T11:00:00Z', value: 15 },
+		{ series_index: 0, observed_at: '2026-11-02T11:00:00Z', value: null },
+		{ series_index: 0, observed_at: '2026-11-01T11:00:00Z', value: 10 }
+	];
+	const series = toppreiseSeries(points);
+	assert.deepEqual(
+		series.map((row) => row.index),
+		[0, 1]
+	);
+	assert.deepEqual(
+		series[0].data.map((point) => point.y),
+		[10, null]
+	);
+	assert.equal(series[1].data[0].y, 15);
+	assert.equal(points[0].series_index, 1);
+});
+
+test('BigQuery JSON details and fractional CHF filters keep their types', async () => {
+	const detail = await get('/api/products/1');
+	assert.equal(detail.response.status, 200);
+	assert.equal(typeof detail.body.details.ram, 'object');
+	assert.equal(detail.body.details.ram.ram_type, 'DDR5');
+	const listing = await get('/api/products?min=0.01&max=500.55');
+	assert.equal(listing.response.status, 200);
+	assert.ok(listing.body.total > 0);
+	assert.ok(
+		listing.body.rows.every(
+			(row) => typeof row.price === 'number' && row.price >= 0.01 && row.price <= 500.55
+		)
+	);
+});
+
+test('default ranking puts the complete active daily selection before historical products', async () => {
+	const result = await get('/api/products?pageSize=72');
+	assert.equal(result.response.status, 200);
+	const flags = result.body.rows.map((row) => row.is_daily_tracked);
+	const active = flags.filter(Boolean).length;
+	assert.equal(active, 19);
+	assert.ok(flags.slice(0, active).every(Boolean));
+	assert.ok(flags.slice(active).every((value) => value === false));
+	const byName = await get('/api/products?sort=name&pageSize=72');
+	assert.deepEqual(
+		byName.body.rows.map((row) => row.product_name),
+		[...byName.body.rows.map((row) => row.product_name)].sort()
+	);
 });

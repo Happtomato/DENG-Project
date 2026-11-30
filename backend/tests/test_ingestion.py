@@ -96,7 +96,9 @@ class DatabaseTests(unittest.TestCase):
 
     def test_schema_repeat_and_empty_verification(self):
         migrate(self.conn)
-        self.assertEqual(self.count('schema_migration'),4)
+        expected = {'initialization.sql'} | {path.name for path in (ROOT / 'data/migrations').glob('*.sql')}
+        applied = {row['name'] for row in self.conn.execute('SELECT name FROM schema_migration')}
+        self.assertEqual(applied, expected)
         result=verification(self.conn)
         self.assertTrue(result['technically_valid'])
         self.assertFalse(result['data_loaded'])

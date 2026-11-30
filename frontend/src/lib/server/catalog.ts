@@ -1,6 +1,4 @@
-import { env } from '$env/dynamic/private';
-import { readFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { query } from './db';
 
 type Candidate = {
 	retailer_sku: string;
@@ -13,18 +11,9 @@ type Candidate = {
 
 export async function catalogSummary() {
 	try {
-		const path = env.CATALOG_PATH || resolve(process.cwd(), '../data/catalog/mediamarkt.json');
-		const data = JSON.parse(await readFile(path, 'utf8')) as {
-			products: Record<string, Partial<Candidate>>;
-		};
-		const items: Candidate[] = Object.values(data.products || {}).map((item) => ({
-			retailer_sku: String(item.retailer_sku || ''),
-			title: item.title || null,
-			category: item.category || null,
-			status: item.status || null,
-			reason: item.reason || null,
-			last_attempt_at: item.last_attempt_at || null
-		}));
+		const items = await query<Candidate>(
+			'SELECT * FROM discovery_catalog ORDER BY category,retailer_sku'
+		);
 		const counts: Record<string, number> = {};
 		const categories: Record<string, number> = {};
 		for (const item of items) {

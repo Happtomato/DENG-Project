@@ -1,3 +1,6 @@
+> Historical local/Midterm material. Current operation is described in
+> [Final architecture](FINAL_CLOUD.md) and [Reviewer setup](REVIEWER_SETUP.md).
+
 # Run, inspect, and verify
 
 Run all commands from the repository root. Docker Desktop must use Linux containers. Mac/ARM64 has been tested; Windows/amd64 still needs an independent check. Create a local `.env` from `.env.example` and keep credentials out of Git. Agree on MediaMarkt usage and volume limits before new live requests. The DISCOVER, INITIAL, and DAILY commands below document supported operation; they do not authorize additional requests.

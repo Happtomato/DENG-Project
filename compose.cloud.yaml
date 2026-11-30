@@ -1,0 +1,49 @@
+name: deng-cloud
+services:
+  prefect:
+    build:
+      context: .
+      dockerfile: backend/cloud/Dockerfile
+    image: deng-cloud:final
+    command: ['prefect', 'server', 'start', '--host', '0.0.0.0']
+    ports: ['127.0.0.1:4200:4200']
+    environment:
+      PREFECT_SERVER_ANALYTICS_ENABLED: 'false'
+    volumes: ['prefect_cloud:/root/.prefect']
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import urllib.request; urllib.request.urlopen('http://localhost:4200/api/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  daily:
+    image: deng-cloud:final
+    command: ['python', '-m', 'backend.cloud.verify_warehouse', '--config', '/run/deng/pipeline-config.json']
+    environment:
+      PREFECT_API_URL: http://prefect:4200/api
+      GOOGLE_APPLICATION_CREDENTIALS: /run/deng/adc.json
+      GOOGLE_CLOUD_QUOTA_PROJECT: deng-pc-components
+    volumes:
+      - ./infra/pipeline-config.json:/run/deng/pipeline-config.json:ro
+      - ${GOOGLE_REVIEW_CREDENTIALS_FILE:-./work/reviewer-cloud.json}:/run/deng/adc.json:ro
+    depends_on:
+      prefect:
+        condition: service_healthy
+    restart: unless-stopped
+  local_source:
+    image: deng-cloud:final
+    profiles: ['local-source']
+    command: ['python', '-m', 'backend.cloud.daily', '--config', '/run/deng/pipeline-config.json', '--serve-source']
+    environment:
+      PREFECT_API_URL: http://prefect:4200/api
+      GOOGLE_APPLICATION_CREDENTIALS: /run/deng/adc.json
+      GOOGLE_CLOUD_QUOTA_PROJECT: deng-pc-components
+    volumes:
+      - ./infra/pipeline-config.json:/run/deng/pipeline-config.json:ro
+      - ${GOOGLE_ADC_FILE:?Set GOOGLE_ADC_FILE}:/run/deng/adc.json:ro
+    depends_on:
+      prefect:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  prefect_cloud:

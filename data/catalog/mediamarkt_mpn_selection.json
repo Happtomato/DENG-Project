@@ -1,0 +1,167 @@
+{
+  "source": "mediamarkt",
+  "as_of": "2026-11-17",
+  "products": [
+    {
+      "category": "gpu",
+      "brand": "ASUS",
+      "mpn": "90YV0M81-M0NA00",
+      "sku": "2277758",
+      "product_url": "https://www.mediamarkt.ch/de/product/_asus-rog-strix-geforce-rtx-5070-12gb-gddr7-nvidia-grafikkarte-2277758.html"
+    },
+    {
+      "category": "gpu",
+      "brand": "MSI",
+      "mpn": "V532-004R",
+      "sku": "2277995",
+      "product_url": "https://www.mediamarkt.ch/de/product/_msi-geforce-rtx-5070-12g-ventus-2x-oc-white-nvidia-grafikkarte-2277995.html"
+    },
+    {
+      "category": "ram",
+      "brand": "CORSAIR",
+      "mpn": "CMK64GX5M2B6000Z30",
+      "sku": "2230728",
+      "product_url": "https://www.mediamarkt.ch/de/product/_corsair-vengeance-ddr5-2230728.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "KINGSTON",
+      "mpn": "SKC3000D/2048G",
+      "sku": "2217496",
+      "product_url": "https://www.mediamarkt.ch/de/product/_kingston-kc3000d-festplatte-2-tb-ssd-m2-via-nvme-intern-2217496.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "KINGSTON",
+      "mpn": "SNV3S/4000G",
+      "sku": "2277051",
+      "product_url": "https://www.mediamarkt.ch/de/product/_kingston-nv3-festplatte-4-tb-ssd-m2-via-nvme-intern-2277051.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P1T0BW",
+      "sku": "2155505",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-nvme-m-2-ssd-2155505.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P1T0CW",
+      "sku": "2179288",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-mit-kühlkörper-pcie-4-0-nvme-m-2-ssd-2179288.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P2T0BW",
+      "sku": "2155504",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-nvme-m-2-ssd-2155504.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P2T0CW",
+      "sku": "2179289",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-mit-kühlkörper-pcie-4-0-nvme-m-2-ssd-2179289.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P4T0BW",
+      "sku": "2207540",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-nvme-m-2-ssd-2207540.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9P4T0CW",
+      "sku": "2207541",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-pro-mit-kühlkörper-pcie-4-0-nvme-m-2-ssd-2207541.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9S1T0BW",
+      "sku": "2274592",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-evo-plus-festplatte-1-tb-ssd-m2-via-nvme-intern-2274592.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9S2T0BW",
+      "sku": "2274590",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-evo-plus-festplatte-2-tb-ssd-m2-via-nvme-intern-2274590.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-V9S4T0BW",
+      "sku": "2274591",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-990-evo-plus-festplatte-4-tb-ssd-m2-via-nvme-intern-2274591.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-VAP1T0CW",
+      "sku": "2277150",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-9100-pro-mit-kuhlkorper-festplatte-1-tb-ssd-m2-via-nvme-intern-2277150.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "SAMSUNG",
+      "mpn": "MZ-VAP4T0BW",
+      "sku": "2277148",
+      "product_url": "https://www.mediamarkt.ch/de/product/_samsung-9100-pro-festplatte-4-tb-ssd-m2-via-nvme-intern-2277148.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBB9G0010BNC-WRSN",
+      "sku": "2155531",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850x-nvme-ssd-ohne-kühlkörper-2155531.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBB9G0020BNC-WRSN",
+      "sku": "2155530",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850x-nvme-ssd-ohne-kühlkörper-2155530.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBB9H0020BNC-WRSN",
+      "sku": "2155520",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850x-nvme-ssd-mit-kühlkörper-2155520.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBBYV0010BNC-WRSN",
+      "sku": "2199070",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850p-nvme-ssd-für-ps5-konsolen-mit-kühlkörper-2199070.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBBYV0020BNC-WRSN",
+      "sku": "2199071",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850p-nvme-ssd-für-ps5-konsolen-mit-kühlkörper-2199071.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBBYV0040BNC-WRSN",
+      "sku": "2199072",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wd-black-sn850p-nvme-ssd-für-ps5-konsolen-mit-kühlkörper-2199072.html"
+    },
+    {
+      "category": "ssd",
+      "brand": "WESTERN DIGITAL",
+      "mpn": "WDBELG5000ABK-WRSN",
+      "sku": "2290495",
+      "product_url": "https://www.mediamarkt.ch/de/product/_western-digital-wdblack-sn7100-festplatte-500-gb-ssd-m2-via-nvme-intern-2290495.html"
+    }
+  ]
+}

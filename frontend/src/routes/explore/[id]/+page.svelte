@@ -5,6 +5,7 @@
 	import { usePreferences } from '$lib/preferences.svelte';
 	import { ArrowLeft, CircleDot, ExternalLink, Hash, Layers3 } from '@lucide/svelte';
 	import PriceChart from '$lib/PriceChart.svelte';
+	import ToppreisePanel from '$lib/ToppreisePanel.svelte';
 	import { dateTime, money } from '$lib/format';
 	let { data }: { data: PageData } = $props();
 	const prefs = usePreferences();
@@ -47,17 +48,21 @@
 </script>
 
 <svelte:head><title>{project.name}</title></svelte:head>
-<a class="back-link" href="/explore"
-	><ArrowLeft size={14} /> {tx('Zurück zum Explorer', prefs.lang)}</a
->
+<a class="back-link" href="/explore">
+	<ArrowLeft size={14} />
+	{tx('Zurück zum Explorer', prefs.lang)}
+</a>
 <div class="detail-heading">
 	<div>
 		<p class="eyebrow">{tx('Produkt', prefs.lang).toUpperCase()} / #{detail.product.product_id}</p>
 		<div class="title-line">
-			<span class="category {detail.product.category}">{detail.product.category.toUpperCase()}</span
-			><span class="brand-name">{detail.product.brand}</span>{#if detail.chartHistory.length}<span
-					class="history-tag">{tx('Digitec-Verlauf', prefs.lang)}</span
-				>{/if}
+			<span class="category {detail.product.category}">
+				{detail.product.category.toUpperCase()}
+			</span><span class="brand-name">
+				{detail.product.brand}
+			</span>{#if detail.chartHistory.length}<span class="history-tag">
+					{tx('Digitec-Verlauf', prefs.lang)}
+				</span>{/if}
 		</div>
 		<h1>{detail.product.product_name}</h1>
 		<p>
@@ -68,22 +73,24 @@
 </div>
 <div class="detail-metrics">
 	<div class="panel">
-		<span>{tx('AKTUELLER PREIS', prefs.lang)}</span><strong
-			>{money(detail.product.price, prefs.lang)}</strong
-		><small>{detail.product.retailer || tx('Kein Angebot', prefs.lang)}</small>
+		<span>{tx('AKTUELLER PREIS', prefs.lang)}</span><strong>
+			{money(detail.product.price, prefs.lang)}
+		</strong><small>{detail.product.retailer || tx('Kein Angebot', prefs.lang)}</small>
 	</div>
 	<div class="panel">
-		<span>{tx('TIEFSTER PREIS', prefs.lang)}</span><strong>{money(detail.min, prefs.lang)}</strong
-		><small>{tx('Beobachtetes Minimum', prefs.lang)}</small>
+		<span>{tx('TIEFSTER PREIS', prefs.lang)}</span><strong>
+			{money(detail.min, prefs.lang)}
+		</strong><small>{tx('Beobachtetes Minimum', prefs.lang)}</small>
 	</div>
 	<div class="panel">
-		<span>{tx('HÖCHSTER PREIS', prefs.lang)}</span><strong>{money(detail.max, prefs.lang)}</strong
-		><small>{tx('Beobachtetes Maximum', prefs.lang)}</small>
+		<span>{tx('HÖCHSTER PREIS', prefs.lang)}</span><strong>
+			{money(detail.max, prefs.lang)}
+		</strong><small>{tx('Beobachtetes Maximum', prefs.lang)}</small>
 	</div>
 	<div class="panel">
-		<span>{tx('BEOBACHTUNGEN', prefs.lang)}</span><strong>{detail.history.length}</strong><small
-			>{tx('Alle Händlerangebote', prefs.lang)}</small
-		>
+		<span>{tx('BEOBACHTUNGEN', prefs.lang)}</span><strong>{detail.history.length}</strong><small>
+			{tx('Alle Händlerangebote', prefs.lang)}
+		</small>
 	</div>
 </div>
 <div class="detail-grid">
@@ -98,15 +105,15 @@
 				</p>
 				<h2>{tx('Preisverlauf', prefs.lang)}</h2>
 			</div>
-			<span class="chart-count"
-				><CircleDot size={13} />
+			<span class="chart-count">
+				<CircleDot size={13} />
 				{detail.history.length}
 				{tx(
 					detail.history.length === 1 ? 'Messpunkt' : 'Messpunkte',
 					prefs.lang
 				).toUpperCase()}{#if detail.chartHistory.length}
-					· {detail.chartHistory.length} {tx('Preiswechsel', prefs.lang).toUpperCase()}{/if}</span
-			>
+					· {detail.chartHistory.length} {tx('Preiswechsel', prefs.lang).toUpperCase()}{/if}
+			</span>
 		</div>
 		<div class="chart-inner">
 			<PriceChart history={detail.history} chartHistory={detail.chartHistory} />
@@ -129,11 +136,9 @@
 				</div>{/if}{#if detail.product.ean}<div>
 					<span>EAN</span><strong class="mono">{detail.product.ean}</strong>
 				</div>{/if}{#each specs as [key, value] (key)}<div>
-					<span>{tx(labels[key] || key.replaceAll('_', ' '), prefs.lang)}</span><strong
-						>{typeof value === 'boolean'
-							? tx(value ? 'Ja' : 'Nein', prefs.lang)
-							: String(value)}</strong
-					>
+					<span>{tx(labels[key] || key.replaceAll('_', ' '), prefs.lang)}</span><strong>
+						{typeof value === 'boolean' ? tx(value ? 'Ja' : 'Nein', prefs.lang) : String(value)}
+					</strong>
 				</div>{/each}
 		</div>
 	</section>
@@ -145,17 +150,17 @@
 			<h2>{tx('Händlerangebote', prefs.lang)}</h2>
 			<p>{tx('Jedes Angebot hat eine eigene Preisreihe.', prefs.lang)}</p>
 		</div>
-		<span class="section-kicker"
-			>{detail.offers.length}
-			{tx(detail.offers.length === 1 ? 'Angebot' : 'Angebote', prefs.lang).toUpperCase()}</span
-		>
+		<span class="section-kicker">
+			{detail.offers.length}
+			{tx(detail.offers.length === 1 ? 'Angebot' : 'Angebote', prefs.lang).toUpperCase()}
+		</span>
 	</div>
 	<div class="offer-list">
 		{#each detail.offers as offer (offer.retailer_product_id)}<div class="offer-row">
 				<div class="offer-icon"><Hash size={18} /></div>
 				<div class="offer-main">
-					<strong>{offer.retailer}</strong><small
-						>SKU {offer.retailer_sku} · {!offer.is_active
+					<strong>{offer.retailer}</strong><small>
+						SKU {offer.retailer_sku} · {!offer.is_active
 							? tx('Nicht täglich beobachtet', prefs.lang) +
 								': ' +
 								(offer.tracking_reason?.startsWith('No verified manufacturer MPN on product page')
@@ -168,13 +173,13 @@
 								? tx('Nur historischer Preisverlauf (manuell zugeordnet)', prefs.lang)
 								: offer.availability
 									? availabilityLabel(offer.availability, prefs.lang)
-									: tx('Verfügbarkeit unbekannt', prefs.lang)}</small
-					>
+									: tx('Verfügbarkeit unbekannt', prefs.lang)}
+					</small>
 				</div>
 				<div class="offer-price">
-					<strong>{money(offer.price, prefs.lang)}</strong><small
-						>{dateTime(offer.collected_at, prefs.lang)}</small
-					>
+					<strong>{money(offer.price, prefs.lang)}</strong><small>
+						{dateTime(offer.collected_at, prefs.lang)}
+					</small>
 				</div>
 				{#if offer.product_url}<a
 						class="offer-link"
@@ -182,13 +187,15 @@
 						target="_blank"
 						rel="noreferrer"
 						aria-label={tx('Original-Produktseite öffnen', prefs.lang)}
-						><ExternalLink size={16} /></a
-					>{/if}
+					>
+						<ExternalLink size={16} />
+					</a>{/if}
 			</div>{:else}<div class="empty">
 				{tx('Noch kein Händlerangebot vorhanden.', prefs.lang)}
 			</div>{/each}
 	</div>
 </section>
+<ToppreisePanel data={detail.toppreise} mpn={detail.product.mpn} />
 <section class="panel observations-panel">
 	<div class="panel-head">
 		<div>
@@ -199,23 +206,24 @@
 	</div>
 	<div class="table-wrap">
 		<table class="data-table">
-			<thead
-				><tr
-					><th>{tx('ZEITPUNKT', prefs.lang)}</th><th>{tx('HÄNDLER', prefs.lang)}</th><th
-						>{tx('VERFÜGBARKEIT', prefs.lang)}</th
-					><th>CHF</th></tr
-				></thead
-			><tbody
-				>{#each [...detail.history].reverse() as row (row.retailer_product_id + row.collected_at)}<tr
-						><td class="mono">{dateTime(row.collected_at, prefs.lang)}</td><td>{row.retailer}</td
-						><td class="muted"
-							>{row.availability ? availabilityLabel(row.availability, prefs.lang) : '—'}</td
-						><td class="price">{money(row.price, prefs.lang)}</td></tr
-					>{:else}<tr
-						><td colspan="4" class="empty">{tx('Noch keine Preisbeobachtungen.', prefs.lang)}</td
-						></tr
-					>{/each}</tbody
-			>
+			<thead>
+				<tr>
+					<th>{tx('ZEITPUNKT', prefs.lang)}</th><th>{tx('HÄNDLER', prefs.lang)}</th><th>
+						{tx('VERFÜGBARKEIT', prefs.lang)}
+					</th><th>CHF</th>
+				</tr>
+			</thead><tbody>
+				{#each [...detail.history].reverse() as row (row.retailer_product_id + row.collected_at)}<tr
+					>
+						<td class="mono">{dateTime(row.collected_at, prefs.lang)}</td><td>{row.retailer}</td><td
+							class="muted"
+						>
+							{row.availability ? availabilityLabel(row.availability, prefs.lang) : '—'}
+						</td><td class="price">{money(row.price, prefs.lang)}</td>
+					</tr>{:else}<tr>
+						<td colspan="4" class="empty">{tx('Noch keine Preisbeobachtungen.', prefs.lang)}</td>
+					</tr>{/each}
+			</tbody>
 		</table>
 	</div>
 </section>

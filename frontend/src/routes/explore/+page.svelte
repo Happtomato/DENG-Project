@@ -15,7 +15,7 @@
 	let digitecHistory = $state(false);
 	let min = $state('');
 	let max = $state('');
-	let sort = $state('recent');
+	let sort = $state('tracked');
 	let pageSize = $state('18');
 	let loading = $state(false);
 	function applyFilter(event: Event) {
@@ -42,7 +42,7 @@
 		if (data.filters.digitec_history) p.set('history', 'digitec');
 		if (data.filters.min != null) p.set('min', String(data.filters.min));
 		if (data.filters.max != null) p.set('max', String(data.filters.max));
-		if (data.filters.sort !== 'recent') p.set('sort', data.filters.sort);
+		if (data.filters.sort !== 'tracked') p.set('sort', data.filters.sort);
 		if (data.filters.pageSize !== 18) p.set('pageSize', String(data.filters.pageSize));
 		if (view === 'list') p.set('view', 'list');
 		p.set('page', String(n));
@@ -168,13 +168,13 @@
 		<div class="control-field">
 			<label for="sort">{tx('Sortierung', prefs.lang)}</label>
 			<select id="sort" name="sort" form="explore-filters" bind:value={sort} onchange={applyFilter}
-				><option value="recent">{tx('Zuletzt beobachtet', prefs.lang)}</option><option
-					value="price_asc">{tx('Preis aufsteigend', prefs.lang)}</option
-				><option value="price_desc">{tx('Preis absteigend', prefs.lang)}</option><option
-					value="points_desc">{tx('Meiste Preispunkte', prefs.lang)}</option
-				><option value="points_asc">{tx('Wenigste Preispunkte', prefs.lang)}</option><option
-					value="name">{tx('Name A–Z', prefs.lang)}</option
-				></select
+				><option value="tracked">{tx('Täglich erfasst zuerst', prefs.lang)}</option><option
+					value="recent">{tx('Zuletzt beobachtet', prefs.lang)}</option
+				><option value="price_asc">{tx('Preis aufsteigend', prefs.lang)}</option><option
+					value="price_desc">{tx('Preis absteigend', prefs.lang)}</option
+				><option value="points_desc">{tx('Meiste Preispunkte', prefs.lang)}</option><option
+					value="points_asc">{tx('Wenigste Preispunkte', prefs.lang)}</option
+				><option value="name">{tx('Name A–Z', prefs.lang)}</option></select
 			>
 		</div>
 		<div class="control-field">

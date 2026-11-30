@@ -12,4 +12,20 @@ This folder holds both the database definition and source evidence. Keep the dat
 | `queries/` | Read-only SQL for reviewer verification and catalog statistics | Keep. |
 | `seed/` | Checked Parquet snapshot for an empty database | Keep at least one complete bundle with its manifest. It is not a live source or a replacement for Raw evidence. |
 
-`initialization.sql` defines the initial schema. The latest `seed/2026-10-25-081750-415685/` bundle contains 215 products, 229 offers, and 424 own price observations and was tested by restoring it into an isolated schema. The older `seed/midterm-2026-10-25/` directory contains a 26-product snapshot with 79 observations; its name is newer than the data inside. `db_init` chooses the newest bundle by manifest time but only imports into an empty schema. Never delete the Docker PostgreSQL volume to tidy this directory.
+`initialization.sql` defines the initial schema. The latest `seed/2026-10-25-082049-171312/` bundle contains 215 products, 229 offers, and 424 own price observations and was tested by restoring it into an isolated schema.  `db_init` chooses the newest bundle by manifest time but only imports into an empty schema. Never delete the Docker PostgreSQL volume to tidy this directory.
+
+
+## Post-Midterm cleanup
+
+The Midterm fixtures, source JSON/HTML through October, migrations, seed bundles,
+manual Digitec sources and assessment evidence remain in the repository.
+530 superseded November MediaMarkt JSON/HTML captures (571,871,427 bytes) were
+removed locally only after verifying their SHA-256 values against the private
+GCS archive manifest and checking archived object sizes. A local recovery tarball
+also remains under ignored `work/cleanup/`. Tests and the current BigQuery
+frontend do not need these duplicated November files.
+
+The archive manifest is
+`gs://deng-pc-components-deng-raw/migration/20261130_120000/manifest.json`.
+Use the restore command in `docs/REVIEWER_SETUP.md` if inspecting those original
+captures is required. Current daily captures are stored directly in GCS.

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "project": "deng-pc-components",
+  "warehouse_dataset": "deng_snapshot_20261130_120000",
+  "backend_tests": 104,
+  "frontend_integration_tests": 17,
+  "cloud_failure_tests": 2,
+  "failed_tests": 0,
+  "migrated_tables": 17,
+  "archived_files": 1407,
+  "products": 223,
+  "offers": 240,
+  "price_observations_after_daily": 454,
+  "historical_change_points": 3752,
+  "fixed_daily_mediamarkt_selection": 23,
+  "successful_current_captures": 19,
+  "failed_current_source_urls": [
+    "2179289",
+    "2199070",
+    "2199071",
+    "2277150"
+  ],
+  "replay_count_unchanged": true,
+  "invalid_prices": 0,
+  "duplicate_observations": 0,
+  "production_frontend_works_without_postgresql": true,
+  "review_auth_unauthenticated_status": 401,
+  "next_scheduled_run": "2026-12-01T03:00:00+01:00"
+}

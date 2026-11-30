@@ -1,0 +1,12 @@
+services:
+  frontend:
+    build: .
+    env_file: .env.local
+    environment:
+      ORIGIN: http://localhost:3000
+      PREFECT_API_URL: http://host.docker.internal:4200/api
+      GOOGLE_APPLICATION_CREDENTIALS: /var/run/google/reviewer.json
+    ports: ['127.0.0.1:3000:3000']
+    volumes:
+      - ${GOOGLE_REVIEW_CREDENTIALS_FILE:-../work/reviewer-cloud.json}:/var/run/google/reviewer.json:ro
+    restart: unless-stopped
