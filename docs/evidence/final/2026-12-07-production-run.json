@@ -1,0 +1,37 @@
+{
+  "day": "2026-12-07",
+  "captures": 19,
+  "source_errors": [],
+  "cloud_run": {
+    "name": "projects/deng-pc-components/locations/europe-west1/jobs/deng-mediamarkt-daily/executions/deng-mediamarkt-daily-pm7rg",
+    "createTime": "2026-12-07T10:35:38.566634Z",
+    "completionTime": "2026-12-07T10:36:50.506658Z",
+    "succeededCount": 1,
+    "conditions": [
+      {
+        "type": "Started",
+        "state": "CONDITION_SUCCEEDED",
+        "message": "Started deployed execution in 23.7s.",
+        "lastTransitionTime": "2026-12-07T10:36:03.071026Z"
+      },
+      {
+        "type": "Completed",
+        "state": "CONDITION_SUCCEEDED",
+        "message": "Execution completed successfully in 1m9.34s.",
+        "lastTransitionTime": "2026-12-07T10:36:50.506658Z"
+      },
+      {
+        "type": "ContainerReady",
+        "state": "CONDITION_SUCCEEDED",
+        "message": "Imported container image.",
+        "lastTransitionTime": "2026-12-07T10:35:39.283132Z"
+      },
+      {
+        "type": "ResourcesAvailable",
+        "state": "CONDITION_SUCCEEDED",
+        "message": "Provisioned imported containers.",
+        "lastTransitionTime": "2026-12-07T10:35:39.370136Z"
+      }
+    ]
+  }
+}

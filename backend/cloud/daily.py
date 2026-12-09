@@ -213,6 +213,8 @@ def local_source(config_path):
 
 
 def read_config(config_path=None):
+    if isinstance(config_path, dict):
+        return dict(config_path)
     if config_path:
         return json.loads(Path(config_path).read_text())
     return json.loads(os.environ['DENG_PIPELINE_CONFIG'])
@@ -253,12 +255,12 @@ def main():
         local_source(args.config)
     elif args.serve_source:
         local_source.serve(name='mediamarkt-local-source', parameters={'config_path': args.config},
-                           schedule=Cron('0 3 * * *', timezone='Europe/Zurich'), limit=1, pause_on_shutdown=True)
+                           schedule=Cron('0 17 * * *', timezone='Europe/Zurich'), limit=1, pause_on_shutdown=True)
     elif args.probe_source:
         probe_source(read_config(args.config))
     elif args.serve:
         daily.serve(name='mediamarkt-bigquery-daily', parameters={'config_path': args.config},
-                    schedule=Cron('0 3 * * *', timezone='Europe/Zurich'), limit=1, pause_on_shutdown=True)
+                    schedule=Cron('0 17 * * *', timezone='Europe/Zurich'), limit=1, pause_on_shutdown=True)
     else:
         daily(args.config, replay_day=args.replay_day)
 

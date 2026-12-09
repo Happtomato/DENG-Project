@@ -44,8 +44,8 @@ const en: Record<string, string> = {
 	'Preisverlauf im Fokus': 'Featured price history',
 	'Die Preisgeschichte wächst mit jeder echten Beobachtung.':
 		'The price history grows with every real observation.',
-	'MediaMarkt-Erfassung lokal um 03:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 03:10 Uhr.':
-		'MediaMarkt collection runs locally at 03:00. Cloud processing follows, with an additional schedule at 03:10.',
+	'MediaMarkt-Erfassung lokal um 17:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 17:10 Uhr.':
+		'MediaMarkt collection runs locally at 17:00. Cloud processing follows, with an additional schedule at 17:10.',
 	'Täglich erfasst zuerst': 'Daily tracked first',
 	'Zuletzt beobachtet': 'Recently observed',
 	'Neueste echte Preismessungen aus BigQuery.': 'Latest real price observations from BigQuery.',
@@ -276,7 +276,7 @@ const en: Record<string, string> = {
 	'Letzte Preismessungen': 'Latest price measurements',
 	'Quality gates': 'Quality checks',
 	'Cloud Run server': 'Cloud Run server',
-	'Daily schedule · 03:00': 'Daily schedule · 03:00',
+	'Daily schedule · 17:00': 'Daily schedule · 17:00',
 	Deployment: 'Deployment',
 	Schedule: 'Schedule',
 	Zeitzone: 'Time zone',

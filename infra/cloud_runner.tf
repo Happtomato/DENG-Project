@@ -135,7 +135,7 @@ resource "google_cloud_scheduler_job" "daily" {
   project          = var.project_id
   region           = var.runner_region
   name             = "deng-mediamarkt-0300"
-  schedule         = "10 3 * * *"
+  schedule         = "10 17 * * *"
   paused           = var.cloud_schedule_paused
   time_zone        = "Europe/Zurich"
   attempt_deadline = "60s"

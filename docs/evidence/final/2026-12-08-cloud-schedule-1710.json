@@ -1,0 +1,8 @@
+{
+  "name": "projects/deng-pc-components/locations/europe-west1/jobs/deng-mediamarkt-0300",
+  "state": "ENABLED",
+  "schedule": "10 17 * * *",
+  "timeZone": "Europe/Zurich",
+  "scheduleTime": "2026-12-08T16:10:00Z",
+  "lastAttemptTime": "2026-12-08T02:10:06.501018Z"
+}

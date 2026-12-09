@@ -29,6 +29,7 @@ status:
 	docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m backend.cloud.status
 
 verify:
+	docker compose -f compose.cloud.yaml build daily
 	docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m backend.cloud.verify_warehouse --config /run/deng/pipeline-config.json
 
 check:
@@ -36,11 +37,11 @@ check:
 	npm --prefix frontend run check
 	npm --prefix frontend run lint
 
-test:
+test: review-restore
 	docker compose build pipeline
 	docker compose up -d postgres db_init
 	docker compose run --rm --no-deps pipeline python -m unittest discover -s backend/tests -q
-	DASHBOARD_TEST_URL=http://127.0.0.1:3000 npm --prefix frontend run test:integration
+	docker compose -f frontend/compose.review.yaml --profile checks run --rm --build frontend_checks
 
 seed-export:
 	docker compose run --rm --no-deps pipeline python -m backend.flow seed-export
@@ -67,4 +68,28 @@ review-up:
 
 .PHONY: local-source-up
 local-source-up:
+	docker compose -f compose.cloud.yaml build local_source
 	docker compose -f compose.cloud.yaml --profile local-source up -d local_source
+
+# Final reproduction uses the supplied review identity, with production read-only.
+.PHONY: review-pipeline review-live review-tests review-restore
+review-pipeline:
+	docker compose -f compose.cloud.yaml build daily
+	docker compose -f compose.cloud.yaml up -d prefect
+	docker compose -f compose.cloud.yaml run --rm daily python -m backend.cloud.review_pipeline --config /run/deng/pipeline-config.json
+
+# Explicit live source test, isolated from production. Set DAY to today's Zurich date.
+review-live:
+	test -n "$(DAY)" || (echo "Set DAY=YYYY-MM-DD to today's Europe/Zurich date"; exit 1)
+	docker compose -f compose.cloud.yaml build daily
+	docker compose -f compose.cloud.yaml up -d prefect
+	docker compose -f compose.cloud.yaml run --rm daily python -m backend.cloud.review_pipeline --config /run/deng/pipeline-config.json --live --day $(DAY)
+
+review-tests:
+	docker compose -f compose.cloud.yaml build daily
+	docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m unittest discover -s backend/cloud/tests -v
+	docker compose -f frontend/compose.review.yaml --profile checks run --rm --build frontend_checks
+
+review-restore:
+	docker compose -f compose.cloud.yaml build daily
+	docker compose -f compose.cloud.yaml run --rm --no-deps -v "$(CURDIR)/data:/workspace/data" daily python -m backend.cloud.restore_archive --sources-only --manifest gs://deng-pc-components-deng-raw/migration/20261130_120000/manifest.json

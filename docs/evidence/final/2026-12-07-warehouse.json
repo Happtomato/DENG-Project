@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "products": 223,
+    "offers": 240,
+    "observations": 473,
+    "historical_points": 3752,
+    "tracked_mediamarkt": 19,
+    "retired_mediamarkt": 4,
+    "latest_tracked_capture": "2026-12-07 10:35:37.175694+00:00",
+    "invalid_prices": 0,
+    "duplicates": 0,
+    "orphan_observations": 0
+  },
+  "sql_job": "79272afb-d7f0-4b93-ab8e-26c33eb4410e",
+  "production_write_denied": true
+}

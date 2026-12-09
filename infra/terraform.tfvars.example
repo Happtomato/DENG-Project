@@ -1,5 +1,5 @@
-project_id = "your-gcp-project-id"
-raw_bucket = "your-globally-unique-deng-raw-bucket"
+project_id = "deng-pc-components"
+raw_bucket = "deng-pc-components-deng-raw"
 dataset_id = "deng_prices"
 
 # Build/publish your own image, or use the team image with Artifact Registry access.

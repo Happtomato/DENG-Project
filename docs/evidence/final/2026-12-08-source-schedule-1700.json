@@ -1,0 +1,24 @@
+{
+  "id": "f34a72e7-6861-402e-bddf-2f57ce9a6b6e",
+  "name": "mediamarkt-local-source",
+  "paused": false,
+  "status": "READY",
+  "schedules": [
+    {
+      "id": "697dcadb-ea38-442d-be26-222a65bfa578",
+      "created": "2026-12-08T15:05:30.189929Z",
+      "updated": "2026-12-08T15:05:30.189940Z",
+      "deployment_id": "f34a72e7-6861-402e-bddf-2f57ce9a6b6e",
+      "schedule": {
+        "cron": "0 17 * * *",
+        "timezone": "Europe/Zurich",
+        "day_or": true
+      },
+      "active": true,
+      "max_scheduled_runs": null,
+      "parameters": {},
+      "slug": null
+    }
+  ],
+  "last_polled": "2026-12-08T15:05:39.261394Z"
+}

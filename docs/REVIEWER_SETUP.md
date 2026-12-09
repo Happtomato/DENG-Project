@@ -1,192 +1,227 @@
 # Reviewer setup, execution and verification
 
-## Tested architecture and access
+## What is assessed
 
-Frontend server → BigQuery warehouse `deng-pc-components.deng_snapshot_20261130_120000`.
-The frontend lists all imported sources and their historical observations.
-The daily selection is separate: 19 active MediaMarkt offers. Four retired
-URLs remain in the tracking table for historical evidence.
-GCS stores original source files and new captures. PostgreSQL is the retained
-local backup and optional local test environment.
+Production: automatically collected MediaMarkt HTML -> private GCS -> Cloud Run
+validation/transformation -> BigQuery -> local frontend. The cloud project is
+`deng-pc-components`, warehouse `deng_snapshot_20261130_120000` (EU).
+The fixed daily selection has 19 active offers (2 GPU, 1 RAM, 16 SSD) and 4 retired
+listings. The collection host must remain running and awake at 17:00 Zurich.
+The instructor permits automated ingestion/orchestration in local Docker; manually
+placing downloaded files in a folder is not the production ingestion path.
 
-The instructor clarified that automatic collection and orchestration can run
-in local Docker, including intermediate downloads before GCS upload. The
-production collector retrieves MediaMarkt pages automatically and does not
-depend on a person downloading and placing files in a folder beforehand.
-Cloud storage, transformation and BigQuery checks still apply as documented.
+There are two review modes:
 
-## Dedicated reviewer cloud identity
+| Mode | Reads | Writes | Retailer requests |
+| --- | --- | --- | --- |
+| Frontend / warehouse verification | Production BigQuery, archive/status | None | None |
+| Pipeline reproduction | Archived original GCS day; production reference dimensions | Dedicated `deng_review_hs26` dataset and `deng-pc-components-deng-review` bucket only | None by default; explicit `review-live` opts in |
 
-The website has no login. Its server uses the separate service account
-`deng-reviewer-hs26@deng-pc-components.iam.gserviceaccount.com` to read cloud data.
-The team supplies its dedicated key through a private channel. This key belongs
-to the temporary reviewer identity and does not contain a team member's personal
-ADC credentials. Keep it out of Git and never send it to the browser.
+Both modes use the separate `deng-reviewer-hs26` service account. The team sends
+its key privately. It contains no team member's personal credentials, stays in
+ignored `work/` and is mounted read-only. Its production permissions are read-only;
+only the isolated review resources are writable. IAM access expires at 00:00
+Europe/Zurich on 1 January 2027. No website login or personal Google sign-in is needed.
 
-The identity can run BigQuery queries, read the project warehouse and GCS archive,
-and view the Cloud Run/Scheduler status. It cannot change production data,
-create cloud resources or start the collection jobs. Its IAM access expires after
-31 December 2026, at 00:00 Europe/Zurich on 1 January 2027. The date matches the
-course's final peer-review deadline. Owner-only source collection continues to
-use the team's private credentials and the existing runtime identity.
+## 1. Clean checkout and setup
 
-## Clean checkout and frontend
-
-Prerequisites: Git and Docker Compose. Node 24/npm is needed only when running
-frontend checks outside Docker. Use the assessed release tag or commit.
+Prerequisites: Git, Docker Engine/Desktop with Compose v2, Make and internet access.
+Use a POSIX shell on Linux/macOS or WSL. Host Python and Node are optional; all
+commands below use containers. Docker must have capacity to build the Python and
+Node images, and enough disk space for images plus the archived raw files if the
+optional full backend regression suite is run. The raw archive was approximately
+572 MB for the removed post-Midterm captures alone; reserve several GB overall.
 
 ```sh
 git clone https://github.com/Happtomato/DENG-Project.git
 cd DENG-Project
+# Check out the exact assessed commit/tag supplied with the hand-in if needed.
 cp .env.example .env
 cp infra/pipeline-config.example.json infra/pipeline-config.json
 cp frontend/.env.example frontend/.env.local
 mkdir -p work
-# Place the separately supplied reviewer cloud JSON at:
-# work/reviewer-cloud.json
+# Save the privately supplied reviewer cloud JSON at work/reviewer-cloud.json.
 chmod 600 work/reviewer-cloud.json
 make review-up
 ```
 
-Open http://localhost:3000. The server mounts the key read-only. No personal
-Google sign-in or browser login is required. Use `GOOGLE_REVIEW_CREDENTIALS_FILE`
-with an absolute path if the dedicated key is stored elsewhere.
+Open <http://localhost:3000>. Products, details, histories, analytics and `/report`
+must load without a website login. The default product ordering puts all 19 active
+daily offers before historical inventory. A missing/expired key is a configuration
+failure, not an empty warehouse. To use a key elsewhere, export
+`GOOGLE_REVIEW_CREDENTIALS_FILE=/absolute/path/to/reviewer-cloud.json`.
 
-For Node development, run `npm ci` from `frontend/`, set
-`GOOGLE_APPLICATION_CREDENTIALS` to the absolute reviewer-key path, then run
-`npm run dev`. Product lists, details, histories and analytics must load.
-A missing or expired cloud key is a configuration/credential failure and must
-not be interpreted as an empty warehouse.
+Port 3000 is the default frontend port; set `FRONTEND_PORT=3001` if it is occupied.
+The local Prefect UI uses port 4200 (`PREFECT_PORT` can change the host port).
+Do not start the legacy root `frontend` service: it belongs to the Midterm stack.
 
-## Read-only verification and tests
-
-```sh
-# Build the cloud runtime, but do not start its scheduler for a read-only review.
-docker compose -f compose.cloud.yaml build
-# No retailer HTTP requests in this warehouse check.
-docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m backend.cloud.verify_warehouse --config /run/deng/pipeline-config.json
-# Failure regression checks use mocked cloud/source calls.
-docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m unittest discover -s backend/cloud/tests -v
-# Type check, lint and production frontend compilation.
-cd frontend
-npm run check
-npm run lint
-npm run build
-# Existing frontend tests; the app must be running at the URL below.
-DASHBOARD_TEST_URL=http://127.0.0.1:3000 npm run test:integration
-cd ..
-```
-
-At migration, the snapshot contained 223 products, 240 offers, 435 observed
-prices and 3,752 historical change points. Daily captures may increase price
-counts. Verification requires zero invalid prices and duplicate observations,
-and exactly the fixed selection being tracked. Inspect timestamps as well as
-counts. Unknown stock status remains unknown, and price-history gaps remain gaps.
-The Toppreise tables are included, even when empty in the migrated database.
-The pipeline-status test is opt-in with `REVIEW_WITH_CLOUD_STATUS=true`; it
-checks the deployed Cloud Run job and enabled source-free Scheduler state. It requires
-permission to view those resources. Other tests need only warehouse read access.
-
-## Explicit cloud pipeline and replay
-
-The supplied reviewer identity is deliberately read-only. It supports the
-frontend, warehouse verification, archived-source restoration and mocked cloud
-regression tests below. Backend/PostgreSQL tests run locally in temporary schemas.
-A live write/replay test requires the owner's separate write-capable identity;
-the reviewer key cannot change the production warehouse.
-
-For a live demonstration, the owner can run these commands with their private
-ADC file explicitly selected for the utility container:
+## 2. Read-only production verification
 
 ```sh
-# Owner credentials stay on the owner's machine.
-export GOOGLE_REVIEW_CREDENTIALS_FILE="$GOOGLE_ADC_FILE"
-# Local source collection followed by cloud processing.
-docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m backend.cloud.daily --config /run/deng/pipeline-config.json --capture-source
-# Source-free replay of an already captured day.
-docker compose -f compose.cloud.yaml run --rm --no-deps daily python -m backend.cloud.daily --config /run/deng/pipeline-config.json --replay-day YYYY-MM-DD
+make verify
 ```
 
-A source URL may be removed or redirect to a different SKU. This is reported as
-a partial/failed run and never mapped silently to another product. Successful
-captures are retained and can be loaded independently. 401/403/429/503 stops
-further retailer requests. A normal day has at least five seconds between
-requests and requests only selected MediaMarkt product pages and robots.txt.
+Expected: `products=223`, `offers=240`, `historical_points=3752`,
+`tracked_mediamarkt=19`, `retired_mediamarkt=4`, `invalid_prices=0`,
+`duplicates=0`, `orphan_observations=0`. Observed-price count is at least the
+454-row verified 30 November baseline and may grow. Check `latest_tracked_capture`:
+old timestamps indicate stale collection even if all schema/quality checks pass.
+The dated [Final audit](FINAL_AUDIT.md) records actual checks and known downtime.
 
-Cloud Run and Cloud Scheduler are provisioned with Terraform. A direct product
-probe returned HTTP 403, so collection remains local at 03:00 Zurich. The local
-collector uploads raw data and a completed manifest, then invokes source-free
-Cloud Run processing. Scheduler repeats source-free processing at 03:10.
-Starting the reviewer frontend does not start collection. See FINAL_CLOUD.md.
+The runnable [BigQuery SQL](verification.sql) additionally checks selection by
+category, observation dates, provenance and actual partition/clustering metadata.
+Run it in the BigQuery editor using a permitted human identity, or via a BigQuery
+client using the supplied service-account key; the SA is an application identity,
+not a shared Google Console login.
 
-## Optional SwissHardware test, executed separately
-
-This is a manual source-adapter test. It is outside the MediaMarkt scheduler.
-The public source may change behaviour; a 403/429 stops the test. The earlier
-written collection window ends on 9 December 2026.
+## 3. Reproduce GCS -> transformation -> BigQuery and rerun
 
 ```sh
-cp .env.example .env
-# Set local POSTGRES_DB/USER/PASSWORD if testing local imports.
-docker compose build pipeline
-# Fetch at most one selected SwissHardware product, five seconds between requests.
-make swiss-review
+make review-pipeline
 ```
 
-This command saves URL, capture timestamp and HTML locally. Inspect its JSON
-report and `data/raw/swisshardware/products/YYYY-MM-DD/`. It does not write the
-production warehouse or register a recurring SwissHardware job.
+This builds the Python runtime and starts local Prefect. For independent review,
+the transformation code runs in that local Docker container against real GCS and
+BigQuery sandbox resources. Production executes the same transformation in Cloud
+Run; the review key cannot invoke or modify that production job. The flow automatically:
 
-For offline backend regression tests, restore the archived source fixtures first
-if they are absent from your checkout:
+1. Initializes reference tables in the isolated review dataset from production.
+2. Reads the fixed `2026-11-30` manifest and original raw captures from GCS.
+3. Writes identical raw objects to the separate review bucket with checksum checks.
+4. Executes the same Prefect transformation, validation and transactional MERGE
+   used in production, then executes it a second time.
+5. Checks exact daily count, positive CHF prices, uniqueness and unchanged rerun metrics.
+
+Expected final JSON: `project=deng-pc-components`, `dataset=deng_review_hs26`,
+`day=2026-11-30`, `day_observations=19`, `safe_rerun=true`, `invalid_prices=0`,
+`duplicates=0`. Total review observations may be greater than 19 after an optional
+live run on another day. Repeating this command is safe and never clears tables.
+The live production collector is separate and is not started by review commands.
+Do not run two review writes concurrently: teams share the dedicated sandbox and
+the daily lease will reject overlapping work. If a process is killed, its stale
+lease expires after 30 minutes. In Prefect (<http://localhost:4200>) inspect the
+review flow and its nested transformation tasks.
+
+Optional live source check, using only the same fixed active listings and only
+writing the review bucket/dataset:
 
 ```sh
-docker compose -f compose.cloud.yaml run --rm --no-deps -v "$PWD/data:/workspace/data" daily python -m backend.cloud.restore_archive --manifest gs://deng-pc-components-deng-raw/migration/20261130_120000/manifest.json
-docker compose build pipeline
-docker compose up -d postgres db_init
-docker compose run --rm --no-deps pipeline python -m unittest discover -s backend/tests -q
+# Explicitly set today's Europe/Zurich date. Example only; replace the date.
+make review-live DAY=2026-12-07
 ```
 
-Database tests use their own temporary schemas where implemented. Save logs
-and exact commands, environment versions and the reviewed commit. Screenshots
-should show the URL, visible results and timestamps without credential values.
-Classify failures as documentation, configuration, code, credentials/cloud
-permissions or environment-specific. Record expected versus actual output and
-whether rerunning changes the result. Use the rubric and required filename from
-the course when reviewing your two assigned repositories. Final peer reviews
-are due 31 December 2026. The project repository submission remains due
-10 December 2026 at 20:00 Europe/Zurich.
+This is optional because public source access can change by network or time.
+Requests have at least five seconds spacing. 401/403/429/503 stops source requests;
+removed/redirected listings are reported rather than silently reassigned. Partial
+captures retain valid rows but fail visibly. Do not repeatedly retry an access block.
+A public source failure must be classified separately from an archived replay failure.
+Past days can only be replayed if their captures exist; today's price must never
+be assigned to a missed historical day.
 
+## 4. Automated tests (containerized)
 
-## Team source service
+```sh
+make review-tests
+```
 
-The team keeps the source-only scheduler running with:
+Runs cloud failure/regression tests with mocked external calls, then Svelte/TypeScript
+checks, lint and frontend integration tests against the running app. Image builds
+also compile the production frontend. Cloud-status integration is enabled in the
+container test service and uses the supplied viewer permissions.
+
+Optional retained Midterm/backend regression tests:
+
+```sh
+make test
+```
+
+This first restores missing archived source fixtures from the checksum-verified GCS
+migration manifest, builds the backend and starts local PostgreSQL, then runs the
+backend suite and frontend checks. It may download hundreds of MB. Existing
+modified fixture files are not overwritten; resolve any reported mismatch explicitly.
+Tests use temporary schemas where implemented. Local database data stays in Docker
+volumes. To examine the local snapshot, use the [Midterm guide](midterm/README.md).
+
+An optional, separate SwissHardware adapter command is `make swiss-review` after
+`docker compose build pipeline`. It fetches at most one item and never writes cloud
+production. It is not a scheduled Final source or a mandatory passing review check:
+the earlier source was blocked and its original collection window ended 9 December.
+Offline fixtures remain the deterministic test route.
+
+## 5. Evidence and shutdown
+
+Save exact commands, logs, commit hash, environment versions and screenshots of
+outputs, the frontend and Prefect. Keep credentials out of screenshots. Classify
+failures as documentation, configuration, code, credential/cloud-permission or
+environment-specific, and record expected versus actual output and rerun behaviour.
+
+```sh
+make stop
+```
+
+This stops services without deleting persistent volumes or cloud resources.
+Never run a production `terraform destroy` or delete team buckets/datasets during
+review. Sandbox outputs intentionally remain available for comparison.
+
+## Questions a reviewer can answer from the repository
+
+This uses the supplied Midterm review as a reproducibility checklist, not a
+completed Final review or a promised grade. Use the actual Final rubric and
+independently record Yes / Partly / No / Not tested.
+
+| Review question | Command / location | Expected evidence |
+| --- | --- | --- |
+| Does the README start the services? | Section 1, then `docker compose -f frontend/compose.review.yaml ps` | Healthy frontend, HTTP 200, no website login or host Python/Node installation |
+| Does ingestion produce queryable data? | `make review-pipeline`, `make verify`, `docs/verification.sql` | Original captures read from GCS; 19 fixed-day sandbox prices; documented production quality/counts |
+| Is the workflow orchestrated and scheduled? | Review flow in local Prefect; `make status`; dated source-schedule evidence | Completed review flow; source `0 17 * * *`, fallback `10 17 * * *`, both Europe/Zurich |
+| Are schedule times consistent? | README, Terraform and source-schedule evidence | 17:00 is collection; 17:10 is source-free processing. UTC is one hour behind Zurich in December; timezone configuration handles DST |
+| Is a finished job shown as finished? | Prefect flow state and `/pipelines` execution list | Completed/Failed is terminal; a READY deployment or running scheduler service does not itself prove a completed job |
+| Does rerun/backfill work without deleting volumes? | Repeat `make review-pipeline` | Actual transform twice; fixed-day count stays 19, zero duplicates, no `down -v` needed |
+| Does a useful transformation run? | Nested publish task, data model and final replay JSON | Identity/scope/day/price checks and BigQuery MERGE support trustworthy per-offer price analysis |
+| Are test dependencies included? | `make review-tests`, `make test` | Containerized cloud/Node/backend checks; no undocumented host pandas/Python/Node setup |
+| Can SQL results be checked without a specific IDE? | `make verify` and `make review-pipeline` JSON | Plain terminal counts and statuses; no dependence on an IDE rendering an SQL table |
+| Are architecture, evolution and limitations present? | `FINAL_CLOUD.md`, `DATA_MODEL.md`, `FINAL_AUDIT.md`, retained v0.1/v0.2 | Complete source/cloud boundary, table grains and honest downtime/access limits |
+| Are cloud resources and credentials protected? | Terraform and access docs | Explicit DENG project; production read-only review access, separate writable sandbox, key/state excluded from Git |
+
+### Diagnosing a failed step
+
+- A frontend HTTP 500 is not an empty warehouse. Inspect
+  `docker compose -f frontend/compose.review.yaml logs --tail 80 frontend` and
+  `make verify` for a missing/expired key, wrong dataset or denied IAM permission.
+- Wait for image builds and Compose health checks before assessing an API request.
+  Prefect server stays running by design; the individual flow must finish.
+- A failed source-free fallback can mean today's manifest is missing. The recorded
+  1–6 December failures followed missing local collection; they were not zero prices.
+- A fixed archived day and today's live capture have different scopes. Historical
+  gaps cannot be backfilled using today's price, and production totals can grow.
+- Classify documentation, configuration, code, credential/cloud-permission and
+  environment failures separately. Save exact commands, expected/actual values and
+  logs; do not delete production data to repair a failed check.
+
+## Owner-only operation and key lifecycle
+
+The collection service needs the team's separate private ADC with warehouse read,
+raw-bucket write and Cloud Run execution permissions. The reviewer key cannot
+write production or invoke the production job. Keep the source host awake:
 
 ```sh
 make local-source-up
+# One explicit collection now, with owner credentials (not a historical backfill):
+export GOOGLE_ADC_FILE="$HOME/.config/gcloud/application_default_credentials.json"
+GOOGLE_REVIEW_CREDENTIALS_FILE="$GOOGLE_ADC_FILE" docker compose -f compose.cloud.yaml run --rm daily python -m backend.cloud.daily --config /run/deng/pipeline-config.json --capture-source
 ```
 
-It schedules 03:00 Europe/Zurich and invokes Cloud Run after upload. It needs ADC
-for BigQuery selection reads, GCS writes and Cloud Run execution with overrides.
-Cloud Scheduler's attached identity only invokes the source-free job. The source
-service is deliberately separate from `make review-up` and normal review tests.
-A missing current-day manifest fails cloud processing explicitly rather than
-reusing yesterday's observations.
-
-
-## Owner-only key lifecycle
-
-Terraform manages the dedicated account and time-limited IAM permissions in
-`infra/reviewer.tf`. The private key is created outside Terraform so that it is
-not stored in Terraform state. The key file is kept in ignored `work/`.
-An owner with personal ADC configured creates or revokes it with:
+The source flow uploads a manifest and invokes source-free Cloud Run processing.
+An independent Cloud Scheduler job processes the day's manifest at 17:10 Zurich.
+A missing current-day manifest fails explicitly; it never reuses yesterday's data.
+Terraform manages resources and expiry in `infra/`. Keys are created outside
+Terraform so private key material is never stored in state:
 
 ```sh
 python -m backend.cloud.reviewer_credentials create
 python -m backend.cloud.reviewer_credentials revoke
 ```
 
-Revocation disables that key for all copies. After revocation, any reviewer
-instance using it loses cloud access. Create a fresh key only when rotating the
-review credential. On the team's later private server, configure its own runtime
-identity rather than retaining the temporary review identity.
+Use an owner Python environment with cloud dependencies and personal ADC for these
+owner-only commands. Revocation invalidates every shared copy of that key. Configure
+a new dedicated runtime identity for any later private-server deployment.

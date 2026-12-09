@@ -1,0 +1,44 @@
+{
+  "checked_on": "2026-12-09",
+  "project": "deng-pc-components",
+  "business_day": "2026-12-08",
+  "timezone": "Europe/Zurich",
+  "prefect": {
+    "flow_run_id": "01a25630-3936-797f-b406-f8410caa714f",
+    "name": "ruddy-cheetah",
+    "auto_scheduled": true,
+    "state": "COMPLETED",
+    "expected_start_utc": "2026-12-08T16:00:00Z",
+    "actual_start_utc": "2026-12-08T15:59:59.512527Z",
+    "end_utc": "2026-12-08T16:02:21.446354Z"
+  },
+  "raw_capture": {
+    "manifest": "gs://deng-pc-components-deng-raw/manifests/mediamarkt/2026-12-08.json",
+    "captures": 19,
+    "errors": [],
+    "first_capture_utc": "2026-12-08T15:05:39.266014Z",
+    "last_capture_utc": "2026-12-08T15:07:09.304873Z",
+    "scheduled_run_reused_existing_same_day_objects": true,
+    "note": "Same-day source captures from the earlier recovery run were reused at 17:00. This confirms scheduling and cloud processing, not a second fresh retailer fetch."
+  },
+  "cloud_transform": {
+    "execution": "deng-mediamarkt-daily-k92l2",
+    "started_utc": "2026-12-08T16:00:49.547003Z",
+    "completed_utc": "2026-12-08T16:02:17.105726Z",
+    "succeeded_tasks": 1
+  },
+  "cloud_fallback": {
+    "execution": "deng-mediamarkt-daily-s44sg",
+    "started_utc": "2026-12-08T16:10:01.019410Z",
+    "completed_utc": "2026-12-08T16:11:11.313253Z",
+    "succeeded_tasks": 1
+  },
+  "warehouse": {
+    "day_observations": 19,
+    "distinct_day_offers": 19,
+    "total_observations": 492,
+    "invalid_prices": 0,
+    "duplicates": 0
+  },
+  "recovered_warnings": "Docker logs contained transient oauth2.googleapis.com DNS resolution warnings; retries recovered and the scheduled flow completed."
+}

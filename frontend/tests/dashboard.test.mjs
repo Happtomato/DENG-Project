@@ -281,6 +281,7 @@ test(
 		const response = await fetch(origin + '/pipelines');
 		assert.equal(response.status, 200);
 		const html = await response.text();
+		assert.doesNotMatch(html, /\/runs\/flow-run\//);
 		assert.match(html, /deng-mediamarkt-daily/);
 		const status = await get('/api/pipeline');
 		assert.equal(status.response.status, 200);

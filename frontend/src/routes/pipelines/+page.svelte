@@ -55,7 +55,7 @@
 		<p>{tx('Cloud Run-Status, Datenqualität und Kandidatenkatalog an einem Ort.', prefs.lang)}</p>
 		<p class="source-note">
 			{tx(
-				'MediaMarkt-Erfassung lokal um 03:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 03:10 Uhr.',
+				'MediaMarkt-Erfassung lokal um 17:00 Uhr. Cloud-Verarbeitung danach, mit zusätzlichem Zeitplan um 17:10 Uhr.',
 				prefs.lang
 			)}
 		</p>
@@ -83,7 +83,7 @@
 	<div class="panel summary-card">
 		<span class="summary-icon purple"><Pause size={18} /></span>
 		<div>
-			<small>{tx('CLOUD TRANSFORMATION · 03:10', prefs.lang)}</small><strong
+			<small>{tx('CLOUD TRANSFORMATION · 17:10', prefs.lang)}</small><strong
 				>{deployment?.schedules?.[0]?.schedule?.timezone || 'Europe/Zurich'}</strong
 			>
 		</div>
@@ -234,7 +234,7 @@
 							>{run.total_run_time != null ? `${Math.round(run.total_run_time)}s` : '—'}</td
 						><td
 							><a
-								href={data.prefect.uiUrl + '/runs/flow-run/' + run.id}
+								href={data.prefect.uiUrl}
 								target="_blank"
 								rel="noreferrer"
 								aria-label={tx('Run in Cloud Run öffnen', prefs.lang)}><ArrowUpRight size={15} /></a

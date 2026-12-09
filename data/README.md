@@ -22,8 +22,10 @@ manual Digitec sources and assessment evidence remain in the repository.
 530 superseded November MediaMarkt JSON/HTML captures (571,871,427 bytes) were
 removed locally only after verifying their SHA-256 values against the private
 GCS archive manifest and checking archived object sizes. A local recovery tarball
-also remains under ignored `work/cleanup/`. Tests and the current BigQuery
-frontend do not need these duplicated November files.
+also remains under ignored `work/cleanup/`. The daily pipeline and current BigQuery frontend do not need these duplicated
+November files. The optional full backend regression suite automatically restores
+missing raw/debug fixtures from the archive before testing; it leaves current
+catalogs and configurations unchanged.
 
 The archive manifest is
 `gs://deng-pc-components-deng-raw/migration/20261130_120000/manifest.json`.

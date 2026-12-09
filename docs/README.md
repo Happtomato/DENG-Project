@@ -4,7 +4,10 @@ Current Final operation:
 
 | Document | Purpose |
 | --- | --- |
-| [Reviewer setup](REVIEWER_SETUP.md) | Fresh checkout, login, permissions, tests and expected results |
+| [Submission placeholders](SUBMISSION.md) | Team, names, contribution account and final commit/tag to complete |
+| [Reviewer setup](REVIEWER_SETUP.md) | Fresh checkout, cloud access, isolated pipeline reproduction, tests and expected results |
+| [Data model](DATA_MODEL.md) | Table grains, facts/dimensions, partitioning and analytical limitations |
+| [Final audit](FINAL_AUDIT.md) | Requirement mapping, actual checks and outstanding hand-in steps |
 | [Final architecture](FINAL_CLOUD.md) | Cloud Run, Scheduler, GCS, BigQuery, reruns and limitations |
 | [MediaMarkt adapter](MEDIAMARKT.md) | Product scope, parsing and manual discovery |
 | [Data map](../data/README.md) | Retained Midterm fixtures and archived later captures |

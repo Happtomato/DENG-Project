@@ -3,10 +3,34 @@ services:
     build: .
     env_file: .env.local
     environment:
-      ORIGIN: http://localhost:3000
+      ORIGIN: http://localhost:${FRONTEND_PORT:-3000}
       PREFECT_API_URL: http://host.docker.internal:4200/api
       GOOGLE_APPLICATION_CREDENTIALS: /var/run/google/reviewer.json
-    ports: ['127.0.0.1:3000:3000']
+    ports: ['127.0.0.1:${FRONTEND_PORT:-3000}:3000']
     volumes:
       - ${GOOGLE_REVIEW_CREDENTIALS_FILE:-../work/reviewer-cloud.json}:/var/run/google/reviewer.json:ro
     restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3000/api/verify').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ]
+      interval: 10s
+      timeout: 30s
+      retries: 12
+
+  frontend_checks:
+    profiles: ['checks']
+    build:
+      context: .
+      target: build
+    command: ['sh', '-c', 'npm run check && npm run lint && npm run test:integration']
+    environment:
+      DASHBOARD_TEST_URL: http://frontend:3000
+      REVIEW_WITH_CLOUD_STATUS: 'true'
+    depends_on:
+      frontend:
+        condition: service_healthy

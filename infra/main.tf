@@ -10,7 +10,11 @@ terraform {
 
 variable "project_id" {
   type        = string
-  description = "Existing Google Cloud project with billing enabled."
+  description = "Confirmed DENG cloud project; protects other projects in the same account."
+  validation {
+    condition     = var.project_id == "deng-pc-components"
+    error_message = "This deployment is scoped to the confirmed deng-pc-components project."
+  }
 }
 
 variable "raw_bucket" {
@@ -59,5 +63,17 @@ output "pipeline_config" {
     project_number = data.google_project.target.number
     bucket         = google_storage_bucket.raw.name
     dataset        = google_bigquery_dataset.curated.dataset_id
+  }
+}
+
+# The production dataset was initially created during the PostgreSQL cutover.
+# Import its existing identity before the first plan that includes this resource.
+resource "google_bigquery_dataset" "warehouse" {
+  project                    = var.project_id
+  dataset_id                 = var.warehouse_dataset
+  location                   = "EU"
+  delete_contents_on_destroy = false
+  lifecycle {
+    prevent_destroy = true
   }
 }
